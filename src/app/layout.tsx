@@ -45,7 +45,7 @@ export const viewport: Viewport = {
 
 // ── SEO Metadata ──
 export const metadata: Metadata = {
-  metadataBase: new URL('https://flavor-nest-vietnam.vercel.app'), // ⬅️ ĐỔI thành URL THẬT
+  metadataBase: new URL('https://flavornest-vietnam.netlify.app'), // ⬅️ ĐỔI thành URL THẬT
   title: {
     default: 'FlavorNest Vietnam – Authentic Vietnamese Recipes',
     template: '%s | FlavorNest Vietnam', // ⬅️ Quan trọng! Cho phép từng page set title riêng
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://flavor-nest-vietnam.vercel.app',
+    url: 'https://flavornest-vietnam.netlify.app',
     siteName: 'FlavorNest Vietnam',
     title: 'FlavorNest Vietnam – Authentic Vietnamese Recipes',
     description: 'Your nest of authentic Vietnamese flavors. 880+ tested recipes made simple at home.',

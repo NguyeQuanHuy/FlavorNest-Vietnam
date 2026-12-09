@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         tags: ['Vietnamese coffee', 'coffee culture', 'food history', 'Robusta', 'phin filter'],
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/stories/vietnamese-iced-coffee-hero.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/stories/vietnamese-iced-coffee-hero.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'A glass of cà phê sữa đá with a phin filter',
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
         description:
             'How Vietnam created one of the world\'s most beloved cold drinks. A long-form essay on Vietnamese coffee.',
         images: [
-            'https://flavor-nest-vietnam.vercel.app/images/stories/vietnamese-iced-coffee-hero.jpg',
+            'https://flavornest-vietnam.netlify.app/images/stories/vietnamese-iced-coffee-hero.jpg',
         ],
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/vietnamese-iced-coffee-story',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/vietnamese-iced-coffee-story',
     },
 };
 

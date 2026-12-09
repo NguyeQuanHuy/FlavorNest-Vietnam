@@ -23,7 +23,7 @@ export default function BunBoHueStoryPage() {
         headline: 'Bún Bò Huế: The Spicy Imperial Soup Vietnam Forgot to Brag About',
         description:
             'The history, technique, and cultural depth of Bún Bò Huế — Vietnam\'s royal-court spicy beef noodle soup. From the kitchens of the Nguyễn emperors to the global food spotlight, this is the dish that should be as famous as phở, and almost is.',
-        image: 'https://flavor-nest-vietnam.vercel.app/images/stories/bun-bo-hue-hero.jpg',
+        image: 'https://flavornest-vietnam.netlify.app/images/stories/bun-bo-hue-hero.jpg',
         author: {
             '@type': 'Person',
             name: 'Quan Huy Nguyen',
@@ -33,7 +33,7 @@ export default function BunBoHueStoryPage() {
             name: 'FlavorNest Vietnam',
             logo: {
                 '@type': 'ImageObject',
-                url: 'https://flavor-nest-vietnam.vercel.app/logo.png',
+                url: 'https://flavornest-vietnam.netlify.app/logo.png',
             },
         },
         datePublished: '2026-05-19',

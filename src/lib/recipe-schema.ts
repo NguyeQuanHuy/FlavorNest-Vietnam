@@ -17,7 +17,7 @@
 import type { RecipeDetailed } from "@/data/types";
 
 // ── Site config ──
-const SITE_URL = "https://flavor-nest-vietnam.vercel.app";
+const SITE_URL = "https://flavornest-vietnam.netlify.app";
 const ORGANIZATION_NAME = "FlavorNest Vietnam";
 
 // ── Map difficulty to ISO-style text Google understands ──

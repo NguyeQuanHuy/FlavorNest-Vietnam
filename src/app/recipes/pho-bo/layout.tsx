@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         type: 'article',
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/recipes/pho-bo.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/recipes/pho-bo.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'A bowl of authentic Hanoi-style beef pho',
@@ -36,10 +36,10 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Authentic Hanoi Beef Pho Recipe',
         description: 'The complete traditional Hanoi-style beef pho — 10 hours, clear broth, paper-thin beef.',
-        images: ['https://flavor-nest-vietnam.vercel.app/images/recipes/pho-bo.jpg'],
+        images: ['https://flavornest-vietnam.netlify.app/images/recipes/pho-bo.jpg'],
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/recipes/pho-bo',
+        canonical: 'https://flavornest-vietnam.netlify.app/recipes/pho-bo',
     },
 };
 

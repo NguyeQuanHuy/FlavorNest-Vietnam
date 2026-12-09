@@ -165,7 +165,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: 'website',
-    url: 'https://flavor-nest-vietnam.vercel.app',
+    url: 'https://flavornest-vietnam.netlify.app',
     title: 'FlavorNest Vietnam – Authentic Vietnamese Recipes',
     description: "Real Vietnamese food from your supermarket — authentic recipes with easy swaps for hard-to-find ingredients.",
     siteName: 'FlavorNest Vietnam',
@@ -182,7 +182,7 @@ export const metadata: Metadata = {
     description: "Real Vietnamese food from your supermarket.",
     images: ['https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1200&q=80'],
   },
-  alternates: { canonical: 'https://flavor-nest-vietnam.vercel.app' },
+  alternates: { canonical: 'https://flavornest-vietnam.netlify.app' },
 }
 
 // ── JSON-LD Structured Data ───────────────────────────────────────────────────
@@ -190,8 +190,8 @@ const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'FlavorNest Vietnam',
-  url: 'https://flavor-nest-vietnam.vercel.app',
-  logo: 'https://flavor-nest-vietnam.vercel.app/logo.png',
+  url: 'https://flavornest-vietnam.netlify.app',
+  logo: 'https://flavornest-vietnam.netlify.app/logo.png',
   description: "Authentic Vietnamese recipes made simple for every home kitchen.",
   sameAs: [
     'https://instagram.com/flavornest_vietnam',
@@ -203,10 +203,10 @@ const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'FlavorNest Vietnam',
-  url: 'https://flavor-nest-vietnam.vercel.app',
+  url: 'https://flavornest-vietnam.netlify.app',
   potentialAction: {
     '@type': 'SearchAction',
-    target: 'https://flavor-nest-vietnam.vercel.app/recipes?q={search_term_string}',
+    target: 'https://flavornest-vietnam.netlify.app/recipes?q={search_term_string}',
     'query-input': 'required name=search_term_string',
   },
 }

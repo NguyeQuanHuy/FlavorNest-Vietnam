@@ -138,9 +138,9 @@ const schema = {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://flavor-nest-vietnam.vercel.app/' },
-            { '@type': 'ListItem', position: 2, name: 'Recipes', item: 'https://flavor-nest-vietnam.vercel.app/recipes' },
-            { '@type': 'ListItem', position: 3, name: recipe.category, item: `https://flavor-nest-vietnam.vercel.app/recipes?category=${encodeURIComponent(recipe.category)}` },
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://flavornest-vietnam.netlify.app/' },
+            { '@type': 'ListItem', position: 2, name: 'Recipes', item: 'https://flavornest-vietnam.netlify.app/recipes' },
+            { '@type': 'ListItem', position: 3, name: recipe.category, item: `https://flavornest-vietnam.netlify.app/recipes?category=${encodeURIComponent(recipe.category)}` },
             { '@type': 'ListItem', position: 4, name: recipe.title },
         ],
     };
@@ -206,7 +206,7 @@ const schema = {
                     ))}
                 </ol>
                 <p style={{ marginTop: '16pt', paddingTop: '6pt', borderTop: '1px solid #999', fontSize: '9pt', color: '#555' }}>
-                    FlavorNest Vietnam · flavor-nest-vietnam.vercel.app/recipes/{recipe.slug}
+                    FlavorNest Vietnam · flavornest-vietnam.netlify.app/recipes/{recipe.slug}
                 </p>
             </article>
                 {/* Breadcrumb Navigation */}
@@ -290,7 +290,7 @@ const schema = {
                 <div className="order-1 lg:order-2 group" style={{ position: 'relative', height: 'clamp(240px, 35vw, 460px)', borderRadius: 16, overflow: 'hidden', boxShadow: '0 20px 48px rgba(45,26,14,0.12)' }}>
                     <img src={recipe.heroImage} alt={recipe.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                     <a
-                        href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app/recipes/${recipe.slug}`)}&media=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
+                        href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavornest-vietnam.netlify.app/recipes/${recipe.slug}`)}&media=${encodeURIComponent(`https://flavornest-vietnam.netlify.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="opacity-0 group-hover:opacity-100 transition-opacity duration-300"

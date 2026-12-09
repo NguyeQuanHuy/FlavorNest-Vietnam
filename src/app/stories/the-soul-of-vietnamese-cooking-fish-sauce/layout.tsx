@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         tags: ['fish sauce', 'vietnamese cooking', 'food history', 'cooking guide'],
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/stories/fish-sauce-hero.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/stories/fish-sauce-hero.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'Phú Quốc fish sauce barrels',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description: 'Everything you need to know about nước mắm — the soul of Vietnamese cooking.',
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/the-soul-of-vietnamese-cooking-fish-sauce',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/the-soul-of-vietnamese-cooking-fish-sauce',
     },
 };
 

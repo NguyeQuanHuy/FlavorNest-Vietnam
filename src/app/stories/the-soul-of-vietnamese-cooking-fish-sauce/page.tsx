@@ -23,7 +23,7 @@ export default function FishSauceGuidePage() {
         headline: 'The Soul of Vietnamese Cooking: A Complete Guide to Fish Sauce (Nước Mắm)',
         description:
             'Everything you need to know about Vietnamese fish sauce — how it\'s made, how to choose a good one, the regional differences between Phú Quốc and Phan Thiết, and what to substitute when you can\'t find it.',
-        image: 'https://flavor-nest-vietnam.vercel.app/images/stories/fish-sauce-hero.jpg',
+        image: 'https://flavornest-vietnam.netlify.app/images/stories/fish-sauce-hero.jpg',
         author: {
             '@type': 'Person',
             name: 'Quan Huy Nguyen',
@@ -33,7 +33,7 @@ export default function FishSauceGuidePage() {
             name: 'FlavorNest Vietnam',
             logo: {
                 '@type': 'ImageObject',
-                url: 'https://flavor-nest-vietnam.vercel.app/logo.png',
+                url: 'https://flavornest-vietnam.netlify.app/logo.png',
             },
         },
         datePublished: '2026-05-19',

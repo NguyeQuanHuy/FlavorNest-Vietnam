@@ -26,7 +26,7 @@ export const travelGuideMetadata: Metadata = {
     openGraph: {
         type: 'website',
         locale: 'en_US',
-        url: 'https://flavor-nest-vietnam.vercel.app/stories/travel',
+        url: 'https://flavornest-vietnam.netlify.app/stories/travel',
         siteName: 'FlavorNest Vietnam',
         title: 'Where to Eat in Vietnam — The FlavorNest Food Travel Guide',
         description:
@@ -47,7 +47,7 @@ export const travelGuideMetadata: Metadata = {
         images: ['https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1200&q=85'],
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/travel',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/travel',
     },
     robots: {
         index: true,

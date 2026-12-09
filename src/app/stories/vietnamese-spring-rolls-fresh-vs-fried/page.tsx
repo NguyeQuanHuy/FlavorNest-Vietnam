@@ -23,7 +23,7 @@ export default function VietnameseSpringRollsStoryPage() {
         headline: 'Vietnamese Spring Rolls: Fresh (Gỏi Cuốn) vs Fried (Chả Giò) — The Complete Guide',
         description:
             'Everything you need to know about Vietnamese spring rolls — the difference between gỏi cuốn and chả giò, the regional names (nem cuốn, nem rán), the history, and how to make both at home.',
-        image: 'https://flavor-nest-vietnam.vercel.app/images/stories/vietnamese-spring-rolls-hero.jpg',
+        image: 'https://flavornest-vietnam.netlify.app/images/stories/vietnamese-spring-rolls-hero.jpg',
         author: {
             '@type': 'Person',
             name: 'Quan Huy Nguyen',
@@ -33,7 +33,7 @@ export default function VietnameseSpringRollsStoryPage() {
             name: 'FlavorNest Vietnam',
             logo: {
                 '@type': 'ImageObject',
-                url: 'https://flavor-nest-vietnam.vercel.app/logo.png',
+                url: 'https://flavornest-vietnam.netlify.app/logo.png',
             },
         },
         datePublished: '2026-05-19',

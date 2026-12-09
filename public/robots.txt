@@ -1,4 +1,24 @@
+# Heavy SEO/training crawlers (caused Vercel Edge Request overage, 11/2026)
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: PetalBot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+Disallow: /
+
+# Search engines + AI answer/search bots stay allowed (Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot)
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://flavor-nest-vietnam.vercel.app/sitemap.xml
+Sitemap: https://flavornest-vietnam.netlify.app/sitemap.xml

@@ -106,7 +106,7 @@ const recipeSchema = {
     '@context': 'https://schema.org',
     '@type': 'Recipe',
     name: 'Authentic Hanoi Beef Pho (Phở Bò)',
-    image: ['https://flavor-nest-vietnam.vercel.app/images/recipes/pho-bo.jpg'],
+    image: ['https://flavornest-vietnam.netlify.app/images/recipes/pho-bo.jpg'],
     author: {
         '@type': 'Person',
         name: 'Quan Huy Nguyen',

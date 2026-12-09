@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         tags: ['bun bo hue', 'vietnamese cuisine', 'hue', 'food history', 'imperial cuisine'],
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/stories/bun-bo-hue-hero.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/stories/bun-bo-hue-hero.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'A bowl of authentic bún bò Huế',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         description: 'The bowl from a royal court that Vietnam quietly thinks is better than phở.',
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/bun-bo-hue-imperial-soup-story',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/bun-bo-hue-imperial-soup-story',
     },
 };
 

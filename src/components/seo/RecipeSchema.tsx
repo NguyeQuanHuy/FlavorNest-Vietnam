@@ -11,7 +11,7 @@ export function RecipeSchema({ recipe }: { recipe: UnifiedRecipe }) {
     author: {
       '@type': 'Person',
       name: 'Huy Nguyễn',
-      url: 'https://flavor-nest-vietnam.vercel.app/about',
+      url: 'https://flavornest-vietnam.netlify.app/about',
     },
     datePublished: '2025-01-01',
     dateModified: new Date().toISOString().split('T')[0],

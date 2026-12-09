@@ -23,7 +23,7 @@ export default function VietnameseHerbPlateGuidePage() {
         headline: 'The Vietnamese Herb Plate: A Complete Field Guide',
         description:
             'A complete guide to the herbs Vietnam eats — what they are, how they taste, how to use them, and what to substitute when you can\'t find them. From perilla to fish mint to Vietnamese coriander.',
-        image: 'https://flavor-nest-vietnam.vercel.app/images/stories/vietnamese-herbs-hero.jpg',
+        image: 'https://flavornest-vietnam.netlify.app/images/stories/vietnamese-herbs-hero.jpg',
         author: {
             '@type': 'Person',
             name: 'Quan Huy Nguyen',
@@ -33,7 +33,7 @@ export default function VietnameseHerbPlateGuidePage() {
             name: 'FlavorNest Vietnam',
             logo: {
                 '@type': 'ImageObject',
-                url: 'https://flavor-nest-vietnam.vercel.app/logo.png',
+                url: 'https://flavornest-vietnam.netlify.app/logo.png',
             },
         },
         datePublished: '2026-05-19',

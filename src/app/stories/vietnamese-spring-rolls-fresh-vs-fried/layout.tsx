@@ -33,7 +33,7 @@ export const metadata: Metadata = {
         tags: ['vietnamese cuisine', 'spring rolls', 'food guide', 'goi cuon', 'cha gio'],
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/stories/vietnamese-spring-rolls-hero.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/stories/vietnamese-spring-rolls-hero.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'Vietnamese fresh spring rolls with peanut sauce',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description: 'The complete guide to gỏi cuốn and chả giò — two dishes, one English name.',
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/vietnamese-spring-rolls-fresh-vs-fried',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/vietnamese-spring-rolls-fresh-vs-fried',
     },
 };
 

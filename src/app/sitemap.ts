@@ -3,7 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import { CATEGORY_MAP } from './categories/_data/categoryMap'
 
-const BASE_URL = 'https://flavor-nest-vietnam.vercel.app'
+const BASE_URL = 'https://flavornest-vietnam.netlify.app'
 
 // Every folder directly under src/app/<section> that has its own page.tsx becomes a URL.
 // New recipes, how-to guides and stories are picked up automatically - no list to maintain.

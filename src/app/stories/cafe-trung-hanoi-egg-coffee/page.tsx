@@ -30,7 +30,7 @@ export const metadata: Metadata = {
         tags: ['egg coffee', 'vietnamese coffee', 'hanoi', 'food history'],
         images: [
             {
-                url: 'https://flavor-nest-vietnam.vercel.app/images/stories/egg-coffee-hero.jpg',
+                url: 'https://flavornest-vietnam.netlify.app/images/stories/egg-coffee-hero.jpg',
                 width: 1200,
                 height: 630,
                 alt: 'Vietnamese egg coffee with thick custard foam',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         description: 'The 1946 invention that became one of Vietnam\'s most beloved coffee drinks.',
     },
     alternates: {
-        canonical: 'https://flavor-nest-vietnam.vercel.app/stories/cafe-trung-hanoi-egg-coffee',
+        canonical: 'https://flavornest-vietnam.netlify.app/stories/cafe-trung-hanoi-egg-coffee',
     },
 };
 

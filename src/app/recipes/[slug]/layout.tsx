@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         openGraph: {
             title: recipe.title,
             description: recipe.shortDescription || `Authentic Vietnamese ${recipe.title} recipe`,
-            url: `https://flavor-nest-vietnam.vercel.app/recipes/${recipe.slug}`,
+            url: `https://flavornest-vietnam.netlify.app/recipes/${recipe.slug}`,
             siteName: 'FlavorNest Vietnam',
             locale: 'en_US',
             type: 'article',
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             description: recipe.shortDescription || `Authentic Vietnamese ${recipe.title} recipe`,
         },
         alternates: {
-            canonical: `https://flavor-nest-vietnam.vercel.app/recipes/${recipe.slug}`,
+            canonical: `https://flavornest-vietnam.netlify.app/recipes/${recipe.slug}`,
         },
     };
 }

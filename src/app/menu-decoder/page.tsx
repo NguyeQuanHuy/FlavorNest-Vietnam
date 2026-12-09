@@ -11,7 +11,7 @@ import { DISHES } from '@/data/menu-decoder'
 import { getAllRecipes } from '@/data'
 import { imageWidth } from '@/lib/image-quality'
 
-const URL = 'https://flavor-nest-vietnam.vercel.app/menu-decoder'
+const URL = 'https://flavornest-vietnam.netlify.app/menu-decoder'
 
 export const metadata: Metadata = {
     title: 'Vietnamese Menu Decoder — What Every Dish Means (Phở, Bún, Cơm…)',
