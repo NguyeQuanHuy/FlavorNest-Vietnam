@@ -5,11 +5,11 @@ export function BreadcrumbSchema({ slug, title }: { slug: string; title: string 
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home',
-        item: 'https://flavornest-vietnam.netlify.app' },
+        item: 'https://flavor-nest-vietnam.vercel.app' },
       { '@type': 'ListItem', position: 2, name: 'Recipes',
-        item: 'https://flavornest-vietnam.netlify.app/recipes' },
+        item: 'https://flavor-nest-vietnam.vercel.app/recipes' },
       { '@type': 'ListItem', position: 3, name: title,
-        item: `https://flavornest-vietnam.netlify.app/recipes/${slug}` },
+        item: `https://flavor-nest-vietnam.vercel.app/recipes/${slug}` },
     ],
   }
   return (

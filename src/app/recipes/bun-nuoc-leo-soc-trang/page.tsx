@@ -237,10 +237,10 @@ Noodles: Fresh bún should be used within 24 hours of purchase. Refrigeration ha
   companyInfo: {
     name: "FlavorNest Vietnam",
     logo: "/images/logo.png",
-    url: "https://flavornest-vietnam.netlify.app",
+    url: "https://flavor-nest-vietnam.vercel.app",
   },
 
-  canonicalUrl: "https://flavornest-vietnam.netlify.app/recipes/bun-nuoc-leo-soc-trang",
+  canonicalUrl: "https://flavor-nest-vietnam.vercel.app/recipes/bun-nuoc-leo-soc-trang",
 }
 
 export default function BunNuocLeoSocTrangPage() {

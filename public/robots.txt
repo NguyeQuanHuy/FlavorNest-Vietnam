@@ -21,4 +21,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://flavornest-vietnam.netlify.app/sitemap.xml
+Sitemap: https://flavor-nest-vietnam.vercel.app/sitemap.xml

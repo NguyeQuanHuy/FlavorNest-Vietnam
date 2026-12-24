@@ -132,7 +132,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
                         </span>
                     </div>
                     <span style={{ fontSize: 16, color: 'rgba(245,237,227,0.4)' }}>
-                        flavornest-vietnam.netlify.app
+                        flavor-nest-vietnam.vercel.app
                     </span>
                 </div>
             </div>

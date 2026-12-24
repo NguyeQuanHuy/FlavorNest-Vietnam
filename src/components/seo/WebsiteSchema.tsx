@@ -4,13 +4,13 @@ export function WebsiteSchema() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'FlavorNest Vietnam',
-    url: 'https://flavornest-vietnam.netlify.app',
+    url: 'https://flavor-nest-vietnam.vercel.app',
     description: 'Authentic Vietnamese recipes for the global diaspora',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://flavornest-vietnam.netlify.app/recipes?q={search_term_string}',
+        urlTemplate: 'https://flavor-nest-vietnam.vercel.app/recipes?q={search_term_string}',
       },
       'query-input': 'required name=search_term_string',
     },
