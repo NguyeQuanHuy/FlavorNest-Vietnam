@@ -12,7 +12,9 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/bo-luc-lac.jpg',
-    intro: `Bo luc lac — shaking beef — gets its name from the tossing motion used to cook it: the wok is shaken vigorously over high heat to tumble the beef cubes, building a crust on all sides without overcooking the centre. The technique is Chinese; the flavours are Vietnamese with a French accent. Butter, oyster sauce, and garlic. The beef is served on a bed of watercress dressed with lime juice and thinly sliced onion, with a small dish of lime and black pepper salt for dipping. It is one of the fastest impressive meals in Vietnamese cooking.`,
+    intro: `Bo luc lac — shaking beef — gets its name from the tossing motion used to cook it: the wok is shaken vigorously over high heat to tumble the beef cubes, building a crust on all sides without overcooking the centre. The technique is Chinese; the flavours are Vietnamese with a French accent. Butter, oyster sauce, and garlic. The beef is served on a bed of watercress dressed with lime juice and thinly sliced onion, with a small dish of lime and black pepper salt for dipping. It is one of the fastest impressive meals in Vietnamese cooking.
+
+Photo: "Bo Luc Lac - the shaking beef" by Nick Nguyen, CC BY-SA 2.0, via Wikimedia Commons.`,
     ingredientSections: [
         {
             title: 'Beef and marinade',

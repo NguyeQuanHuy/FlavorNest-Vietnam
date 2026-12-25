@@ -12,7 +12,7 @@ const recipe: RecipeData = {
     baseServings: 6,
     heroImage: '/images/recipes/nem-chua.jpg',
 
-    intro: `:contentReference[oaicite:1]{index=1} is one of Vietnam’s most distinctive delicacies — a naturally fermented pork snack with a signature balance of sour, savory, and slightly sweet flavors.
+    intro: `Nem chua is one of Vietnam’s most distinctive delicacies — a naturally fermented pork snack with a signature balance of sour, savory, and slightly sweet flavors.
 
 Fresh pork is finely ground, seasoned with garlic, fish sauce, and sugar, then mixed with toasted rice powder and wrapped tightly in banana leaves. Over 1–2 days, natural fermentation transforms the meat, developing a gentle tang and a firm, slightly springy texture.
 

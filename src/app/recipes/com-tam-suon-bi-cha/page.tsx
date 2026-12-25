@@ -14,7 +14,7 @@ const recipe: RecipeData = {
     baseServings: 4,
     heroImage: '/images/recipes/com-tam-suon-bi-cha.jpg',
     intro:
-        'Cơm Tấm Sườn Bì Chả is a iconic Saigon dish featuring fragrant broken rice served with a smoky grilled pork chop, shredded pork skin, and a savory steamed egg meatloaf.',
+        'Cơm Tấm Sườn Bì Chả is a iconic Saigon dish featuring fragrant broken rice served with a smoky grilled pork chop, shredded pork skin, and a savory steamed egg meatloaf.\n\nPhoto: "Cơm tấm sườn bì chả" by Alpha from Melbourne, Australia, CC BY-SA 2.0, via Wikimedia Commons.',
 ingredientSections: [
     {
         title: 'Broken Rice',

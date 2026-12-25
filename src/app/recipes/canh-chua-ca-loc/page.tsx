@@ -12,7 +12,7 @@ const recipe: RecipeData = {
     baseServings: 4,
     heroImage: '/images/recipes/canh-chua-ca-loc.jpg',
 
-    intro: `:contentReference[oaicite:1]{index=1} is a signature dish of Southern Vietnam, especially the Mekong Delta.
+    intro: `Canh chua cá lóc is a signature dish of Southern Vietnam, especially the Mekong Delta.
 
 Made with snakehead fish (cá lóc), tamarind, pineapple, and fresh herbs, this soup delivers a perfect balance of sour, sweet, and savory flavors. It is light, refreshing, and deeply comforting.`,
 

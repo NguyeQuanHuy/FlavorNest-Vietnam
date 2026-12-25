@@ -11,7 +11,9 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/thit-kho-tau.jpg',
-    intro: `Thit kho tau is the dish every Vietnamese family makes for Tet and every other time the house needs to feel like home. Pork belly and hard-boiled eggs slow-braised in coconut water with fish sauce and caramel until the sauce reduces to a dark, glossy coating and the pork fat turns translucent and trembling. The eggs absorb the colour of the broth and take on a faint sweetness. It is eaten over steamed rice with a side of pickled mustard greens to cut the richness. No other dish in the Southern repertoire says family quite as loudly.`,
+    intro: `Thit kho tau is the dish every Vietnamese family makes for Tet and every other time the house needs to feel like home. Pork belly and hard-boiled eggs slow-braised in coconut water with fish sauce and caramel until the sauce reduces to a dark, glossy coating and the pork fat turns translucent and trembling. The eggs absorb the colour of the broth and take on a faint sweetness. It is eaten over steamed rice with a side of pickled mustard greens to cut the richness. No other dish in the Southern repertoire says family quite as loudly.
+
+Photo: "Thịt kho hột vịt" by Baoothersks, CC BY-SA 4.0, via Wikimedia Commons.`,
     ingredientSections: [
         {
             title: 'Main',

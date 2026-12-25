@@ -33,6 +33,16 @@ export type RecipeData = {
     steps: Step[];
 };
 
+// "1 kg" → 1 + "kg", "½ tsp" → 0.5 + "tsp"; ranges and free text ("3-4 leaves", "to taste") stay as written
+function splitAmount(raw: unknown): { amount: number; unit?: string } {
+  if (typeof raw === 'number') return { amount: raw };
+  const text = String(raw ?? '').trim();
+  const fractions: Record<string, number> = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3 };
+  const m = text.match(/^(\d+(?:\.\d+)?)?\s*([½¼¾⅓⅔])?\s*(?![\d/–-])(.*)$/);
+  if (!m || (!m[1] && !m[2])) return { amount: 0, unit: text || undefined };
+  return { amount: (m[1] ? parseFloat(m[1]) : 0) + (m[2] ? fractions[m[2]] : 0), unit: m[3].trim() || undefined };
+}
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function normalizeRecipe(raw: any): RecipeData {
   if (raw.ingredientSections) return raw as RecipeData;
@@ -50,8 +60,8 @@ function normalizeRecipe(raw: any): RecipeData {
     ingredientSections: raw.ingredients ? raw.ingredients.map((g) => ({
       title: g.group || g.title || '',
       items: (g.items || []).map((item) => ({
-        amount: typeof item.amount === 'number' ? item.amount : parseFloat(item.amount) || 1,
-        unit: item.unit,
+        amount: splitAmount(item.amount).amount,
+        unit: item.unit ?? splitAmount(item.amount).unit,
         name: item.name || '',
         note: item.note,
       })),
@@ -106,6 +116,7 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     }, [recipe.difficulty]);
 
     const formatAmount = (amount: number) => {
+        if (!amount) return '';
         const scaled = amount * scaleFactor;
         if (scaled < 1) return scaled.toFixed(2).replace(/\.?0+$/, '');
         if (Number.isInteger(scaled)) return scaled.toString();
@@ -124,7 +135,7 @@ const schema = {
         recipeYield: `${recipe.baseServings} servings`,
         author: { '@type': 'Organization', name: 'FlavorNest Vietnam' },
         recipeIngredient: recipe.ingredientSections.flatMap(s =>
-            s.items.map(i => `${i.amount} ${i.unit ?? ''} ${i.name}`.trim())
+            s.items.map(i => `${i.amount || ''} ${i.unit ?? ''} ${i.name}`.trim())
         ),
         recipeInstructions: recipe.steps.map((step, i) => ({
             '@type': 'HowToStep',
@@ -535,7 +546,7 @@ const schema = {
                                             >
                                                 <strong>
                                                     {formatAmount(ing.amount)}
-                                                    {ing.unit ? ing.unit : ''}
+                                                    {ing.unit ? ' ' + ing.unit : ''}
                                                 </strong>{' '}
                                                 {ing.name}
                                                 {ing.note && (

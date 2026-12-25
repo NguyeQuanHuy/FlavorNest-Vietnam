@@ -11,7 +11,7 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/cao-lau.jpg',
-    intro: 'Cao lau exists only in Hoi An. The legend holds that the noodles require water drawn from a specific ancient Cham well in the old town and ash from a particular wood to treat the dough. Whether or not you believe the legend, the dish is undeniably unique: thick, chewy noodles the colour of wheat, topped with slices of char siu-style roasted pork, crispy rice crackers, fresh herbs, and just enough broth to moisten everything. It is not a soup. It is barely sauced. It is its own category.',
+    intro: 'Cao lau exists only in Hoi An. The legend holds that the noodles require water drawn from a specific ancient Cham well in the old town and ash from a particular wood to treat the dough. Whether or not you believe the legend, the dish is undeniably unique: thick, chewy noodles the colour of wheat, topped with slices of char siu-style roasted pork, crispy rice crackers, fresh herbs, and just enough broth to moisten everything. It is not a soup. It is barely sauced. It is its own category.\n\nPhoto: "Cao lầu in Hoi An" by Christophe95, CC BY-SA 4.0, via Wikimedia Commons.',
     ingredientSections: [
         {
             title: 'Noodles (simplified)',

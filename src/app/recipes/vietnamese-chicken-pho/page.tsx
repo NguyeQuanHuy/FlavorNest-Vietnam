@@ -11,7 +11,9 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/vietnamese-chicken-pho.jpg',
-    intro: `Pho ga became widely popular in Hanoi during periods of meat scarcity in the twentieth century, when beef was expensive and chicken was what the home cook had. What began as a pragmatic substitution became a dish beloved on its own terms. The broth is golden, the spice profile softer than beef pho, and the whole thing comes together in a fraction of the time.`,
+    intro: `Pho ga became widely popular in Hanoi during periods of meat scarcity in the twentieth century, when beef was expensive and chicken was what the home cook had. What began as a pragmatic substitution became a dish beloved on its own terms. The broth is golden, the spice profile softer than beef pho, and the whole thing comes together in a fraction of the time.
+
+Photo: "A Bowl of Pho - Hanoi" by Yamato Shiya, CC BY-SA 4.0, via Wikimedia Commons.`,
     ingredientSections: [
         {
             title: 'Broth',

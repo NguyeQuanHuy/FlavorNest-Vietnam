@@ -11,7 +11,7 @@ const recipe: RecipeData = {
     rating: 4.7,
     baseServings: 4,
     heroImage: '/images/recipes/banh-xeo-mien-trung.jpg',
-    intro: 'The name means sizzling cake — named after the violent hiss the batter makes when it hits the hot pan. Central Vietnamese banh xeo is different from the giant Southern version: smaller, thinner, crispier, and more intensely flavoured. Less batter, more heat, a shorter cook time. The filling is simple — shrimp, pork belly, and bean sprouts — but the technique is everything. You eat it broken into pieces, wrapped in mustard leaf with fresh herbs, then dipped in a nuoc cham that cuts through the richness.',
+    intro: 'The name means sizzling cake — named after the violent hiss the batter makes when it hits the hot pan. Central Vietnamese banh xeo is different from the giant Southern version: smaller, thinner, crispier, and more intensely flavoured. Less batter, more heat, a shorter cook time. The filling is simple — shrimp, pork belly, and bean sprouts — but the technique is everything. You eat it broken into pieces, wrapped in mustard leaf with fresh herbs, then dipped in a nuoc cham that cuts through the richness.\n\nPhoto: "Bánh xèo nhân mực, Nha Trang" by ASM (vi.wikipedia), CC BY-SA 3.0, via Wikimedia Commons.',
     ingredientSections: [
         {
             title: 'Crepe batter',

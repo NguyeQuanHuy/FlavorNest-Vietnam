@@ -12,7 +12,7 @@ const recipe: RecipeData = {
     baseServings: 4,
     heroImage: '/images/recipes/banh-xeo-mien-tay.jpg',
 
-    intro: `:contentReference[oaicite:0]{index=0} is the bold, oversized version of Vietnam’s famous sizzling crepe. Unlike the smaller Central style, this southern classic stretches across a wide pan, forming a thin, lacy crust infused with turmeric and coconut milk.
+    intro: `Bánh xèo miền Tây is the bold, oversized version of Vietnam’s famous sizzling crepe. Unlike the smaller Central style, this southern classic stretches across a wide pan, forming a thin, lacy crust infused with turmeric and coconut milk.
 
 The batter hits the hot oil with a sharp “xèo” — a sound that gives the dish its name — before setting into a golden, crispy shell. Inside, it’s generously filled with shrimp, pork belly, bean sprouts, and soft mung beans.
 

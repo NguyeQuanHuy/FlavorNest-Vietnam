@@ -11,7 +11,9 @@ const recipe: RecipeData = {
     rating: 4.7,
     baseServings: 4,
     heroImage: '/images/recipes/fresh-spring-rolls.jpg',
-    intro: `Goi cuon is the anti-spring-roll — no frying, no heat, no grease. Translucent rice paper wrapped around plump prawns, pork, rice vermicelli, lettuce, and Vietnamese herbs. Dipped in hoisin-peanut sauce, each roll is cool, clean, and refreshing. You can see every layer through the translucent wrapper before you bite.`,
+    intro: `Goi cuon is the anti-spring-roll — no frying, no heat, no grease. Translucent rice paper wrapped around plump prawns, pork, rice vermicelli, lettuce, and Vietnamese herbs. Dipped in hoisin-peanut sauce, each roll is cool, clean, and refreshing. You can see every layer through the translucent wrapper before you bite.
+
+Photo: "Gỏi cuốn" by Phuongnhu, CC BY-SA 3.0, via Wikimedia Commons.`,
     ingredientSections: [
         {
             title: 'Fillings',
