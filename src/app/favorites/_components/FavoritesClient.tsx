@@ -46,7 +46,7 @@ function RecipeCard({ r, saved, onHeart, index }: {
                 </div>
                 <div className="px-0.5 pt-3">
                     {r.category && (
-                        <p className="text-[10.5px] font-bold uppercase" style={{ color: '#B45309', letterSpacing: '0.12em' }}>{r.category}</p>
+                        <p className="text-[10.5px] font-bold uppercase" style={{ color: '#B45309', letterSpacing: '0.12em' }}>{/^(Northern|Central|Southern)$/.test(r.category) ? r.category + ' Vietnam' : r.category}</p>
                     )}
                     <h3 className="mt-1 line-clamp-2 text-[16px] font-bold leading-snug transition-colors group-hover:text-[#B45309] sm:text-[17px]" style={{ ...serif, color: '#2D1A0E' }}>
                         {r.title}
