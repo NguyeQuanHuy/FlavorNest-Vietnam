@@ -74,31 +74,37 @@ const recipeData = {
   instructions: [
     {
       step: 1,
-      title: 'Rice & Filling Preparation — Identical Foundation',
-      details: 'Prepare glutinous rice, mung bean paste, and marinated pork belly using the same protocols as bánh chưng (soak rice 8-12 hours, steam and mash mung beans, marinate pork with aromatics). The ONE DIFFERENCE in the Southern version is the addition of COCONUT CREAM to the mung bean paste — this introduces MEDIUM-CHAIN TRIGLYCERIDES (MCTs, primarily lauric acid C12:0 at 45-50% of coconut fat) that have a LOWER MELTING POINT (24°C for lauric acid vs 63°C for stearic acid in pork fat) and a FASTER DIFFUSION RATE in the mung bean matrix (D ≈ 2 × 10⁻¹⁰ m²/s for MCTs vs 10⁻¹⁰ m²/s for long-chain triglycerides). This means coconut fat permeates the mung bean layer MORE COMPLETELY than pork fat alone, creating a RICHER, more uniformly unctuous filling layer. Optional: mix pandan extract into the rice for the jade-green variant.',
-      time: '8-12 hr soak + 1 hr prep',
-      tip: 'PANDAN EXTRACT adds both COLOR and AROMA to the rice. The green color comes from CHLOROPHYLL (extracted by blending pandan leaves with water and straining), which is the same molecule present in lá dong and banana leaf but delivered at 10-50× higher concentration. The aroma comes from 2-ACETYL-1-PYRROLINE (2AP), the same compound responsible for jasmine rice and basmati rice fragrance. Pandan contains 2AP at 0.1-0.4 ppm — above its odor detection threshold of 0.06 ppb, this concentration creates a powerful floral-nutty aroma that infuses the entire rice layer during cooking. The 2AP is HEAT-STABLE up to 120°C (well above the 100°C boiling), so the aroma persists through the 8-10 hour cook.'
+      title: "Soak, marinate and make the bean paste",
+      details: "The night before, soak the sticky rice (8 to 12 hours) and the split mung beans in separate bowls. Cut the pork belly into long strips and mix with the minced shallots, fish sauce, pepper and five-spice; keep it in the fridge. Next day, steam the drained beans for 20 to 25 minutes until soft, then mash them with the sugar, salt and coconut cream. Drain the rice well and mix in 1 tsp salt (and the pandan extract if you use it).",
+      time: "Night before + 1 hr",
+      tip: "Sticky rice (Klebreis) and peeled split mung beans are in every Asian shop. Coconut cream is the thick top of a can of coconut milk.",
     },
     {
       step: 2,
-      title: 'Cylindrical Assembly — Radial Symmetry Construction',
-      details: 'Lay 3-4 banana leaf pieces on a flat surface, overlapping to form a rectangle approximately 40×50cm. The banana leaves should be arranged with their NATURAL CURVE all facing the same direction — this curvature assists the rolling process by guiding the rice into a cylindrical form. Spread a 1cm-thick layer of rice across the center third of the leaves, leaving 10cm margins on the short edges. Form a LOG of mung bean paste (2-3cm diameter) along the center of the rice. Place pork strips along the center of the mung bean. Add more mung bean paste on top, then more rice to encapsulate the filling. The filling should form a CONCENTRIC CYLINDER: pork core (2cm diameter), mung bean annulus (1cm thick), rice outer layer (1.5-2cm thick). Roll tightly using the banana leaves, tucking in the ends like a candy wrapper. Tie with string at 3-4cm intervals along the length — the string ties serve as COMPRESSION RINGS that maintain the cylindrical cross-section during cooking.',
-      time: '30 min per log',
-      tip: 'The ROLLING TECHNIQUE determines the cross-section quality. Roll from ONE SIDE only (not both sides toward the middle, which creates a seam). Apply EVEN PRESSURE throughout the roll — uneven pressure creates an ECCENTRIC cross-section where the filling is off-center (the pork core displaced toward one side, creating a thick rice wall on one side and a thin one on the other). The visual test: look at the roll from the end — the filling should appear centered. If it\'s off-center by more than 5mm, unroll and re-roll. The string ties should be firm but not tight enough to create WAIST CONSTRICTIONS — the cross-section should be uniform along the entire length, not a series of bulges separated by pinch points. Aim for 7-8cm finished diameter.'
+      title: "Prepare the banana leaves",
+      details: "Thaw frozen leaves, wipe them with a damp cloth and pour boiling water over them, or dip them briefly into hot water, so they turn soft and do not tear. Overlap 3 to 4 pieces into a rectangle of about 40 x 50 cm for each log.",
+      time: "15 min",
     },
     {
       step: 3,
-      title: 'Hydrothermal Cooking — Radial Starch Fusion',
-      details: 'Submerge the logs completely in boiling water. The CYLINDRICAL GEOMETRY allows a FASTER cook than an equivalent-volume cube: for a 7cm diameter cylinder (radius 3.5cm), the radial penetration time is t = R²/(4α) ≈ 2,000 seconds ≈ 33 minutes — the entire cross-section reaches 100°C within the first hour. Compare to a 15cm cube where the center-to-face distance is 7.5cm and penetration time is ~2.5 hours. Cook for 8-10 hours — 2 hours less than bánh chưng because the shorter thermal penetration distance means the starch fusion process begins uniformly earlier. Maintain water level above the logs at all times. Rotate the logs 180° halfway through the cook — this compensates for any slight convection-driven temperature asymmetry (the bottom of the pot is slightly hotter due to the heat source).',
-      time: '8-10 hr',
-      tip: 'The 8-10 hour cook (vs 10-12 for bánh chưng) is not a shortcut — it\'s geometrically OPTIMAL. The starch fusion process (grain boundary dissolution + amylopectin interpenetration) takes the same 7-8 hours regardless of geometry — it\'s a chemical kinetics problem, not a heat transfer one (at 100°C, the oryzenin disulfide bond hydrolysis rate constant k ≈ 10⁻⁴ s⁻¹ is the rate-limiting step). The difference is that the cylinder reaches uniform 100°C in 30-60 minutes, while the cube takes 2-3 hours. Adding this thermal equilibration time: cylinder = 1 hr + 8 hr fusion = 9 hr total; cube = 2.5 hr + 8 hr fusion = 10.5 hr total. The 2-hour savings is purely from GEOMETRY, not from under-cooking.'
+      title: "Roll the logs",
+      details: "This amount makes 2 logs. For each one, spread a quarter of the rice into a 1 cm layer along the leaves. Shape half of the log's bean paste into a flat strip on top, lay the pork strips down the middle, cover with the rest of that bean paste, then the second quarter of rice. Roll the leaves up tightly into a log about 7 cm thick, fold the ends over, and tie with kitchen string every 3 to 4 cm.",
+      time: "30 min per log",
+      tip: "Roll tighter than feels necessary. The rice swells as it cooks, and a loose log turns soft and watery.",
     },
     {
       step: 4,
-      title: 'Cooling & Serving — String-Cut Technique',
-      details: 'Remove from pot and press gently under a flat board (less pressure needed than bánh chưng — the cylindrical geometry naturally expels less water because the surface-to-volume ratio is lower for a cylinder than a cube of equivalent volume). Cool for 4-6 hours. To serve, use the STRING-CUT TECHNIQUE: wrap a piece of cotton string or dental floss around the cylinder at the desired slice position, cross the two ends, and pull in opposite directions. The string creates a COMPRESSION CUT — it squeezes through the gel by concentrating the cutting force along a 0.5mm-wide line (pressure = force / area — the thin string creates enormous local pressure, exceeding the gel\'s yield stress of ~5 kPa with minimal applied force). This is superior to knife cutting because: (1) a knife\'s 1-2mm blade width SMEARS the concentric layers, blurring the ring pattern; (2) the knife\'s wedge action SPLITS the cake ahead of the cut, creating irregular fracture surfaces; (3) the sticky amylopectin adheres to the knife blade, requiring re-cleaning between cuts. The string leaves a clean, undistorted cross-section that displays the concentric rings in full visual glory.',
-      time: '4-6 hr cooling + cut to serve',
-      tip: 'THICKNESS of each slice matters for the eating experience. Traditional slices are 1.5-2cm thick — thin enough to pick up with chopsticks without breaking, thick enough to contain a full cross-section of all concentric layers in each bite. Thinner slices (<1cm) tend to FRACTURE along the mung bean-rice interface (the weakest point in the structure, where the adhesion between dissimilar gels is lower than the cohesion within either gel). Thicker slices (>3cm) are unwieldy and the filling-to-rice ratio per bite becomes too high at the center, too low at the periphery — the radial geometry means the filling fraction increases quadratically toward the center (area = πr²), so a thick bite from the center is mostly mung bean and pork, while a thick bite from the edge is almost entirely rice. 1.5-2cm thickness provides the best BALANCED BITE where chopsticks can capture all layers simultaneously.'
+      title: "Boil until cooked through",
+      details: "Put the logs in a large pot, cover them completely with water and bring to a boil. Keep it at a steady boil for 8 to 10 hours, topping up with boiling water from the kettle so the logs never stick out. Many Vietnamese families abroad use a pressure cooker instead, which takes about 2 hours.",
+      time: "8-10 hr",
+      tip: "Put a small plate upside down on the bottom of the pot so the leaves do not stick and burn.",
+    },
+    {
+      step: 5,
+      title: "Cool, then slice with the string",
+      details: "Lift the logs out, rinse them under cold water and let them cool for 4 to 6 hours, lightly pressed under a board. To serve, unwrap a section, loop a piece of the kitchen string around the log, cross the ends and pull: you get clean, round slices. Bánh tét keeps 3 to 4 days in a cool room and about a week in the fridge.",
+      time: "4-6 hr",
+      tip: "Leftover slices are best pan-fried until golden and crispy, with a little dưa hành on the side.",
     }
   ],
 
