@@ -18,6 +18,21 @@ export interface Story {
 
 export const STORIES: Story[] = [
     {
+        slug: 'tet-dinner-from-supermarket',
+        category: 'Food Guide',
+        categoryColor: 'amber',
+        title: `Tết Dinner from Your Supermarket`,
+        subtitle: 'A Vietnamese New Year Menu for Six',
+        excerpt: `A Vietnamese New Year dinner for six, with one shopping list, swaps that work and a plan that spreads the cooking over a week. Tết 2027 falls on 6 February.`,
+        image: '/images/recipes/thit-kho-tau.jpg',
+        imageAlt: 'Braised pork belly and egg in caramel broth, a Vietnamese New Year dish',
+        tag: `Tết 2027`,
+        tagColor: 'amber',
+        readTime: '7 min read',
+        publishedAt: 'December 25, 2026',
+        featured: true,
+    },
+    {
         slug: 'symphony-of-hanois-dawn',
         category: 'Heritage',
         categoryColor: 'amber',
