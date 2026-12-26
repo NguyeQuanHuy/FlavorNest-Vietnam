@@ -4,7 +4,7 @@ import RecipeLayout from '../_components/RecipeLayout';
 
 const recipeData = {
   title: 'Giò Lụa',
-  subtitle: 'Vietnamese Pork Sausage — The Myosin Salt-Soluble Protein Gel Engine',
+  subtitle: 'Vietnamese Pork Roll (Chả Lụa) for Tết: smooth, springy pork paste cooked in banana leaves',
   heroImage: '/images/recipes/gio-lua.jpg',
   region: 'Northern' as const,
   difficulty: 'Hard',
@@ -19,31 +19,39 @@ const recipeData = {
 
   introduction: {
     paragraphs: [
-      "Giò lụa is a PROTEIN GEL ENGINE — a system that converts raw pork muscle into a BOUNCY, ELASTIC SOLID through the precise manipulation of MYOSIN, the molecular motor protein that normally powers muscle contraction. In living muscle, myosin exists as thick filaments (bundles of ~300 myosin molecules) embedded in the sarcomere alongside actin thin filaments. In giò lụa production, the pounding/grinding process EXTRACTS myosin from these filaments into a SALT-SOLUBLE SOLUTION. This extraction requires two conditions: (1) MECHANICAL DISRUPTION — the pounding breaks open the muscle cells (sarcolemma) and disrupts the sarcomere structure, freeing the myosin filaments from their actin-anchored positions; and (2) IONIC STRENGTH — the added salt (NaCl at 2-3% w/w) increases the ionic strength to 0.3-0.6 M, which screens the electrostatic attractions between myosin molecules within the thick filament, causing the filament to DEPOLYMERIZE into individual myosin monomers (MW ~520,000 Da each, rod-shaped, 160nm long × 2nm wide). These dissolved myosin monomers are the BUILDING BLOCKS of the gel.",
-      "The GEL FORMATION occurs during steaming (70-80°C): the dissolved myosin monomers undergo THERMAL DENATURATION — their globular head domains (S1 subfragment, containing the ATPase and actin-binding sites) UNFOLD, exposing hydrophobic residues that were buried in the native structure. These exposed hydrophobic patches drive INTERMOLECULAR AGGREGATION: myosin heads from adjacent molecules associate through hydrophobic interactions, forming a THREE-DIMENSIONAL NETWORK of cross-linked protein strands. The network's MECHANICAL PROPERTIES are determined by the balance between two competing processes: (1) ORDERED AGGREGATION — slow, controlled unfolding and association that produces a fine-stranded, transparent, elastic gel (the desired outcome); and (2) DISORDERED AGGREGATION — rapid, chaotic unfolding and precipitation that produces a coarse, opaque, crumbly solid (the failure mode). The temperature ramp rate is the control variable: a GRADUAL increase (2-3°C/min through the critical 40-60°C zone) favors ordered aggregation, while a RAPID increase (>5°C/min, as in boiling water) favors disordered aggregation. This is why giò lụa is STEAMED (gradual conduction heating through the banana leaf and meat mass) rather than BOILED (rapid convection heating from direct water contact).",
-      "The TEXTURE of giò lụa — described as bouncy, springy, QQ (the onomatopoeic Mandarin term adopted into Vietnamese food vocabulary) — is quantified by its GEL STRENGTH: 3,000-5,000 g·cm as measured by a puncture test (the force × distance required to push a cylindrical probe through the gel). This gel strength is 10-20× higher than tofu (200-500 g·cm) and 2-3× higher than hot dog (1,500-2,500 g·cm), placing giò lụa in the ELITE TIER of protein gel products alongside kamaboko (Japanese fish cake, 3,000-6,000 g·cm) and surimi-based imitation crab (3,000-5,000 g·cm). The secret is the MYOSIN CONCENTRATION: traditional pounding extracts 70-80% of the available myosin into solution (compared to 40-50% in machine grinding), providing a higher concentration of gel-forming protein per gram of meat. Higher myosin concentration → more cross-link density → higher gel strength → bouncier texture. This is the fundamental reason why hand-pounded giò lụa (giò giã tay) commands a 2-3× price premium over machine-ground versions.",
+      "Giò lụa, called chả lụa in the South, is the smooth, pale pork roll wrapped in banana leaves that appears on the Tết table next to bánh chưng, and in everyday bánh mì. A good slice is silky, springy and slightly glossy, with a mild taste of fish sauce and pepper. The name says it all: lụa means silk.",
+      "The whole secret is texture. Lean pork is pounded, or blended in a food processor, with fish sauce and a little salt until it becomes a sticky, elastic paste. The meat has to stay very cold the entire time: if it warms up, the paste turns grainy and the roll crumbles instead of bouncing back. It is then wrapped tightly in banana leaves and cooked for about an hour.",
+      "In Germany, ask the butcher for lean pork leg (Schweinekeule or Oberschale), freshly cut, and put it in the freezer for 30 minutes before blending. Banana leaves are in the freezer section of Asian stores, and a layer of aluminium foil around them keeps the water out. Giò lụa keeps about a week in the fridge, so make it two or three days before Tết.",
       "Photo: \"Giò lụa\" by Viethavvh, CC BY-SA 4.0, via Wikimedia Commons."
     ]
   },
+
+  // Where to buy in Germany / easy swaps (rendered by RecipeLayout under the intro)
+  swaps: [
+    { need: 'Thịt nạc đùi (lean pork leg)', buy: 'Schweinekeule or Oberschale from the butcher counter, very fresh, with all fat and sinew removed.', swap: 'Pork tenderloin (Schweinefilet) works too, but costs more.' },
+    { need: 'Cối đá (stone mortar)', buy: 'A strong food processor.', swap: 'Blend in short bursts. If the paste starts to feel warm, put the bowl back in the freezer for 10 minutes.' },
+    { need: 'Lá chuối (banana leaves)', buy: 'Frozen banana leaves in Asian stores.', swap: 'Baking paper and aluminium foil, wrapped tightly. The roll sets the same, without the leaf aroma.' },
+    { need: 'Nước mắm (fish sauce)', buy: 'Asian stores; many REWE and Kaufland stores now carry it on the Asia shelf.', swap: 'Choose a light, clear fish sauce so the roll stays pale.' },
+  ],
 
   ingredients: [
     {
       group: 'Pork Paste — Myosin Source Material',
       items: [
-        { name: 'Pork ham/leg meat (thịt nạc đùi)', amount: '1 kg', note: 'Lean slow-twitch muscle — maximum myosin content 18-20% of wet weight' },
-        { name: 'Fine salt (muối)', amount: '25g (2.5% w/w)', note: 'NaCl ionic strength 0.3-0.6 M for thick filament depolymerization' },
-        { name: 'Granulated sugar', amount: '15g', note: 'Kosmotropic water retention + subtle sweetness' },
-        { name: 'Premium fish sauce (nước mắm)', amount: '2 tbsp', note: 'Supplemental NaCl + free amino acid umami' },
-        { name: 'Baking powder', amount: '1 tsp', note: 'pH elevation from 5.5→6.0-6.5 for improved myosin solubility above pI 5.4' },
-        { name: 'Freshly ground black pepper', amount: '½ tsp', note: 'Piperine aromatic — TRPV1 micro-activation' },
+        { name: 'Pork ham/leg meat (thịt nạc đùi)', amount: '1 kg', note: 'Lean and very fresh. Remove all fat and sinew; freeze 30 minutes before blending.' },
+        { name: 'Fine salt (muối)', amount: '25g (2.5% w/w)', note: 'Weigh it: salt is what makes the paste sticky and springy.' },
+        { name: 'Granulated sugar', amount: '15g', note: 'Keeps the roll moist and rounds out the fish sauce.' },
+        { name: 'Premium fish sauce (nước mắm)', amount: '2 tbsp', note: 'The main flavour. A light, clear one keeps the roll pale.' },
+        { name: 'Baking powder', amount: '1 tsp', note: 'Helps the roll turn out bouncy rather than dense.' },
+        { name: 'Freshly ground black pepper', amount: '½ tsp', note: 'Grind it fresh.' },
       ]
     },
     {
       group: 'Wrapping Assembly — Thermal Buffer System',
       items: [
-        { name: 'Fresh banana leaves (lá chuối)', amount: '8-10 large pieces', note: 'Blanched — semi-permeable thermal conductivity ~0.3 W/m·K buffer' },
-        { name: 'Kitchen string or rubber bands', amount: 'As needed', note: 'Compression binding for void elimination + protein concentration' },
-        { name: 'Aluminum foil', amount: 'Optional outer layer', note: 'Modern substitute for additional thermal insulation' },
+        { name: 'Fresh banana leaves (lá chuối)', amount: '8-10 large pieces', note: 'Frozen leaves work. Soften them in hot water so they fold without tearing.' },
+        { name: 'Kitchen string or rubber bands', amount: 'As needed', note: 'Tie tightly so there are no air pockets.' },
+        { name: 'Aluminum foil', amount: 'Optional outer layer', note: 'Optional outer layer that keeps the water out.' },
       ]
     }
   ],

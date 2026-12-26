@@ -31,7 +31,11 @@ export type RecipeData = {
     intro: string;
     ingredientSections: IngredientSection[];
     steps: Step[];
+    swaps?: Swap[];
 };
+
+// "Where to buy in Germany / easy swaps": optional, rendered under the intro
+export type Swap = { need: string; buy: string; swap?: string };
 
 // "1 kg" → 1 + "kg", "½ tsp" → 0.5 + "tsp"; ranges and free text ("3-4 leaves", "to taste") stay as written
 function splitAmount(raw: unknown): { amount: number; unit?: string } {
@@ -71,6 +75,7 @@ function normalizeRecipe(raw: any): RecipeData {
       description: inst.description || inst.details || '',
       tip: inst.tip,
     })) : []),
+    swaps: Array.isArray(raw.swaps) ? raw.swaps : undefined,
   };
 }
 
@@ -334,7 +339,7 @@ const schema = {
             <div style={{ maxWidth: '860px', margin: '44px auto 40px', padding: '0 24px' }}>
                 <div className="border border-[rgba(75,46,26,0.09)]" style={{ background: '#fff', borderRadius: 14, padding: '26px 30px 20px' }}>
                     <div style={{ overflow: 'hidden', maxHeight: introOpen ? 2000 : 90, transition: 'max-height 0.4s ease' }}>
-                        <p style={{ fontFamily: "'DM Sans', sans-serif", color: 'rgba(75,46,26,0.8)', fontSize: 16.5, lineHeight: '30px', margin: 0 }}>
+                        <p style={{ fontFamily: "'DM Sans', sans-serif", color: 'rgba(75,46,26,0.8)', fontSize: 16.5, lineHeight: '30px', margin: 0, whiteSpace: 'pre-line' }}>
                             {recipe.intro}
                         </p>
                     </div>
@@ -347,6 +352,44 @@ const schema = {
                     </button>
                 </div>
             </div>
+            {/* Where to buy in Germany / easy swaps (optional per recipe) */}
+            {recipe.swaps && recipe.swaps.length > 0 && (
+                <section aria-labelledby="fn-swaps-heading" style={{ maxWidth: '860px', margin: '-16px auto 40px', padding: '0 24px' }}>
+                    <motion.div
+                        initial={{ opacity: 0, y: 16 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.15 }}
+                        transition={{ duration: 0.5, ease: 'easeOut' }}
+                        style={{ background: '#FFFBF5', border: '1px solid rgba(217,119,6,0.22)', borderRadius: 14, padding: '24px 28px' }}
+                    >
+                        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 12, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#D97706', margin: '0 0 6px' }}>
+                            Real Vietnamese food, from your supermarket
+                        </p>
+                        <h2 id="fn-swaps-heading" style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(1.35rem, 2.6vw, 1.7rem)', fontWeight: 700, color: '#2D1A0E', margin: '0 0 18px', lineHeight: 1.2 }}>
+                            Where to buy in Germany &amp; easy swaps
+                        </h2>
+                        <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+                            {recipe.swaps.map((s, i) => (
+                                <li
+                                    key={i}
+                                    className="grid gap-1 sm:grid-cols-[190px_1fr] sm:gap-5"
+                                    style={{ padding: '14px 0', borderTop: i === 0 ? 'none' : '1px solid rgba(75,46,26,0.08)' }}
+                                >
+                                    <strong style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 15, color: '#4B2E1A', lineHeight: '24px' }}>{s.need}</strong>
+                                    <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 15, lineHeight: '24px', color: 'rgba(75,46,26,0.82)' }}>
+                                        <span>{s.buy}</span>
+                                        {s.swap && (
+                                            <span style={{ display: 'block', marginTop: 4 }}>
+                                                <span style={{ fontWeight: 700, color: '#D97706' }}>Swap: </span>{s.swap}
+                                            </span>
+                                        )}
+                                    </div>
+                                </li>
+                            ))}
+                        </ul>
+                    </motion.div>
+                </section>
+            )}
             <div id="recipe" aria-hidden style={{ scrollMarginTop: 120 }} />
             {/* Mobile Tab Switcher — segmented control with a sliding pill */}
             <div className='flex min-[769px]:hidden' style={{ position: 'sticky', top: 61, zIndex: 30, background: 'rgba(245,237,227,0.92)', backdropFilter: 'blur(12px)', WebkitBackdropFilter: 'blur(12px)', padding: '10px 16px' }}>

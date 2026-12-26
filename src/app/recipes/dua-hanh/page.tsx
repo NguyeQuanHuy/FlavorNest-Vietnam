@@ -4,7 +4,7 @@ import RecipeLayout from '../_components/RecipeLayout';
 
 const recipeData = {
   title: 'Dưa Hành',
-  subtitle: 'Pickled Pearl Onions — Lactic Acid Fermentation as Controlled Microbial Ecosystem Engineering',
+  subtitle: 'Vietnamese Pickled Shallots for Tết: crunchy, sour, and made with only salt, water and a week of patience',
   heroImage: '/images/recipes/dua-hanh.jpg',
   region: 'Northern' as const,
   difficulty: 'Easy',
@@ -19,34 +19,43 @@ const recipeData = {
 
   introduction: {
     paragraphs: [
-      "Dưa hành is CONTROLLED MICROBIAL ECOSYSTEM ENGINEERING — the deliberate creation of environmental conditions (salt concentration, pH, temperature, oxygen exclusion) that SELECT for beneficial lactic acid bacteria (LAB) while SUPPRESSING spoilage organisms and pathogens, transforming raw Allium onion bulbs into a tangy, crunchy, probiotic condiment through anaerobic carbohydrate catabolism. The process exploits a fundamental principle of microbial ecology: COMPETITIVE EXCLUSION — in any environment, the organism best adapted to the prevailing conditions will outcompete all others for resources. By setting NaCl at 3-5% w/v, the fermentor selects for HALOTOLERANT LAB (which have evolved Na⁺/H⁺ antiporter membrane pumps and compatible solute synthesis pathways to maintain osmotic equilibrium at elevated salt concentrations) while excluding SALT-SENSITIVE spoilage organisms (Pseudomonas, Enterobacteriaceae, most yeasts, and molds) whose cytoplasmic membranes cannot maintain turgor pressure against the osmotic gradient, causing PLASMOLYSIS (cell shrinkage and death as water leaves the cell down its chemical potential gradient). This salt-mediated selection is the FIRST GATE of the preservation system.",
-      "The SECOND GATE is pH DEPRESSION through lactic acid accumulation. LAB ferment the onion's endogenous sugars (glucose 1.5-3%, fructose 1-2%, sucrose 0.5-1%, and the unique Allium fructooligosaccharides — FOS — at 2-8% of dry weight) via the Embden-Meyerhof-Parnas (EMP) glycolytic pathway, producing 2 moles of L-lactic acid per mole of glucose consumed (homofermentative pathway, used by Lactobacillus plantarum and L. acidophilus) or 1 mole of lactic acid + 1 mole of ethanol + 1 mole of CO₂ per mole of glucose (heterofermentative pathway, used by Leuconostoc mesenteroides via the phosphoketolase route). The accumulating lactic acid (pKa 3.86) drops the brine pH from its initial 6.5-7.0 to a final 3.2-3.5 within 5-7 days. At pH < 3.5, the UNDISSOCIATED form of lactic acid (which predominates below pKa — Henderson-Hasselbalch equation predicts 70% undissociated at pH 3.5) crosses the bacterial cell membrane by passive diffusion (unlike the charged lactate anion, which cannot permeate the lipid bilayer). Inside the neutral-pH cytoplasm, the acid DISSOCIATES, releasing H⁺ ions that overwhelm the cell's proton-motive force maintenance system (the F₁F₀-ATPase proton pump consumes 1 ATP per 3-4 H⁺ exported, draining the cell's energy reserves). This intracellular acidification denatures essential enzymes and is lethal to most non-LAB organisms, including foodborne pathogens (Salmonella dies below pH 4.0, E. coli O157:H7 below pH 3.5, Clostridium botulinum spores cannot germinate below pH 4.6). The LAB themselves survive because they express ACID TOLERANCE RESPONSE (ATR) genes: the F₁F₀-ATPase is constitutively overexpressed (3-5× basal level), membrane lipid composition shifts to longer-chain cyclopropane fatty acids (reducing membrane proton permeability by 40-60%), and molecular chaperones (GroEL, DnaK) prevent acid-induced protein denaturation.",
-      "The THIRD GATE is OXYGEN EXCLUSION. The onions must be fully submerged beneath the brine surface, creating an ANAEROBIC environment. This is critical because LAB are FACULTATIVE ANAEROBES (they tolerate oxygen but don't require it and grow optimally without it), while many spoilage organisms — aerobic molds (Aspergillus, Penicillium), oxidative yeasts (Pichia, Candida), and aerobic bacteria (Pseudomonas, Bacillus) — are OBLIGATE AEROBES that cannot grow without molecular oxygen as their terminal electron acceptor. Additionally, oxygen enables OXIDATIVE SPOILAGE reactions: atmospheric O₂ dissolved in the brine (equilibrium concentration ~8 mg/L at 20°C, 1 atm) drives enzymatic browning (polyphenol oxidase converts phenolic compounds to brown o-quinones, which polymerize to melanoidins) and non-enzymatic lipid peroxidation (radical chain reaction: initiation → propagation → termination, producing rancid aldehydes and ketones). Submersion eliminates the O₂ source, and the LAB's metabolic CO₂ production (from heterofermentative species and decarboxylase reactions) creates a protective CARBON DIOXIDE BLANKET above the brine surface (CO₂ is 1.5× denser than air), further displacing any residual oxygen. This triple-gate system — salt + acid + anoxia — makes dưa hành stable for MONTHS at room temperature without refrigeration, the original purpose of Tết preservation in pre-refrigeration Vietnam."
+      "Dưa hành is the small jar of sour, crunchy pickled shallots that sits on every Northern Vietnamese Tết table. It is less a side dish than a counterweight: a bite of dưa hành after a slice of fatty thịt đông, bánh chưng or thịt kho cuts the richness and gets you ready for the next bite. There is even an old Tết couplet about it, \"Thịt mỡ, dưa hành, câu đối đỏ\": fatty pork, pickled shallots and red couplets, the three things that make it feel like Tết.",
+      "The method is simple lacto-fermentation, the same idea as sauerkraut. Peeled shallots go into a 5% salt brine and stay completely under the liquid. Within a few days, natural lactic acid bacteria turn the shallots' own sugar into acid: the brine goes cloudy, small bubbles rise, and the shallots turn sour while staying crisp. No vinegar is needed. After 5 to 7 days at room temperature they are fully sour, and the jar keeps for weeks in the fridge.",
+      "The good news if you live in Europe: everything you need is in an ordinary supermarket. Small shallots (Schalotten) from REWE, Lidl or Aldi work perfectly, salt without iodine is in every spice aisle, and a clip-top glass jar does the job of a clay crock. Start the jar 7 to 10 days before Tết. For Tết 2027 (Saturday 6 February), that means around 27 to 30 January."
     ]
   },
+
+  // Where to buy in Germany / easy swaps (rendered by RecipeLayout under the intro)
+  swaps: [
+    { need: 'Hành củ (small shallots)', buy: 'Schalotten in net bags at REWE, Lidl, Aldi or Edeka. Pick the smallest, firmest ones.', swap: 'Small pearl onions (Perlzwiebeln), or quartered red onions. Red onions turn softer and colour the brine pink.' },
+    { need: 'Coarse sea salt', buy: 'Salt without iodine (Salz ohne Jod, Steinsalz or Meersalz) in the spice aisle.', swap: 'Any salt without iodine or anti-caking agents. Weigh it: 50 g per litre of water.' },
+    { need: 'Nước tro (wood ash water)', buy: 'Not sold in supermarkets.', swap: 'Skip it. Very fresh, firm shallots kept under the brine stay crunchy without it.' },
+    { need: 'Vại sành (clay crock)', buy: 'A 1 to 2 L clip-top or WECK glass jar from the supermarket, dm or Rossmann.', swap: 'A small zip bag filled with brine makes a good weight to keep the shallots under.' },
+    { need: 'Rice wash water (optional)', buy: 'The water from rinsing rice a second time. Any supermarket rice works.', swap: 'Leave it out. The fermentation starts on its own, about a day later.' },
+  ],
 
   ingredients: [
     {
       group: 'Onion Substrate',
       items: [
-        { name: 'Pearl onions or shallots (hành củ)', amount: '1 kg', note: 'Allium cepa var. aggregatum — high fructan FOS content 2-8% dry weight' },
-        { name: 'Wood ash or slaked lime (nước tro)', amount: '2 tbsp in 1L water', note: 'Ca(OH)₂ pre-soak — pectin cross-linking for crunch retention' },
+        { name: 'Pearl onions or shallots (hành củ)', amount: '1 kg', note: 'Small, firm shallots. Peel them but keep the root end so they hold together.' },
+        { name: 'Wood ash or slaked lime (nước tro)', amount: '2 tbsp in 1L water', note: 'Optional, for extra crunch. Rinse the shallots well after soaking. Skip it if you cannot find it.' },
       ]
     },
     {
       group: 'Fermentation Brine',
       items: [
-        { name: 'Coarse sea salt (muối hạt)', amount: '50g per liter water (5% w/v)', note: 'Halotolerance selection gate — Na⁺/H⁺ antiporter threshold' },
-        { name: 'Warm water (35-40°C)', amount: '1 liter', note: 'For salt dissolution — cool to room temperature before use' },
-        { name: 'Granulated sugar', amount: '2 tbsp', note: 'Supplemental fermentable substrate for LAB — accelerates initial pH drop' },
-        { name: 'Rice wash water (nước vo gạo)', amount: '200ml (optional)', note: 'Natural LAB inoculum from rice grain epiphytic microbiome' },
+        { name: 'Coarse sea salt (muối hạt)', amount: '50g per liter water (5% w/v)', note: '5% brine, so weigh it. Use salt without iodine.' },
+        { name: 'Warm water (35-40°C)', amount: '1 liter', note: 'Warm water dissolves the salt faster. Let it cool completely before pouring it over the shallots.' },
+        { name: 'Granulated sugar', amount: '2 tbsp', note: 'Gives the bacteria a quick start, so the shallots turn sour sooner.' },
+        { name: 'Rice wash water (nước vo gạo)', amount: '200ml (optional)', note: 'Optional. The second rinse of rice carries natural bacteria that kick-start the fermentation.' },
       ]
     },
     {
       group: 'Equipment',
       items: [
-        { name: 'Glass jar or ceramic crock (vại sành)', amount: '2-3 liter capacity', note: 'Non-reactive vessel — no metal (Fe²⁺/Cu²⁺ catalyze oxidative browning)' },
-        { name: 'Fermentation weight or plate', amount: '1 piece', note: 'Submersion plate — maintains anaerobic conditions below brine surface' },
+        { name: 'Glass jar or ceramic crock (vại sành)', amount: '2-3 liter capacity', note: 'Glass or ceramic only. Metal can discolour the shallots.' },
+        { name: 'Fermentation weight or plate', amount: '1 piece', note: 'Keeps every shallot under the brine. Anything above the liquid can go mouldy.' },
       ]
     }
   ],

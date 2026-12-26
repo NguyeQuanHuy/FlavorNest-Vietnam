@@ -4,7 +4,7 @@ import RecipeLayout from '../_components/RecipeLayout';
 
 const recipeData = {
   title: 'Bánh Tét',
-  subtitle: 'Cylindrical Sticky Rice Log — The Radial Symmetry Conduction-Optimized Starch Cylinder',
+  subtitle: 'Southern Vietnamese Sticky Rice Log for Tết: rice, mung bean and pork rolled in banana leaves',
   heroImage: '/images/recipes/banh-tet.jpg',
   region: 'Southern' as const,
   difficulty: 'Hard',
@@ -19,44 +19,53 @@ const recipeData = {
 
   introduction: {
     paragraphs: [
-      "Bánh tét is the CYLINDRICAL COUNTERPART to bánh chưng — same ingredients, same hydrothermal starch fusion process, but a fundamentally different GEOMETRY that changes the heat transfer physics, the structural mechanics, and the eating experience. The cylinder is wrapped in banana leaf (not lá dong) and achieves its shape by rolling rather than folding. This cylindrical geometry provides RADIAL SYMMETRY — heat penetrates uniformly from all directions perpendicular to the long axis, meaning the temperature gradient is purely one-dimensional (radial), compared to the THREE-DIMENSIONAL gradient in a cube. For a cylinder of radius R, the center reaches cooking temperature in time t ≈ R²/(4α), where α is thermal diffusivity (~1.5 × 10⁻⁷ m²/s for hydrated glutinous rice). For a typical bánh tét radius of 5cm, t ≈ (0.05)²/(4 × 1.5 × 10⁻⁷) ≈ 4,200 seconds ≈ 70 minutes — meaning the GEOMETRIC CENTER reaches 100°C within the first hour. The remaining 7-9 hours are entirely for the STARCH FUSION process (grain boundary dissolution and amylopectin interpenetration), not for heat penetration. This is more thermally efficient than bánh chưng's cube, where the corners overshoot while the face centers are still equilibrating.",
-      "The BANANA LEAF wrapping (Musa × paradisiaca) creates a different flavor profile than lá dong. Banana leaf's essential oil contains EUGENOL (15-25% of volatiles, the same compound that gives cloves their aroma) and trans-2-HEXENAL (10-20%, a green-leaf aldehyde with a fresh, grassy note). During the 8-10 hour cook, these volatiles infuse into the rice at a rate determined by their PARTITION COEFFICIENTS between the leaf wax and the aqueous rice phase: eugenol (log P = 2.5) preferentially stays in the lipid phase, creating a concentrated aromatic layer at the rice-leaf interface, while hexenal (log P = 1.6) distributes more evenly throughout the rice. This creates a GRADIENT AROMATICS: the outermost rice layer has an intense, clove-like warmth that diminishes toward the center, while the grassy-fresh note is uniformly distributed. Bánh chưng's lá dong provides a different gradient — chlorogenic acid (log P = -0.4) distributes almost entirely in the aqueous phase, creating a uniform vegetal note throughout rather than a surface-concentrated spice aroma.",
-      "The CYLINDRICAL SLICE reveals a different AESTHETIC than bánh chưng's square cross-section. A properly made bánh tét slice is a perfect CIRCLE with CONCENTRIC RINGS: a thin dark-green outer ring (banana leaf chlorophyll infusion), a translucent pale rice annulus, a golden mung bean ring, and a coral-pink pork center — a TARGET PATTERN that is one of the most recognizable images of Vietnamese Tết. Some regional variants add VISUAL COMPLEXITY: banana or coconut strips in the center for a different color pattern, or pandan juice in the rice for a jade-green base. The circular geometry also affects the FILLING-TO-RICE RATIO per bite: because the cross-sectional area scales with r², a slice from the center of a cylinder has a much higher filling fraction than a slice from near the end (where the filling tapers to zero). Vietnamese families traditionally cut bánh tét with the cotton string used to tie it — wrapping the string around the cylinder and pulling to create a clean, compression-free cut that doesn't deform the concentric ring pattern."
+      "Bánh tét is the Southern and Central Vietnamese sister of bánh chưng: the same sticky rice, mung bean and pork belly, but rolled into a long log in banana leaves instead of folded into a square. Cut into rounds, every slice shows rings: green-tinged rice, a yellow circle of mung bean and pork in the centre. Families cook several logs together in the days before Tết, often keeping the pot going through the night, and share them with neighbours and relatives.",
+      "The hard part is not the filling but the rolling and the long cooking. The log has to be rolled tightly and tied firmly, so the rice swells into a dense roll that slices cleanly instead of a soft mess. Traditionally it simmers 8 to 10 hours, always covered with water. Many families abroad now use a pressure cooker, which cuts the time a lot.",
+      "Everything for bánh tét can be found in Germany with one trip to an Asian store: glutinous rice (Klebreis), peeled split mung beans and frozen banana leaves. Pork belly (Schweinebauch) is in every supermarket. For Tết 2027 (Saturday 6 February), cook it on 3 or 4 February. Wrapped bánh tét keeps for about a week in a cool place, and leftover slices are delicious fried until crisp."
     ]
   },
+
+  // Where to buy in Germany / easy swaps (rendered by RecipeLayout under the intro)
+  swaps: [
+    { need: 'Gạo nếp (glutinous rice)', buy: 'Klebreis (sweet rice) in Asian stores, sometimes on the Asia shelf at REWE or Kaufland.', swap: 'No real swap. Normal rice or risotto rice will not hold together.' },
+    { need: 'Đậu xanh (peeled split mung beans)', buy: 'Yellow, peeled split mung beans in Asian stores, not the whole green ones.', swap: 'Whole green mung beans from organic shops work if you soak them overnight and rub off the skins. It takes longer.' },
+    { need: 'Lá chuối (banana leaves)', buy: 'Frozen banana leaves in Asian stores. Thaw, wipe and dip them in hot water so they bend without tearing.', swap: 'Baking paper inside and aluminium foil outside. The log holds its shape, but you lose the leaf aroma and green colour.' },
+    { need: 'Pork belly', buy: 'Fresh Schweinebauch (not smoked) at any supermarket or butcher.', swap: 'Pork neck (Schweinenacken) for a leaner centre.' },
+    { need: 'Big pot and long cooking', buy: 'A large stockpot, or a pressure cooker.', swap: 'A pressure cooker saves many hours. Either way, keep the log fully under water.' },
+  ],
 
   ingredients: [
     {
       group: 'Rice Layer',
       items: [
-        { name: 'Glutinous rice (gạo nếp)', amount: '1 kg', note: 'Soaked 8-12 hr — same hydration protocol as bánh chưng' },
+        { name: 'Glutinous rice (gạo nếp)', amount: '1 kg', note: 'Soak 8 to 12 hours, then drain well.' },
         { name: 'Salt', amount: '1 tsp' },
-        { name: 'Pandan extract (optional)', amount: '2 tbsp', note: 'Jade-green variant — 2-acetyl-1-pyrroline aromatic' },
+        { name: 'Pandan extract (optional)', amount: '2 tbsp', note: 'Optional, for a green, fragrant rice layer.' },
       ]
     },
     {
       group: 'Mung Bean Layer',
       items: [
-        { name: 'Split mung beans', amount: '400g', note: 'Soaked, steamed, mashed — concentric ring' },
+        { name: 'Split mung beans', amount: '400g', note: 'Peeled and split. Soak, steam and mash.' },
         { name: 'Sugar', amount: '2 tbsp' },
         { name: 'Salt', amount: '½ tsp' },
-        { name: 'Coconut cream', amount: '3 tbsp', note: 'Southern richness — MCT lauric acid' },
+        { name: 'Coconut cream', amount: '3 tbsp', note: 'The Southern touch: makes the bean layer richer.' },
       ]
     },
     {
       group: 'Pork Filling',
       items: [
-        { name: 'Pork belly', amount: '500g', note: '30-40% fat — radial center core' },
+        { name: 'Pork belly', amount: '500g', note: 'Cut into long strips that run the length of the log.' },
         { name: 'Shallots (minced)', amount: '3' },
         { name: 'Fish sauce', amount: '2 tbsp' },
         { name: 'Black pepper', amount: '1 tsp' },
-        { name: 'Five-spice powder', amount: '½ tsp', note: 'Southern accent — star anise dominant' },
+        { name: 'Five-spice powder', amount: '½ tsp', note: 'Optional Southern accent.' },
       ]
     },
     {
       group: 'Wrapping',
       items: [
-        { name: 'Banana leaves', amount: '20-30 large pieces', note: 'Blanched — eugenol + hexenal aromatic system' },
+        { name: 'Banana leaves', amount: '20-30 large pieces', note: 'Frozen leaves work. Soften them in hot water before rolling.' },
         { name: 'Kitchen string or bamboo strips', amount: 'As needed' },
       ]
     }

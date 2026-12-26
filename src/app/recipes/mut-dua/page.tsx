@@ -4,7 +4,7 @@ import RecipeLayout from '../_components/RecipeLayout';
 
 const recipeData = {
   title: 'Mứt Dừa',
-  subtitle: 'Candied Coconut Ribbons — Capillary-Driven Sugar Infiltration Through Copra Fiber Matrix',
+  subtitle: 'Vietnamese Candied Coconut Ribbons for Tết: soft, chewy and lightly frosted',
   heroImage: '/images/recipes/mut-dua.jpg',
   region: 'Southern' as const,
   difficulty: 'Medium',
@@ -19,27 +19,35 @@ const recipeData = {
 
   introduction: {
     paragraphs: [
-      "Mứt dừa is a CAPILLARY-DRIVEN SUGAR INFILTRATION process — the exploitation of coconut endosperm's natural POROUS FIBER MATRIX to draw concentrated sucrose syrup into the tissue through capillary action, followed by surface crystallization to produce ribbons of sweet, chewy coconut with a frosted sugar exterior. The coconut meat (copra, the solid endosperm of Cocos nucifera) is not a homogeneous solid but a COMPOSITE MATERIAL: a continuous CELLULOSE-HEMICELLULOSE FIBER NETWORK (comprising ~3% of wet weight, organized as interwoven microfibrils 3-5nm in diameter bundled into macrofibrils 10-50μm) filled with a PARENCHYMA MATRIX of large, thin-walled cells (50-200μm diameter) packed with LIPID BODIES (oil bodies, oleosomes — spherical organelles 1-5μm diameter, each consisting of a triacylglycerol core surrounded by a phospholipid monolayer embedded with oleosins, structural proteins that prevent coalescence). The fresh coconut meat's composition — 35-45% water, 30-35% fat (primarily lauric acid C12:0 at 45-50% of total fatty acids), 3-4% protein, 3-4% fiber, and 6-8% carbohydrate — makes it simultaneously a fat-rich, fiber-structured, water-containing substrate that responds uniquely to sugar processing.",
-      "The SUGAR INFILTRATION mechanism exploits the coconut's dual porosity: MACROPORES (the ruptured cell lumens created during shredding/slicing, diameter 50-200μm) and MICROPORES (the interstitial spaces between cellulose microfibrils in the cell wall, diameter 5-50nm). When sliced coconut is immersed in hot sucrose syrup, two transport mechanisms operate simultaneously: (1) CONVECTIVE FLOW through macropores — the syrup fills the large cell cavities rapidly (minutes) driven by the hydrostatic pressure of the surrounding syrup and the CAPILLARY PRESSURE generated at the curved liquid-air meniscus within the pore (P_cap = 2γ·cos θ/r ≈ 1.5 kPa for a 100μm pore with syrup surface tension γ ≈ 75 mN/m and contact angle θ ≈ 30° on the hydrophilic cellulose wall). (2) DIFFUSIVE PENETRATION through micropores — sucrose molecules (hydrodynamic radius ~0.47nm) diffuse into the nanoscale spaces between cellulose microfibrils at D ≈ 1-5 × 10⁻¹¹ m²/s (10-100× slower than free-solution diffusion, restricted by the tortuous path through the fiber network). This dual-rate infiltration produces a GRADED SUGAR PROFILE across the ribbon thickness: the outer zone (0-1mm depth) reaches sugar equilibrium within 30-60 minutes, while the inner core requires 2-3 hours for full penetration — the gradual cooking time of mứt dừa allows COMPLETE INFILTRATION so every fiber is saturated with sugar.",
-      "The SENSORY ARCHITECTURE of mứt dừa is defined by the interplay between its THREE STRUCTURAL COMPONENTS: (1) the SUGAR CRYSTAL COATING (surface frost, as in mứt gừng) providing initial sweetness and visual whiteness; (2) the FAT BODIES within the parenchyma cells, providing RICHNESS — when the ribbon is chewed, the ruptured cells release their MCT-rich oil (lauric acid C12:0, capric acid C10:0, caprylic acid C8:0), which coats the tongue with a CREAMY, COOLING sensation (MCTs have a lower melting point than LCTs — coconut oil melts at 24-26°C, just below mouth temperature, producing a characteristic mouth-cooling effect as the latent heat of melting absorbs thermal energy from the oral mucosa); and (3) the FIBER SCAFFOLD providing CHEWINESS — the cellulose-hemicellulose network resists mastication (cellulose's tensile strength ~500-1,000 MPa, comparable to structural steel), requiring 15-25 chewing cycles per piece versus 5-10 for mứt gừng, extending the flavor release duration proportionally. This extended chewing is not a textural defect but a DESIGN FEATURE — it ensures prolonged contact between the sweet-fatty coconut bolus and the taste receptors, maximizing hedonic impact per piece."
+      "Mứt dừa, candied coconut ribbons, is the most colourful part of the Tết sweet tray: white, pandan green, and sometimes pink or purple from natural colourings. It comes from the South, from the coconut country around Bến Tre, but today it is made all over Vietnam for the Lunar New Year. Good mứt dừa is soft and chewy inside with a thin, dry sugar coat outside, never hard and never sticky.",
+      "The method is simple. Long, thin ribbons of fresh coconut are cooked gently with sugar and a little water until the syrup is absorbed, then stirred on very low heat until the sugar dries on the surface. Patience on low heat is everything: high heat browns the coconut and makes it tough.",
+      "In Germany, whole brown coconuts are sold at REWE, Kaufland and Edeka for most of the year. Pick a heavy one that sloshes when you shake it, a sign the meat is still fresh. Dried coconut chips (Kokoschips) and desiccated coconut will not work, because they are too dry to become soft and chewy. Mứt dừa keeps for about two weeks in an airtight box, so make it in the last week or two before Tết."
     ]
   },
+
+  // Where to buy in Germany / easy swaps (rendered by RecipeLayout under the intro)
+  swaps: [
+    { need: 'Cơm dừa (fresh coconut)', buy: 'Whole brown coconut (Kokosnuss) at REWE, Kaufland or Edeka. Choose a heavy one with water sloshing inside and dry, clean eyes.', swap: 'Frozen grated coconut from Asian stores gives a crumbly version, not ribbons. Dried coconut chips do not work.' },
+    { need: 'Lá dứa (pandan)', buy: 'Frozen pandan leaves or pandan paste in Asian stores.', swap: 'A few drops of pandan extract. A pinch of matcha gives the green colour, with a different taste.' },
+    { need: 'Natural colours', buy: 'Beetroot juice (Rote-Bete-Saft) at REWE, dm or Rossmann for pink; butterfly pea tea from Asian stores for blue and purple.', swap: 'Leave them out. Plain white mứt dừa is the classic.' },
+    { need: 'Cutting the ribbons', buy: 'A Y-shaped vegetable peeler (Sparschäler) cuts long, even ribbons far more easily than a knife.' },
+  ],
 
   ingredients: [
     {
       group: 'Coconut Preparation',
       items: [
-        { name: 'Fresh mature coconut meat (cơm dừa già)', amount: '500g (approximately 2 coconuts)', note: 'Mature endosperm 11-12 months — firm, white, high fat 30-35%' },
-        { name: 'Pandan leaves (lá dứa)', amount: '3-4 leaves (optional)', note: 'For green-tinted variant — 2-acetyl-1-pyrroline aromatic infusion' },
-        { name: 'Red food coloring or beetroot juice', amount: 'As needed (optional)', note: 'For Tết multicolor presentation — traditional red/green/white trio' },
+        { name: 'Fresh mature coconut meat (cơm dừa già)', amount: '500g (approximately 2 coconuts)', note: 'Firm, white meat from a heavy, fresh coconut. Peel off the brown skin for white ribbons.' },
+        { name: 'Pandan leaves (lá dứa)', amount: '3-4 leaves (optional)', note: 'Optional, for green ribbons and a soft, vanilla-like aroma.' },
+        { name: 'Red food coloring or beetroot juice', amount: 'As needed (optional)', note: 'Optional, for the traditional pink ribbons.' },
       ]
     },
     {
       group: 'Crystallization Syrup',
       items: [
-        { name: 'Granulated white sugar', amount: '350g (0.7:1 sugar-to-coconut ratio)', note: 'Lower ratio than mứt gừng — coconut fat provides its own preservation' },
-        { name: 'Coconut water or plain water', amount: '100ml', note: 'Minimal — coconut meat releases water during osmotic exchange' },
-        { name: 'Vanilla extract', amount: '1 tsp (optional)', note: 'Vanillin aromatic complement to coconut lactones' },
+        { name: 'Granulated white sugar', amount: '350g (0.7:1 sugar-to-coconut ratio)', note: 'Less sugar than candied ginger, so the coconut stays soft.' },
+        { name: 'Coconut water or plain water', amount: '100ml', note: 'Only a little. The coconut releases its own water as it cooks.' },
+        { name: 'Vanilla extract', amount: '1 tsp (optional)', note: 'Optional, rounds out the coconut flavour.' },
       ]
     }
   ],

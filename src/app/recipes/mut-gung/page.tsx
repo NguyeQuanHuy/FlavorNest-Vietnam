@@ -4,7 +4,7 @@ import RecipeLayout from '../_components/RecipeLayout';
 
 const recipeData = {
   title: 'Mứt Gừng',
-  subtitle: 'Candied Ginger — Supersaturated Sucrose Crystallization on a Gingerol-to-Shogaol Pungency Gradient',
+  subtitle: 'Vietnamese Candied Ginger for Tết: sweet, sugar-frosted slices with a warming bite',
   heroImage: '/images/recipes/mut-gung.jpg',
   region: 'Northern' as const,
   difficulty: 'Medium',
@@ -19,27 +19,35 @@ const recipeData = {
 
   introduction: {
     paragraphs: [
-      "Mứt gừng is a CONTROLLED CRYSTALLIZATION process — the deliberate manipulation of sucrose supersaturation kinetics to deposit a DRY, OPAQUE SUGAR SHELL onto sliced ginger rhizome while simultaneously transforming the rhizome's pungency profile through THERMAL ISOMERIZATION of gingerols to shogaols. The crystallization mechanism exploits a phase transition: sucrose dissolved in water at elevated temperature (solubility 487g/100mL at 100°C) is cooled while coating the ginger slices, and as the solution crosses the METASTABLE ZONE BOUNDARY (the supersaturation level at which spontaneous nucleation begins, approximately 1.3× saturation concentration at the given temperature), sucrose molecules begin depositing onto the ginger surface as CRYSTALLINE NUCLEI. These nuclei grow into the characteristic FROSTED, OPAQUE COATING — millions of microcrystals (5-50μm diameter) scattering light diffusely from the surface, producing the white matte appearance that distinguishes properly crystallized mứt gừng from the translucent, glassy appearance of failed candying (where the sugar remained in solution or formed an amorphous glass rather than crystalline deposit).",
-      "The PUNGENCY TRANSFORMATION is equally precise: raw ginger's primary pungent compound is [6]-GINGEROL (1-[4'-hydroxy-3'-methoxyphenyl]-5-hydroxy-3-decanone, MW 294.4 Da), a vanilloid receptor (TRPV1) agonist with a binding affinity Ki ≈ 20-50 μM — it produces a WARM, SHARP, WET heat sensation localized in the oral cavity because its β-hydroxy ketone structure makes it relatively HYDROPHILIC (log P ≈ 2.5), keeping it dissolved in the aqueous salivary film rather than partitioning into the lipid-rich oral mucosa. During the prolonged cooking at 100-110°C, gingerol undergoes THERMAL DEHYDRATION — the β-hydroxy group eliminates water (an E1cb elimination mechanism, with the base being the carbonyl oxygen acting as an intramolecular proton acceptor), producing [6]-SHOGAOL (1-[4'-hydroxy-3'-methoxyphenyl]-4-decenal-3-one), which has an α,β-unsaturated carbonyl (conjugated enone) that makes it MORE LIPOPHILIC (log P ≈ 3.8) and a STRONGER TRPV1 agonist (Ki ≈ 5-15 μM, 3-4× more potent than gingerol). Shogaol produces a DEEPER, DRIER, MORE LINGERING heat because its lipophilicity drives it to PARTITION INTO the oral mucosal membrane (partition coefficient between membrane lipid and aqueous saliva is ~10× higher than gingerol's), where it activates TRPV1 receptors embedded in the membrane for a prolonged duration. The gingerol-to-shogaol conversion follows first-order kinetics with a rate constant k ≈ 0.02-0.05 min⁻¹ at 100°C, achieving 30-50% conversion during the typical 60-90 minute cooking — enough to shift the pungency profile from sharp-wet to warm-dry without eliminating the original gingerol character entirely.",
-      "The CULTURAL TIMING of mứt gừng — made specifically for Tết — encodes THERMOGENIC MEDICINE: ginger's TRPV1 activation triggers a systemic sympathetic nervous response (the same heat-sensing pathway that capsaicin activates) including peripheral vasodilation (skin blood flow increases 20-40%, producing a sensation of WARMTH) and increased thermogenesis (brown adipose tissue activation via β3-adrenergic signaling, raising metabolic rate 5-10% for 2-3 hours post-ingestion). In Northern Vietnam's Tết season (late January-February, average temperature 15-18°C, humidity 80-90%), this thermogenic effect serves a real physiological function — the candied ginger warms the body from within during the cold, damp lunar New Year celebrations. The sugar coating serves dual purposes: it PRESERVES the ginger (water activity aw drops to 0.65-0.70 in the crystallized product, below the 0.80 threshold for most spoilage organisms) and it MODULATES the pungency delivery (sucrose molecules temporarily occupy TRPV1 receptor-adjacent taste receptor sites, creating a 2-3 second sweet lead before the pungent hit — the characteristic sweet-then-hot temporal profile that makes mứt gừng addictively snackable rather than medicinally harsh)."
+      "Mứt gừng is candied ginger, one of the classic sweets on the Tết tray (khay mứt) that families set out for guests over the Lunar New Year. Thin slices of ginger are simmered in syrup, then stirred over low heat until the sugar dries into a white frosting. It tastes sweet first and hot second, as the ginger warmth arrives a few seconds later. That is why it is so loved in the cold Northern winter, eaten with a cup of hot green tea.",
+      "The trick is in two places. First, soaking the sliced ginger in salted water and blanching it takes away the harsh, raw burn while keeping a pleasant heat. Second, the sugar has to dry slowly: once the syrup thickens, keep stirring on very low heat until it turns from clear and sticky to dry and white. Rush it and the ginger stays sticky; let it get too hot and the sugar turns into caramel.",
+      "You do not need an Asian store for this one. Fresh ginger (Ingwer) and white sugar are in every German supermarket. Look for plump, smooth ginger with thin skin, which is easier to slice and less fibrous. Mứt gừng keeps for about a month in an airtight jar, so you can make it two or three weeks before Tết."
     ]
   },
+
+  // Where to buy in Germany / easy swaps (rendered by RecipeLayout under the intro)
+  swaps: [
+    { need: 'Gừng (ginger)', buy: 'Ingwer at any supermarket. Choose large, plump, smooth pieces; organic (Bio) ginger often has thinner skin.', swap: 'Young ginger with pink tips, sold in Asian stores in winter, is milder and less fibrous.' },
+    { need: 'Phèn chua (alum, optional)', buy: 'Sold as Alaun in some pharmacies (Apotheke), not in supermarkets.', swap: 'Skip it. The slices are a little less crisp but taste the same.' },
+    { need: 'White sugar', buy: 'Weißer Zucker (Kristallzucker) at any supermarket.', swap: 'Avoid brown sugar and honey: brown sugar makes it darker and stickier, honey will not dry at all.' },
+    { need: 'Chanh (lime)', buy: 'Limetten at REWE, Lidl or Aldi.', swap: 'Lemon juice works the same.' },
+  ],
 
   ingredients: [
     {
       group: 'Ginger Preparation',
       items: [
-        { name: 'Fresh mature ginger rhizome (gừng già)', amount: '500g', note: 'Mature (9-12 months) — higher gingerol content 1.5-3% vs young ginger 0.5-1%' },
-        { name: 'Fine salt', amount: '1 tbsp', note: 'Osmotic pre-treatment for cell rupture and bitterness extraction' },
-        { name: 'Alum (phèn chua) — optional', amount: '½ tsp', note: 'Al³⁺ pectin cross-linking for crunch retention' },
+        { name: 'Fresh mature ginger rhizome (gừng già)', amount: '500g', note: 'Large, plump pieces are easier to slice thinly (2 to 3 mm).' },
+        { name: 'Fine salt', amount: '1 tbsp', note: 'For soaking the slices. It tames the raw, harsh heat.' },
+        { name: 'Alum (phèn chua) — optional', amount: '½ tsp', note: 'Optional, keeps the slices crisp. Skip it if you cannot find it.' },
       ]
     },
     {
       group: 'Crystallization Syrup',
       items: [
-        { name: 'Granulated white sugar', amount: '400g (0.8:1 sugar-to-ginger ratio)', note: 'Sucrose — the crystallizable disaccharide' },
-        { name: 'Water', amount: '150ml', note: 'Dissolution medium — evaporated during candying' },
-        { name: 'Fresh lime juice', amount: '1 tbsp (optional)', note: 'Citric acid — partial inversion to glucose+fructose inhibiting premature crystallization' },
+        { name: 'Granulated white sugar', amount: '400g (0.8:1 sugar-to-ginger ratio)', note: 'Plain white sugar dries into the classic white frosting.' },
+        { name: 'Water', amount: '150ml', note: 'Just enough to dissolve the sugar. It cooks off.' },
+        { name: 'Fresh lime juice', amount: '1 tbsp (optional)', note: 'Optional. Stops the syrup from crystallising too early.' },
       ]
     }
   ],
