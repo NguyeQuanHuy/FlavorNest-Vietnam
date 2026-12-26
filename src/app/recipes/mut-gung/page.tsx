@@ -21,7 +21,8 @@ const recipeData = {
     paragraphs: [
       "Mứt gừng is candied ginger, one of the classic sweets on the Tết tray (khay mứt) that families set out for guests over the Lunar New Year. Thin slices of ginger are simmered in syrup, then stirred over low heat until the sugar dries into a white frosting. It tastes sweet first and hot second, as the ginger warmth arrives a few seconds later. That is why it is so loved in the cold Northern winter, eaten with a cup of hot green tea.",
       "The trick is in two places. First, soaking the sliced ginger in salted water and blanching it takes away the harsh, raw burn while keeping a pleasant heat. Second, the sugar has to dry slowly: once the syrup thickens, keep stirring on very low heat until it turns from clear and sticky to dry and white. Rush it and the ginger stays sticky; let it get too hot and the sugar turns into caramel.",
-      "You do not need an Asian store for this one. Fresh ginger (Ingwer) and white sugar are in every German supermarket. Look for plump, smooth ginger with thin skin, which is easier to slice and less fibrous. Mứt gừng keeps for about a month in an airtight jar, so you can make it two or three weeks before Tết."
+      "You do not need an Asian store for this one. Fresh ginger (Ingwer) and white sugar are in every German supermarket. Look for plump, smooth ginger with thin skin, which is easier to slice and less fibrous. Mứt gừng keeps for about a month in an airtight jar, so you can make it two or three weeks before Tết.",
+      "Photo: \"Candied ginger\" by François Nguyen, CC BY 2.0, via Wikimedia Commons."
     ]
   },
 

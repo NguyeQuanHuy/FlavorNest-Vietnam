@@ -21,7 +21,8 @@ const recipeData = {
     paragraphs: [
       "Mứt dừa, candied coconut ribbons, is the most colourful part of the Tết sweet tray: white, pandan green, and sometimes pink or purple from natural colourings. It comes from the South, from the coconut country around Bến Tre, but today it is made all over Vietnam for the Lunar New Year. Good mứt dừa is soft and chewy inside with a thin, dry sugar coat outside, never hard and never sticky.",
       "The method is simple. Long, thin ribbons of fresh coconut are cooked gently with sugar and a little water until the syrup is absorbed, then stirred on very low heat until the sugar dries on the surface. Patience on low heat is everything: high heat browns the coconut and makes it tough.",
-      "In Germany, whole brown coconuts are sold at REWE, Kaufland and Edeka for most of the year. Pick a heavy one that sloshes when you shake it, a sign the meat is still fresh. Dried coconut chips (Kokoschips) and desiccated coconut will not work, because they are too dry to become soft and chewy. Mứt dừa keeps for about two weeks in an airtight box, so make it in the last week or two before Tết."
+      "In Germany, whole brown coconuts are sold at REWE, Kaufland and Edeka for most of the year. Pick a heavy one that sloshes when you shake it, a sign the meat is still fresh. Dried coconut chips (Kokoschips) and desiccated coconut will not work, because they are too dry to become soft and chewy. Mứt dừa keeps for about two weeks in an airtight box, so make it in the last week or two before Tết.",
+      "Photo: candied coconut ribbons at a Ho Chi Minh City market (\"Ho Chi Minh Trip-197\") by amrufm, CC BY 2.0, via Wikimedia Commons."
     ]
   },
 
