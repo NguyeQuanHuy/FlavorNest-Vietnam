@@ -18,6 +18,21 @@ export interface Story {
 
 export const STORIES: Story[] = [
     {
+        slug: 'where-to-buy-vietnamese-ingredients-germany',
+        category: 'Food Guide',
+        categoryColor: 'amber',
+        title: `Where to Buy Vietnamese Ingredients in Germany`,
+        subtitle: 'Supermarkets, Asian shops and the German words you need',
+        excerpt: `Most of a Vietnamese meal is already in a German supermarket. Here is where to find the rest, from REWE and Lidl to Go Asia and Berlin's Dong Xuan Center, plus how to read a fish sauce label.`,
+        image: '/images/stories/cho-rau-ha-noi.jpg',
+        imageAlt: 'Bundles of fresh herbs and vegetables at a morning market in Hanoi',
+        tag: `Germany`,
+        tagColor: 'amber',
+        readTime: '8 min read',
+        publishedAt: 'December 27, 2026',
+        featured: false,
+    },
+    {
         slug: 'tet-dinner-from-supermarket',
         category: 'Food Guide',
         categoryColor: 'amber',

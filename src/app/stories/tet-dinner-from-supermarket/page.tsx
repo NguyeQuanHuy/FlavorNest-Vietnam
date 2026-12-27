@@ -208,7 +208,7 @@ export default function TetDinnerFromSupermarketPage() {
                 ]} />
 
                 <H2 id="shopping">Your shopping list</H2>
-                <P>Tap an item to tick it off. Stock differs from shop to shop, so look in the world-food aisle of a large supermarket before you make a separate trip.</P>
+                <P>Tap an item to tick it off. Stock differs from shop to shop, so look in the world-food aisle of a large supermarket before you make a separate trip. Not sure where to go? See <A href="/stories/where-to-buy-vietnamese-ingredients-germany">where to buy Vietnamese ingredients in Germany</A>.</P>
                 <Checklist title="Supermarket" items={SUPERMARKET} />
                 <Checklist title="Asian shop or world-food aisle" items={ASIAN_SHOP} />
 
