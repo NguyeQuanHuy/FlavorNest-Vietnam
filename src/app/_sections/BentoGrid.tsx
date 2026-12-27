@@ -182,11 +182,11 @@ function RecipeCard({ r, big = false, i }: { r: RecipeItem; big?: boolean; i: nu
   return (
     <motion.div {...reveal(i)} className={big ? 'col-span-2 lg:col-span-6 lg:row-span-2' : 'col-span-1 lg:col-span-3'}>
       <Link href={`/recipes/${r.slug}`} className={cardBase} style={{ textDecoration: 'none', background: '#EFE7DC' }}>
-        <div className={big ? 'relative h-full min-h-[340px] lg:min-h-[460px]' : 'relative aspect-[4/5] h-full sm:aspect-auto sm:min-h-[220px]'}>
+        <div className={big ? 'relative h-full min-h-[340px] lg:min-h-0' : 'relative aspect-[4/5] h-full sm:aspect-auto sm:min-h-[220px] lg:min-h-0'}>
           <Image src={r.image} alt={r.title} fill sizes={big ? '(max-width:1024px) 100vw, 600px' : '(max-width:1024px) 50vw, 300px'} quality={82} className={imgZoom} />
           <Shade strong={big} />
           <Pill>{r.tag}</Pill>
-          <div className={`absolute inset-x-0 bottom-0 ${big ? 'p-6 sm:p-8' : 'p-4'}`}>
+          <div className={`absolute inset-x-0 bottom-0 ${big ? 'p-6 sm:p-8 lg:p-6' : 'p-4'}`}>
             <p className="mb-1 truncate text-[12px] italic" style={{ ...serif, color: 'rgba(245,237,227,0.75)' }}>{r.subtitle}</p>
             <h3 className={`font-bold leading-tight text-white ${big ? 'text-[28px] sm:text-[34px]' : 'line-clamp-2 text-[17px]'}`} style={serif}>
               {r.title}
@@ -196,7 +196,7 @@ function RecipeCard({ r, big = false, i }: { r: RecipeItem; big?: boolean; i: nu
               <span aria-hidden>·</span> {r.difficulty}
             </p>
             {big && (
-              <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[13px] font-semibold transition-colors group-hover:bg-[#D97706] group-hover:text-white" style={{ color: '#2D1A0E' }}>
+              <span className="mt-5 lg:mt-4 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[13px] font-semibold transition-colors group-hover:bg-[#D97706] group-hover:text-white" style={{ color: '#2D1A0E' }}>
                 Cook this <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
               </span>
             )}
@@ -212,7 +212,7 @@ function StoryHero({ s }: { s: StoryItem }) {
   return (
     <motion.div {...reveal(0)} className="lg:col-span-7 lg:row-span-2">
       <Link href={`/stories/${s.slug}`} className={cardBase} style={{ textDecoration: 'none', background: '#EFE7DC' }}>
-        <div className="relative h-full min-h-[380px] lg:min-h-[520px]">
+        <div className="relative h-full min-h-[380px] lg:min-h-0">
           <Image src={s.image} alt={s.title} fill sizes="(max-width:1024px) 100vw, 700px" quality={85} className={imgZoom} />
           <Shade strong />
           <Pill>{s.category}</Pill>
@@ -270,21 +270,31 @@ export default function BentoGrid({
   ]
 
   return (
-    <section aria-labelledby="featured-heading" className="px-5 py-20 sm:px-6 lg:py-28" style={{ background: '#F5EDE3', fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+    <section aria-labelledby="featured-heading" className="px-5 py-20 sm:px-6 lg:py-8" style={{ background: '#F5EDE3', fontFamily: "'DM Sans', system-ui, sans-serif" }}>
       <div className="mx-auto max-w-[1200px]">
 
         {/* ── Header ── */}
-        <motion.div {...reveal(0)} className="mb-10 flex flex-wrap items-end justify-between gap-6">
+        <motion.div {...reveal(0)} className="mb-10 flex flex-wrap items-end justify-between gap-6 lg:mb-5">
           <div>
-            <div className="mb-4 flex items-center gap-2">
+            <div className="mb-4 flex items-center gap-2 lg:mb-2">
               <span className="h-px w-8" style={{ background: '#D97706' }} />
               <span className="text-[11px] font-bold uppercase" style={{ color: '#D97706', letterSpacing: '0.18em' }}>Editor&apos;s picks</span>
             </div>
-            <h2 id="featured-heading" className="font-bold leading-[1.04]" style={{ ...serif, fontSize: 'clamp(2.1rem, 4.6vw, 3.4rem)', color: '#2D1A0E' }}>
+            <h2 id="featured-heading" className="font-bold leading-[1.04]" style={{ ...serif, fontSize: 'clamp(2.1rem, 3.4vw, 2.75rem)', color: '#2D1A0E' }}>
               Cooked, tested &amp; <em style={{ color: '#D97706' }}>loved</em>
             </h2>
           </div>
 
+          <div className="flex items-center gap-5">
+          {/* Desktop: "browse all" sits in the header so the whole section fits one screen */}
+          <Link
+            href={tab === 'recipes' ? '/recipes' : '/stories'}
+            className="group hidden items-center gap-1.5 text-[14px] font-semibold transition-colors hover:text-[#B45309] lg:inline-flex"
+            style={{ color: '#2D1A0E', textDecoration: 'none' }}
+          >
+            {tab === 'recipes' ? 'Browse all recipes' : 'Read all stories'}
+            <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+          </Link>
           {/* Segmented control */}
           <div role="tablist" aria-label="Show" className="flex rounded-full bg-white p-1 shadow-[0_2px_10px_-4px_rgba(75,46,26,0.2)]">
             {TABS.map(t => {
@@ -305,6 +315,7 @@ export default function BentoGrid({
                 </button>
               )
             })}
+          </div>
           </div>
         </motion.div>
 
@@ -348,14 +359,17 @@ export default function BentoGrid({
               </div>
 
               {/* Desktop: editorial bento */}
-              <div className="hidden gap-4 lg:grid lg:grid-cols-12">
+              {/* Heights follow the viewport so header + grid fit one laptop screen (navbar 68px) */}
+              <div className="hidden gap-3 lg:grid lg:grid-cols-12 lg:grid-rows-2" style={{ height: 'clamp(260px, calc(84svh - 250px), 460px)' }}>
                 {RECIPES.slice(0, 5).map((r, i) => (
                   <RecipeCard key={r.slug} r={r} big={i === 0} i={i} />
                 ))}
+              </div>
+              <div className="mt-3 hidden gap-3 lg:grid lg:grid-cols-12">
                 {RECIPES.slice(5, 8).map((r, i) => (
                   <motion.div key={r.slug} {...reveal(i + 5)} className="lg:col-span-4">
                     <Link href={`/recipes/${r.slug}`} className={cardBase} style={{ textDecoration: 'none', background: '#EFE7DC' }}>
-                      <div className="relative aspect-[16/10]">
+                      <div className="relative" style={{ height: 'clamp(110px, 16svh, 160px)' }}>
                         <Image src={r.image} alt={r.title} fill sizes="400px" quality={80} className={imgZoom} />
                         <Shade />
                         <Pill>{r.tag}</Pill>
@@ -379,7 +393,7 @@ export default function BentoGrid({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.3, ease: EASE }}
-              className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:grid-rows-2"
+              className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:grid-rows-2 lg:h-[clamp(380px,calc(100svh-260px),520px)]"
             >
               <StoryHero s={STORIES[0]} />
               <StorySide s={STORIES[1]} i={1} />
@@ -389,7 +403,7 @@ export default function BentoGrid({
         </AnimatePresence>
 
         {/* ── Footer link ── */}
-        <div className="mt-10 flex justify-center">
+        <div className="mt-10 flex justify-center lg:hidden">
           <Link
             href={tab === 'recipes' ? '/recipes' : '/stories'}
             className="group inline-flex items-center gap-2 rounded-full border border-[rgba(75,46,26,0.18)] bg-white px-7 py-3.5 text-[14px] font-semibold transition-all hover:border-[#2D1A0E] hover:bg-[#2D1A0E] hover:text-white"
