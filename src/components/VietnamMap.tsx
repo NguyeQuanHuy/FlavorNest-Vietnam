@@ -66,7 +66,8 @@ const REGIONS: Region[] = ['north', 'central', 'south'];
 const GRATICULE = [{ lat: '20°N', y: 231 }, { lat: '15°N', y: 561 }, { lat: '10°N', y: 891 }];
 
 const EASE = [0.22, 1, 0.36, 1] as const;
-const CARD_W = 248;
+const CARD_W = 264;
+const CARD_GAP = 36; // space between the map edge and the card
 
 export default function VietnamMap({ region, size = 200, variant = 'hero' }: Props) {
     const uid = useId().replace(/[^a-zA-Z0-9_-]/g, '');
@@ -111,7 +112,7 @@ export default function VietnamMap({ region, size = 200, variant = 'hero' }: Pro
     };
     const leave = () => {
         if (leaveTimer.current) clearTimeout(leaveTimer.current);
-        leaveTimer.current = setTimeout(() => setHovered(null), 140);
+        leaveTimer.current = setTimeout(() => setHovered(null), 280);
     };
     const pin = (code: string) => {
         if (!isHero) return;
@@ -127,16 +128,30 @@ export default function VietnamMap({ region, size = 200, variant = 'hero' }: Pro
 
     // Card anchor (px inside the map box)
     const scale = boxW / VB.w;
+    const mapH = boxW * (VB.h / VB.w);
     const card = shown && (() => {
         const px = (shown.center.x - VB.x) * scale;
         const py = (shown.center.y - VB.y) * scale;
-        // prefer the side with more room on screen, then keep the card inside the viewport
-        const roomRight = view.vw - (view.left + px);
-        const onRight = roomRight > CARD_W + 40 || roomRight > view.left + px;
-        let left = onRight ? px + 18 : px - 18 - CARD_W;
-        left = Math.max(12 - view.left, Math.min(left, view.vw - 12 - view.left - CARD_W));
-        const top = Math.max(-20, Math.min(py - 40, boxW * (VB.h / VB.w) - 220));
-        return { left, top, side: onRight ? 'right' : 'left' };
+        // Put the card OUTSIDE the map so it never hides the province being explored:
+        // beside the map on the side with more screen room, or below it on narrow screens.
+        const need = CARD_W + CARD_GAP + 12;
+        const roomLeft = view.left;
+        const roomRight = view.vw - (view.left + boxW);
+        // prefer the side nearest the province, so the mouse can reach the card without crossing other provinces
+        const near: 'left' | 'right' = px < boxW / 2 ? 'left' : 'right';
+        const far: 'left' | 'right' = near === 'left' ? 'right' : 'left';
+        const fits = (s: 'left' | 'right') => (s === 'left' ? roomLeft : roomRight) >= need;
+        const mode: 'left' | 'right' | 'below' = fits(near) ? near : fits(far) ? far : 'below';
+        if (mode === 'below') {
+            const left = Math.max(12 - view.left, Math.min((boxW - CARD_W) / 2, view.vw - 12 - view.left - CARD_W));
+            return { left, top: mapH + 14, side: 'right' as const, mode, px, py, lx: 0, ly: 0 };
+        }
+        const left = mode === 'left' ? -CARD_GAP - CARD_W : boxW + CARD_GAP;
+        const top = Math.max(-10, Math.min(py - 52, mapH - 250));
+        // leader line ends at the card edge, level with the province name
+        const lx = mode === 'left' ? left + CARD_W : left;
+        const ly = top + 40;
+        return { left, top, side: mode, mode, px, py, lx, ly };
     })();
 
     const fillFor = (p: ProvinceShape, isActive: boolean) => {
@@ -335,21 +350,52 @@ export default function VietnamMap({ region, size = 200, variant = 'hero' }: Pro
 
                 {/* ── Specialty card ── */}
                 <AnimatePresence>
+                    {/* Marker on the province + leader line to the card beside the map */}
+                    {isHero && shown && card && (
+                        <motion.svg
+                            key={`lead-${shown.code}`}
+                            aria-hidden
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            exit={{ opacity: 0, transition: { duration: 0.12 } }}
+                            width={boxW} height={mapH}
+                            style={{ position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none', zIndex: 29 }}
+                        >
+                            {card.mode !== 'below' && (
+                                <motion.line
+                                    x1={card.px} y1={card.py} x2={card.lx} y2={card.ly}
+                                    stroke="#B45309" strokeWidth={1.5} strokeDasharray="4 4" strokeLinecap="round"
+                                    initial={{ pathLength: 0 }} animate={{ pathLength: 1 }}
+                                    transition={{ duration: 0.3, ease: EASE }}
+                                />
+                            )}
+                            <motion.circle
+                                cx={card.px} cy={card.py} fill="none" stroke="#D97706" strokeWidth={2}
+                                initial={{ r: 6, opacity: 0.9 }} animate={{ r: 18, opacity: 0 }}
+                                transition={{ duration: 1.6, repeat: Infinity, ease: 'easeOut' }}
+                            />
+                            <circle cx={card.px} cy={card.py} r={6} fill="#2D1A0E" stroke="#FFF7EB" strokeWidth={2.5} />
+                        </motion.svg>
+                    )}
                     {isHero && shown && card && (
                         <motion.div
                             key={shown.code}
                             role="dialog"
                             aria-label={`${shown.name} specialties`}
-                            initial={{ opacity: 0, x: card.side === 'right' ? -8 : 8, scale: 0.97 }}
-                            animate={{ opacity: 1, x: 0, scale: 1 }}
-                            exit={{ opacity: 0, scale: 0.97, transition: { duration: 0.12 } }}
+                            initial={card.mode === 'below' ? { opacity: 0, y: 24 } : { opacity: 0, x: card.side === 'right' ? -8 : 8, scale: 0.97 }}
+                            animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+                            exit={card.mode === 'below' ? { opacity: 0, y: 24, transition: { duration: 0.15 } } : { opacity: 0, scale: 0.97, transition: { duration: 0.12 } }}
                             transition={{ duration: 0.22, ease: EASE }}
                             onMouseEnter={() => { if (leaveTimer.current) clearTimeout(leaveTimer.current); setHovered(shown.code); }}
                             onMouseLeave={leave}
                             style={{
-                                position: 'absolute', left: card.left, top: card.top, width: CARD_W, zIndex: 30,
-                                background: 'rgba(255,252,247,0.97)', backdropFilter: 'blur(10px)',
-                                border: '1px solid rgba(75,46,26,0.10)', borderRadius: 16,
+                                // narrow screens: a bottom sheet fixed to the viewport, so the map above stays fully visible
+                                ...(card.mode === 'below'
+                                    ? { position: 'fixed', left: 12, right: 12, bottom: 76, maxWidth: 420, margin: '0 auto', zIndex: 1000, maxHeight: '55vh', overflowY: 'auto' }
+                                    : { position: 'absolute', left: card.left, top: card.top, width: CARD_W, zIndex: 30 }),
+                                background: '#FFFCF7',
+                                border: '1px solid rgba(75,46,26,0.12)', borderRadius: 16,
+                                borderTop: '3px solid #D97706',
                                 boxShadow: '0 24px 48px -12px rgba(45,26,14,0.28), 0 4px 12px rgba(45,26,14,0.08)',
                                 padding: '14px 16px 12px', fontFamily: "'DM Sans', system-ui, sans-serif", color: '#2D1A0E',
                                 textAlign: 'left',
@@ -386,8 +432,8 @@ export default function VietnamMap({ region, size = 200, variant = 'hero' }: Pro
                                     <>
                                         <span style={{ color: d.slug ? '#D97706' : 'rgba(75,46,26,0.3)', fontSize: 10, flexShrink: 0, transform: 'translateY(-1px)' }}>●</span>
                                         <span style={{ flex: 1, minWidth: 0 }}>
-                                            <span className="fnm-dish-vi" style={{ display: 'block', fontSize: 14, fontWeight: 700, transition: 'color .2s' }}>{d.vi}</span>
-                                            <span style={{ display: 'block', fontSize: 11.5, color: 'rgba(75,46,26,0.6)', marginTop: 1 }}>
+                                            <span className="fnm-dish-vi" style={{ display: 'block', fontSize: 15, fontWeight: 700, transition: 'color .2s' }}>{d.vi}</span>
+                                            <span style={{ display: 'block', fontSize: 12.5, color: 'rgba(75,46,26,0.68)', marginTop: 1 }}>
                                                 {d.en}{d.from ? ` · ${d.from}` : ''}
                                             </span>
                                         </span>
