@@ -277,12 +277,13 @@ export default function PhoBoRecipePage() {
                         <span style={{ color: '#D97706', fontWeight: 600 }}>Hanoi Beef Pho</span>
                     </div>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 48, alignItems: 'center' }}>
+                    <div className="grid grid-cols-1 items-center gap-7 lg:grid-cols-2 lg:gap-12">
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.6 }}
-                            style={{ position: 'relative', height: 520, borderRadius: 24, overflow: 'hidden' }}
+                            className="relative h-[300px] sm:h-[400px] lg:h-[520px]"
+                            style={{ borderRadius: 24, overflow: 'hidden', boxShadow: '0 24px 60px rgba(45,26,14,0.18)' }}
                         >
                             <Image
                                 src="/images/recipes/pho-bo.jpg"
@@ -318,7 +319,7 @@ export default function PhoBoRecipePage() {
                             </p>
 
                             {/* Stats grid */}
-                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 14, padding: 22, background: 'white', borderRadius: 16, border: '1px solid rgba(75,46,26,0.07)' }}>
+                            <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-4" style={{ padding: 22, background: 'white', borderRadius: 16, border: '1px solid rgba(75,46,26,0.07)' }}>
                                 {[
                                     ['⏱', '10 hr', 'Total time'],
                                     ['📊', 'Medium', 'Difficulty'],
@@ -332,6 +333,31 @@ export default function PhoBoRecipePage() {
                                     </div>
                                 ))}
                             </div>
+
+                            {/* Jump-to chips: show what's on this long page (Don Norman: discoverability) */}
+                            <nav aria-label="Jump to section" className="mt-5 flex flex-wrap gap-2">
+                                {[
+                                    ['#ingredients', '🧺 Ingredients'],
+                                    ['#method', '🔥 9 steps'],
+                                    ['#where-to-buy', '🛒 Where to buy in Germany'],
+                                    ['#pho-family', '🍜 Other pho'],
+                                    ['#faq', '❓ FAQ'],
+                                ].map(([href, label], i) => (
+                                    <motion.a
+                                        key={href}
+                                        href={href}
+                                        initial={{ opacity: 0, y: 8 }}
+                                        animate={{ opacity: 1, y: 0 }}
+                                        transition={{ duration: 0.35, delay: 0.3 + i * 0.06 }}
+                                        whileHover={{ y: -2 }}
+                                        whileTap={{ scale: 0.96 }}
+                                        className="inline-flex items-center px-3.5 py-2"
+                                        style={{ borderRadius: 100, background: i === 2 ? '#D97706' : 'white', color: i === 2 ? 'white' : '#4B2E1A', fontSize: 13, fontWeight: 600, textDecoration: 'none', border: '1px solid rgba(75,46,26,0.12)', boxShadow: '0 2px 8px rgba(75,46,26,0.06)' }}
+                                    >
+                                        {label}
+                                    </motion.a>
+                                ))}
+                            </nav>
                         </motion.div>
                     </div>
                 </section>
@@ -366,9 +392,9 @@ export default function PhoBoRecipePage() {
 
                 {/* ── RECIPE MAIN ── */}
                 <section style={{ maxWidth: 1200, margin: '0 auto', padding: '64px 24px 80px' }}>
-                    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 400px) minmax(0, 1fr)', gap: 56, alignItems: 'start' }}>
-                        {/* ── INGREDIENTS SIDEBAR (sticky) ── */}
-                        <aside style={{ position: 'sticky', top: 100 }}>
+                    <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)] lg:gap-14">
+                        {/* ── INGREDIENTS SIDEBAR (sticky on desktop only) ── */}
+                        <aside id="ingredients" className="scroll-mt-24 lg:sticky lg:top-[100px]">
                             <div style={{ background: 'white', borderRadius: 24, padding: '28px 28px 24px', border: '1px solid rgba(75,46,26,0.07)', boxShadow: '0 4px 24px rgba(75,46,26,0.06)' }}>
                                 <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.18em', color: '#D97706', textTransform: 'uppercase', marginBottom: 8 }}>
                                     Ingredients
@@ -466,7 +492,7 @@ export default function PhoBoRecipePage() {
                         </aside>
 
                         {/* ── INSTRUCTIONS ── */}
-                        <div>
+                        <div id="method" className="scroll-mt-24">
                             <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.18em', color: '#D97706', textTransform: 'uppercase', marginBottom: 12 }}>
                                 Method
                             </div>
@@ -577,7 +603,7 @@ export default function PhoBoRecipePage() {
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 20 }}>
                             {[
-                                { icon: '🦴', title: 'Quality of bones', body: 'Get marrow bones and knuckle bones from a real butcher. Supermarket bones are too clean — the broth needs collagen and fat.' },
+                                { icon: '🦴', title: 'Quality of bones', body: 'Ask the supermarket meat counter for Markknochen and knuckle bones (order a day ahead). Clean, meatless bones give a thin broth — the broth needs collagen and fat.' },
                                 { icon: '🔥', title: 'Char, do not roast', body: 'The onion and ginger must be blackened over an open flame. Oven-roasting gives sweetness but no smoke. The smoke is the soul.' },
                                 { icon: '💧', title: 'Cold water start', body: 'Always start the broth in cold water. Hot water seals the bones and prevents the deep flavor extraction.' },
                                 { icon: '🌡️', title: 'Bare simmer only', body: 'If the surface is bubbling actively, the heat is too high. You want a barely-trembling surface for 10 hours straight.' },
@@ -616,7 +642,8 @@ export default function PhoBoRecipePage() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, margin: '-40px' }}
                                 transition={{ duration: 0.4, delay: (i % 3) * 0.05 }}
-                                style={{ background: 'white', borderRadius: 16, padding: '18px 20px', border: '1px solid rgba(75,46,26,0.08)' }}
+                                whileHover={{ y: -4, boxShadow: '0 14px 30px rgba(75,46,26,0.10)' }}
+                                style={{ background: 'white', borderRadius: 16, padding: '18px 20px', border: '1px solid rgba(75,46,26,0.08)', borderTop: '3px solid #D97706' }}
                             >
                                 <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: 17, fontWeight: 700, color: '#2D1A0E', margin: '0 0 6px', lineHeight: 1.3 }}>{s.need}</h3>
                                 {s.ask !== '—' && (
@@ -642,21 +669,32 @@ export default function PhoBoRecipePage() {
                         </h2>
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 12 }}>
-                        {PHO_FAMILY.map(p => (
-                            <Link
+                        {PHO_FAMILY.map((p, i) => (
+                            <motion.div
                                 key={p.href}
-                                href={p.href}
-                                style={{ display: 'block', background: '#F5EDE3', borderRadius: 14, padding: '16px 18px', textDecoration: 'none', border: '1px solid rgba(75,46,26,0.06)' }}
+                                initial={{ opacity: 0, y: 10 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, margin: '-30px' }}
+                                transition={{ duration: 0.35, delay: (i % 3) * 0.05 }}
+                                whileHover={{ y: -3 }}
                             >
-                                <span style={{ display: 'block', fontFamily: "'Playfair Display', serif", fontSize: 16.5, fontWeight: 700, color: '#2D1A0E', marginBottom: 4 }}>{p.title} →</span>
-                                <span style={{ fontSize: 13.5, color: 'rgba(75,46,26,0.65)', lineHeight: 1.55 }}>{p.note}</span>
-                            </Link>
+                                <Link
+                                    href={p.href}
+                                    className="group h-full"
+                                    style={{ display: 'block', background: '#F5EDE3', borderRadius: 14, padding: '16px 18px', textDecoration: 'none', border: '1px solid rgba(75,46,26,0.06)' }}
+                                >
+                                    <span style={{ display: 'block', fontFamily: "'Playfair Display', serif", fontSize: 16.5, fontWeight: 700, color: '#2D1A0E', marginBottom: 4 }}>
+                                        {p.title} <span className="inline-block transition-transform group-hover:translate-x-1" style={{ color: '#D97706' }}>→</span>
+                                    </span>
+                                    <span style={{ fontSize: 13.5, color: 'rgba(75,46,26,0.65)', lineHeight: 1.55 }}>{p.note}</span>
+                                </Link>
+                            </motion.div>
                         ))}
                     </div>
                 </section>
 
                 {/* ── FAQ — SEO gold for "how to / can I" queries ── */}
-                <section style={{ maxWidth: 760, margin: '0 auto', padding: '80px 24px' }}>
+                <section id="faq" className="scroll-mt-24" style={{ maxWidth: 760, margin: '0 auto', padding: '80px 24px' }}>
                     <div style={{ marginBottom: 40 }}>
                         <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.18em', color: '#D97706', textTransform: 'uppercase', marginBottom: 12 }}>
                             Questions & Substitutions
