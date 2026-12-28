@@ -19,5 +19,5 @@ export default async function ConfirmPage({ searchParams }: { searchParams: Prom
     if (sub.status !== 'CONFIRMED') {
         await prisma.subscriber.update({ where: { id: sub.id }, data: { status: 'CONFIRMED', confirmedAt: new Date() } })
     }
-    return <NewsletterStatus tone="ok" title="You’re in! 🎉" body="Your email is confirmed. New Vietnamese recipes and kitchen stories will come straight to your inbox — you can unsubscribe with one click from any email." />
+    return <NewsletterStatus tone="ok" title="You’re in! 🎉" body="Your email is confirmed. New Vietnamese recipes and kitchen stories will come straight to your inbox — you can unsubscribe with one click from any email. Your free Vietnamese Pantry Checklist for Germany is ready below." cta={{ href: '/newsletter/pantry-checklist', label: 'Get your free pantry checklist →' }} />
 }
