@@ -37,7 +37,7 @@ const MENU = [
     {
         vi: 'Bánh Chưng or Bánh Tét',
         en: 'Sticky rice cake with mung bean and pork',
-        why: 'The one dish that says Tết more than any other. It also needs around 12 hours of boiling.',
+        why: 'The one dish that says Tết more than any other. It also needs 8 to 10 hours of boiling, or about 3 hours in a pressure cooker.',
         swap: 'Buy it. Asian shops often sell it, sometimes frozen, in the weeks before Tết. Ask early.',
         slug: 'banh-chung',
         image: '/images/recipes/banh-chung.jpg',
@@ -163,7 +163,7 @@ export default function TetDinnerFromSupermarketPage() {
                 </P>
                 <P>
                     For what each dish means, read{' '}
-                    <A href="/stories/tet-food-traditions">what Vietnamese families eat at Tết and why</A>. This page is about getting it cooked.
+                    <A href="/stories/tet-food-traditions">what Vietnamese families eat at Tết and why</A>. This page is about getting it cooked. All the key dates, with a countdown, are in <A href="/stories/tet-2027">Tết 2027: when is Vietnamese New Year</A>.
                 </P>
 
                 <H2 id="menu">The menu for six</H2>

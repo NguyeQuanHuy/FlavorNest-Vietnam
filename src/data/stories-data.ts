@@ -18,6 +18,21 @@ export interface Story {
 
 export const STORIES: Story[] = [
     {
+        slug: 'tet-2027',
+        category: 'Food Guide',
+        categoryColor: 'amber',
+        title: `Tết 2027: When Is Vietnamese New Year?`,
+        subtitle: 'Key dates, a live countdown and what to cook',
+        excerpt: `Tết 2027 falls on Saturday 6 February, the start of the Year of the Goat. The dates that matter, a countdown, and a three-week cooking plan that works in a German kitchen.`,
+        image: '/images/recipes/banh-chung.jpg',
+        imageAlt: 'Square bánh chưng rice cakes wrapped in green leaves for Vietnamese New Year',
+        tag: `Tết 2027`,
+        tagColor: 'amber',
+        readTime: '6 min read',
+        publishedAt: 'December 28, 2026',
+        featured: true,
+    },
+    {
         slug: 'where-to-buy-vietnamese-ingredients-germany',
         category: 'Food Guide',
         categoryColor: 'amber',

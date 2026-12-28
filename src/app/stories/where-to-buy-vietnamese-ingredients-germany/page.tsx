@@ -260,7 +260,7 @@ export default function WhereToBuyVietnameseIngredientsGermanyPage() {
                     Tết falls on Saturday 6 February 2027. Asian shops start stocking bánh chưng, bánh tét, giò lụa and candied fruit in the weeks before, and the last weekend gets crowded. Shop for dry goods by mid-January, and ask your shop when the rice cakes arrive so you can reserve one.
                 </P>
                 <P>
-                    For a full menu, shopping list and day-by-day plan, see <A href="/stories/tet-dinner-from-supermarket">Tết dinner from your supermarket</A>. To make the classics yourself: <A href="/recipes/banh-tet">bánh tét</A>, <A href="/recipes/gio-lua">giò lụa</A>, <A href="/recipes/dua-hanh">dưa hành</A>, <A href="/recipes/mut-gung">mứt gừng</A>.
+                    All the dates and a countdown are in <A href="/stories/tet-2027">Tết 2027: when is Vietnamese New Year</A>. For a full menu, shopping list and day-by-day plan, see <A href="/stories/tet-dinner-from-supermarket">Tết dinner from your supermarket</A>. To make the classics yourself: <A href="/recipes/banh-tet">bánh tét</A>, <A href="/recipes/gio-lua">giò lụa</A>, <A href="/recipes/dua-hanh">dưa hành</A>, <A href="/recipes/mut-gung">mứt gừng</A>.
                 </P>
 
                 <H2 id="faq">Questions</H2>
