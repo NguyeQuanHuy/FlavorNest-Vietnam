@@ -3,7 +3,6 @@
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import { useState } from 'react';
 
 // ── Recipe data ──
@@ -101,6 +100,80 @@ const STEPS = [
     },
 ];
 
+// ── Where to buy in Germany & easy swaps (pillar: supermarket promise) ──
+const SWAPS = [
+    { need: 'Beef bones (marrow & knuckle)', ask: 'Rinderknochen / Markknochen', where: 'Meat counter at REWE or Edeka (order 1–2 days ahead), Metro, or a Turkish butcher.', swap: 'No bones at all? Use 1.5 kg Beinscheibe (beef shank slices, packed in most supermarkets) — the marrow in the centre does the same job.' },
+    { need: 'Brisket for slicing', ask: 'Rinderbrust', where: 'Meat counter, or packed as Suppenfleisch.', swap: 'Beinscheibe or Suppenfleisch. Take it out after 90 minutes so it stays tender.' },
+    { need: 'Raw beef for the top', ask: 'Rinderhüfte or Roastbeef', where: 'Packed Roastbeef or Hüftsteak in any supermarket.', swap: 'Freeze 30 minutes, then slice paper-thin. Or ask the counter: "bitte ganz dünn, wie für Carpaccio".' },
+    { need: 'Rock sugar', ask: 'Kandiszucker (weißer Kandis)', where: 'Tea aisle of every German supermarket.', swap: 'Brauner Kandis also works — it adds a light caramel note.' },
+    { need: 'Star anise, cinnamon, cloves, coriander & fennel seeds', ask: 'Sternanis, Zimtstange, Gewürznelken, Koriandersamen, Fenchelsamen', where: 'Spice shelf at REWE, Edeka, Kaufland.', swap: 'Toast them whole. Ground spices make the broth muddy.' },
+    { need: 'Black cardamom (thảo quả)', ask: 'Schwarzer Kardamom', where: 'Asia-Markt or Go Asia only.', swap: 'Leave it out and add half an extra cinnamon stick.' },
+    { need: 'Pho noodles', ask: 'Reisbandnudeln (3–5 mm)', where: 'Asia shelf in the supermarket; fresh bánh phở in the Go Asia fridge.', swap: 'Use the flat ones, not glass noodles (Glasnudeln).' },
+    { need: 'Thai basil, cilantro, sprouts, lime', ask: 'Thai-Basilikum, frischer Koriander, Mungobohnensprossen, Limetten', where: 'Koriander, sprouts and limes at REWE/Edeka; Thai basil at the Asia-Markt.', swap: 'Normal Basilikum plus a few mint leaves comes close to Thai basil.' },
+    { need: 'An open flame for charring', ask: '—', where: 'Most German kitchens cook on induction or ceramic.', swap: 'Char the onion and ginger cut-side down in a dry cast-iron pan, or under the oven grill (Grillfunktion) until black in spots.' },
+];
+
+// ── The pho family: every pho page on FlavorNest, linked from this pillar ──
+const PHO_FAMILY = [
+    { href: '/recipes/vietnamese-chicken-pho', title: 'Chicken Pho (Phở Gà)', note: 'Lighter and done in about 2 hours. A good first pho.' },
+    { href: '/recipes/hanoi-beef-pho', title: 'Weekend Hanoi Beef Pho', note: 'A shorter beef version, about 3½ hours.' },
+    { href: '/recipes/pho-duoi-bo', title: 'Oxtail Pho (Phở Đuôi Bò)', note: 'Richer broth, meat that falls off the bone.' },
+    { href: '/recipes/pho-sai-gon', title: 'Saigon-style Pho', note: 'Sweeter broth, big herb plate, sprouts and hoisin.' },
+    { href: '/recipes/vegetarian-pho', title: 'Vegetarian Pho', note: 'Mushroom and tofu, fully plant-based.' },
+    { href: '/recipes/pho-xao-bo', title: 'Stir-fried Beef Pho (Phở Xào Bò)', note: 'Same noodles, no broth, 30 minutes.' },
+    { href: '/recipes/pho-cuon-bac-ninh', title: 'Pho Rolls (Phở Cuốn)', note: 'Uncut noodle sheets rolled around beef and herbs.' },
+    { href: '/recipes/pho-chua-lang-son', title: 'Sour Pho from Lạng Sơn (Phở Chua)', note: 'Served cool with a sweet-sour dressing.' },
+    { href: '/how-to/pho-noodles-scratch', title: 'How to Make Pho Noodles from Scratch', note: 'Rice batter, steamed sheets, cut by hand.' },
+    { href: '/stories/culture/pho-history', title: 'The 100-Year History of Pho', note: 'How a noodle soup became a national identity.' },
+    { href: '/stories/travel/pho-hanoi', title: 'Where to Eat Pho in Hanoi', note: 'For when you go back — or go for the first time.' },
+];
+
+// ── FAQ (rendered below + FAQPage schema) ──
+const FAQS = [
+    {
+        q: 'Can I make pho in a slow cooker or Instant Pot?',
+        a: 'Yes — and the Instant Pot is genuinely excellent for this. Pressure cook the bones at high pressure for 2-3 hours after blanching. The broth will be slightly less aromatic than a 10-hour simmer, but the depth is remarkable for the time. A slow cooker on low for 10-12 hours also works beautifully. A German Schnellkochtopf works the same way.',
+    },
+    {
+        q: 'Where can I buy beef bones for pho in Germany?',
+        a: 'Ask for Rinderknochen or Markknochen at the meat counter of REWE or Edeka — most need one or two days\' notice. Metro and Turkish butchers usually have them in stock. If you find none, 1.5 kg of Beinscheibe (beef shank slices with marrow in the centre) from the normal meat shelf makes a very good broth on its own.',
+    },
+    {
+        q: 'What can I use instead of rock sugar?',
+        a: 'Kandiszucker. White Kandis from the tea aisle is the closest match to Vietnamese rock sugar; brown Kandis adds a light caramel taste. Plain sugar works too — use about a third less, because it tastes sweeter.',
+    },
+    {
+        q: 'Is it OK to skip the black cardamom?',
+        a: 'Yes, but the broth will lack one specific note — a smoky, faintly camphor quality that black cardamom (thảo quả) brings. If you can find it at an Asian grocer, get a small bag. Half a pod per pot is enough. Without it, increase the cinnamon slightly.',
+    },
+    {
+        q: 'What is the best beef cut for the raw slices on top?',
+        a: 'Eye of round is traditional — lean, easy to slice paper-thin when partially frozen. In Germany, Rinderhüfte or packed Roastbeef is the easiest to find. Beef tenderloin works if budget allows. Avoid fatty cuts here; the fat doesn\'t render in the brief broth contact and will taste raw.',
+    },
+    {
+        q: 'Can I freeze the broth?',
+        a: 'Absolutely. Freeze in 1-liter portions. The broth keeps for 3 months frozen and reheats beautifully — just bring to a hard boil before serving. This is how many Vietnamese families eat pho on a weeknight: cook on the weekend, reheat on a weeknight.',
+    },
+    {
+        q: 'Why does my pho broth look cloudy?',
+        a: 'Three likely reasons: 1) You did not blanch the bones, or did not rinse them thoroughly afterward. 2) The broth came to a hard boil during simmering. 3) You stirred or disturbed the pot during cooking. Strain through cheesecloth and chill overnight — most of the cloudy fat will rise and solidify, and you can lift it off.',
+    },
+    {
+        q: 'Is Hanoi pho different from Saigon pho?',
+        a: 'Yes, significantly. Hanoi pho is clearer, more subtle, served without bean sprouts, hoisin, or sriracha — just the broth, noodles, beef, and a few herbs. Saigon pho is sweeter, with a larger herb plate, bean sprouts, hoisin, and chili sauce. This recipe is the Hanoi version. For Saigon-style, add 50% more rock sugar and serve with the full southern garnish platter.',
+    },
+];
+
+const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map(f => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+};
+
 // ── Recipe Schema for Google Rich Snippets ──
 const recipeSchema = {
     '@context': 'https://schema.org',
@@ -178,10 +251,16 @@ export default function PhoBoRecipePage() {
 
     return (
         <>
-            <Script
+            {/* plain <script> so the JSON-LD is in the server HTML (next/script in a client page only injects after hydration) */}
+            <script
                 id="pho-bo-recipe-schema"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(recipeSchema) }}
+            />
+            <script
+                id="pho-bo-faq-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
             />
 
             <main style={{ minHeight: '100vh', background: '#FAFAF7', fontFamily: "'DM Sans', system-ui, sans-serif", paddingTop: 88 }}>
@@ -515,6 +594,67 @@ export default function PhoBoRecipePage() {
                     </div>
                 </section>
 
+                {/* ── WHERE TO BUY IN GERMANY & EASY SWAPS ── */}
+                <section id="where-to-buy" style={{ maxWidth: 1000, margin: '0 auto', padding: '80px 20px 8px' }}>
+                    <div style={{ marginBottom: 32 }}>
+                        <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.18em', color: '#D97706', textTransform: 'uppercase', marginBottom: 12 }}>
+                            From your supermarket
+                        </div>
+                        <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(28px, 4vw, 38px)', fontWeight: 700, color: '#2D1A0E', margin: '0 0 10px' }}>
+                            Where to Buy Pho Ingredients in Germany & Easy Swaps
+                        </h2>
+                        <p style={{ fontSize: 15, color: 'rgba(75,46,26,0.7)', lineHeight: 1.75, margin: 0, maxWidth: 680 }}>
+                            Almost everything for this pho is on a normal REWE, Edeka or Kaufland shelf. Only black cardamom and Thai basil need an Asia-Markt — and both have a swap.
+                            {' '}<Link href="/stories/where-to-buy-vietnamese-ingredients-germany" style={{ color: '#D97706', fontWeight: 600 }}>Full guide: where to buy Vietnamese ingredients in Germany →</Link>
+                        </p>
+                    </div>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 14 }}>
+                        {SWAPS.map((s, i) => (
+                            <motion.div
+                                key={s.need}
+                                initial={{ opacity: 0, y: 12 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, margin: '-40px' }}
+                                transition={{ duration: 0.4, delay: (i % 3) * 0.05 }}
+                                style={{ background: 'white', borderRadius: 16, padding: '18px 20px', border: '1px solid rgba(75,46,26,0.08)' }}
+                            >
+                                <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: 17, fontWeight: 700, color: '#2D1A0E', margin: '0 0 6px', lineHeight: 1.3 }}>{s.need}</h3>
+                                {s.ask !== '—' && (
+                                    <p style={{ fontSize: 12.5, fontWeight: 700, color: '#D97706', margin: '0 0 8px' }}>Ask for: {s.ask}</p>
+                                )}
+                                <p style={{ fontSize: 14, color: 'rgba(75,46,26,0.75)', lineHeight: 1.65, margin: '0 0 8px' }}>{s.where}</p>
+                                <p style={{ fontSize: 13.5, color: '#4B2E1A', lineHeight: 1.6, margin: 0, background: '#FDF8F0', borderRadius: 10, padding: '8px 12px' }}>
+                                    <strong>Swap:</strong> {s.swap}
+                                </p>
+                            </motion.div>
+                        ))}
+                    </div>
+                </section>
+
+                {/* ── THE PHO FAMILY — pillar hub links ── */}
+                <section id="pho-family" style={{ maxWidth: 1000, margin: '0 auto', padding: '72px 20px 0' }}>
+                    <div style={{ marginBottom: 28 }}>
+                        <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '0.18em', color: '#D97706', textTransform: 'uppercase', marginBottom: 12 }}>
+                            The complete pho guide
+                        </div>
+                        <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(28px, 4vw, 38px)', fontWeight: 700, color: '#2D1A0E', margin: 0 }}>
+                            Every Kind of Pho, One Bowl at a Time
+                        </h2>
+                    </div>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 12 }}>
+                        {PHO_FAMILY.map(p => (
+                            <Link
+                                key={p.href}
+                                href={p.href}
+                                style={{ display: 'block', background: '#F5EDE3', borderRadius: 14, padding: '16px 18px', textDecoration: 'none', border: '1px solid rgba(75,46,26,0.06)' }}
+                            >
+                                <span style={{ display: 'block', fontFamily: "'Playfair Display', serif", fontSize: 16.5, fontWeight: 700, color: '#2D1A0E', marginBottom: 4 }}>{p.title} →</span>
+                                <span style={{ fontSize: 13.5, color: 'rgba(75,46,26,0.65)', lineHeight: 1.55 }}>{p.note}</span>
+                            </Link>
+                        ))}
+                    </div>
+                </section>
+
                 {/* ── FAQ — SEO gold for "how to / can I" queries ── */}
                 <section style={{ maxWidth: 760, margin: '0 auto', padding: '80px 24px' }}>
                     <div style={{ marginBottom: 40 }}>
@@ -527,32 +667,7 @@ export default function PhoBoRecipePage() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-                        {[
-                            {
-                                q: 'Can I make pho in a slow cooker or Instant Pot?',
-                                a: 'Yes — and the Instant Pot is genuinely excellent for this. Pressure cook the bones at high pressure for 2-3 hours after blanching. The broth will be slightly less aromatic than a 10-hour simmer, but the depth is remarkable for the time. A slow cooker on low for 10-12 hours also works beautifully.',
-                            },
-                            {
-                                q: 'Is it OK to skip the black cardamom?',
-                                a: 'Yes, but the broth will lack one specific note — a smoky, faintly camphor quality that black cardamom (thảo quả) brings. If you can find it at an Asian grocer, get a small bag. Half a pod per pot is enough. Without it, increase the cinnamon slightly.',
-                            },
-                            {
-                                q: 'What is the best beef cut for the raw slices on top?',
-                                a: 'Eye of round is traditional — lean, easy to slice paper-thin when partially frozen. Beef tenderloin works if budget allows. Avoid fatty cuts here; the fat doesn\'t render in the brief broth contact and will taste raw.',
-                            },
-                            {
-                                q: 'Can I freeze the broth?',
-                                a: 'Absolutely. Freeze in 1-liter portions. The broth keeps for 3 months frozen and reheats beautifully — just bring to a hard boil before serving. This is how many Vietnamese families pho on a weeknight: weekend cook, weeknight reheat.',
-                            },
-                            {
-                                q: 'Why does my pho broth look cloudy?',
-                                a: 'Three likely reasons: 1) You did not blanch the bones, or did not rinse them thoroughly afterward. 2) The broth came to a hard boil during simmering. 3) You stirred or disturbed the pot during cooking. Strain through cheesecloth and chill overnight — most of the cloudy fat will rise and solidify, and you can lift it off.',
-                            },
-                            {
-                                q: 'Is Hanoi pho different from Saigon pho?',
-                                a: 'Yes, significantly. Hanoi pho is clearer, more subtle, served without bean sprouts, hoisin, or sriracha — just the broth, noodles, beef, and a few herbs. Saigon pho is sweeter, with a larger herb plate, bean sprouts, hoisin, and chili sauce. This recipe is the Hanoi version. For Saigon-style, add 50% more rock sugar and serve with the full southern garnish platter.',
-                            },
-                        ].map((faq, i) => (
+                        {FAQS.map((faq, i) => (
                             <details
                                 key={i}
                                 style={{

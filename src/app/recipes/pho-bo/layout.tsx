@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
     title: 'Authentic Hanoi Beef Pho Recipe (Phở Bò)',
     description:
-        'The complete traditional Hanoi-style beef pho recipe. 10-hour clear bone broth scented with star anise, charred ginger, and cinnamon. Tested in a real home kitchen. Step-by-step with pro tips and FAQ.',
+        'Hanoi beef pho with a clear bone broth, cooked with German supermarket ingredients: where to buy beef bones, easy swaps, 9 steps and FAQ.',
     keywords: [
         'vietnamese pho recipe',
         'authentic pho recipe',
