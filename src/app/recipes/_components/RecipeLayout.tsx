@@ -104,6 +104,8 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     const [introOpen, setIntroOpen] = useState(false);
     const pathname = usePathname() || '';
     const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && Date.now() < TET_UNTIL;
+    // pages written as `recipeData` without a slug field (nem-ran, che-kho …) take it from the URL
+    const slug = recipe.slug || pathname.split('/').pop() || '';
     const [activeTab, setActiveTab] = useState<'ingredients'|'instructions'>('ingredients');
     // Mobile tabs: remember direction for the slide-in, and bring the tab bar back to the top
     // (instead of leaving the reader mid-way down the new panel)
@@ -242,7 +244,7 @@ const schema = {
                     ))}
                 </ol>
                 <p style={{ marginTop: '16pt', paddingTop: '6pt', borderTop: '1px solid #999', fontSize: '9pt', color: '#555' }}>
-                    FlavorNest Vietnam · flavor-nest-vietnam.vercel.app/recipes/{recipe.slug}
+                    FlavorNest Vietnam · flavor-nest-vietnam.vercel.app/recipes/{slug}
                 </p>
             </article>
                 {/* Breadcrumb Navigation */}
@@ -298,7 +300,7 @@ const schema = {
                         ))}
                     </div>
                     <div style={{ marginTop: 26 }}>
-                        <ShareButtons path={`/recipes/${recipe.slug}`} title={recipe.title} image={recipe.heroImage} />
+                        <ShareButtons path={`/recipes/${slug}`} title={recipe.title} image={recipe.heroImage} />
                     </div>
                     <div className="fn-no-print" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 16 }}>
                         <a
@@ -326,7 +328,7 @@ const schema = {
                 <div className="order-1 lg:order-2 group" style={{ position: 'relative', height: 'clamp(240px, 35vw, 460px)', borderRadius: 16, overflow: 'hidden', boxShadow: '0 20px 48px rgba(45,26,14,0.12)' }}>
                     <img src={recipe.heroImage} alt={recipe.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                     <a
-                        href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app/recipes/${recipe.slug}`)}&media=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
+                        href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app/recipes/${slug}`)}&media=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -638,7 +640,7 @@ const schema = {
                 {/* RIGHT: Instructions */}
                 <main className={activeTab === 'instructions' ? 'fn-tab-panel' : 'hide-on-mobile'} data-dir="right">
                     <CookingSteps
-                        slug={recipe.slug}
+                        slug={slug}
                         steps={recipe.steps}
                         ingredients={recipe.ingredientSections.map(sec => ({
                             title: sec.title,
@@ -667,7 +669,7 @@ const schema = {
         }
       `}</style>
             {/* Related Recipes */}
-            <RelatedRecipes currentSlug={recipe.slug} category={recipe.category} />
+            <RelatedRecipes currentSlug={slug} category={recipe.category} />
 
             {/* Comments Section */}
             <div style={{ maxWidth: 900, margin: '0 auto 60px', padding: '0 24px' }}>
