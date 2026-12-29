@@ -57,8 +57,8 @@ const PLAN = [
         "body": "Trockenes und Tiefgekühltes kaufen, bevor es voll wird: Klebreis, geschälte Mungbohnen, Fischsauce, TK-Bananenblätter, rote Lì-xì-Umschläge. Wer bánh chưng lieber kauft, fragt jetzt, wann er geliefert wird, und lässt sich einen zurücklegen.",
         "links": [
             [
-                "Wo kaufen? (Guide, Englisch)",
-                "/stories/where-to-buy-vietnamese-ingredients-germany"
+                "Wo kauft man was?",
+                "/stories/vietnamesische-zutaten-kaufen"
             ]
         ]
     },
