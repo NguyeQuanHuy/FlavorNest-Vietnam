@@ -4,14 +4,27 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 const recipe: RecipeData = {
     slug: 'lau-de',
     title: 'Lẩu Dê (Vietnamese Goat Hot Pot)',
-    subtitle: 'A fragrant, mildly spiced goat broth served in a bubbling clay pot at the center of the table — thin-sliced goat meat cooked at the moment of eating in the lemongrass-galangal broth, with rice vermicelli, water spinach, banana blossom, and the complete herb plate of central Vietnamese cooking.',
+    subtitle: "Vietnamese goat hot pot: a lemongrass and galangal goat broth bubbling at the table, with thin-sliced goat, greens and herbs. A dish for the Year of the Goat 2027, cooked like a German fondue night.",
     category: 'MAIN COURSE',
     difficulty: 'Medium',
     totalTime: '2 hr',
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/lau-de.jpg',
-    intro: `Lẩu dê is the Vietnamese goat hot pot — the communal, table-centered preparation that transforms goat from a challenging ingredient into a celebratory social experience. The lẩu format — a pot of aromatic broth kept bubbling at the center of the table while diners cook their own meat and vegetables at their own pace — is specifically suited to goat because it allows each piece of meat to be cooked exactly to the diner's preference (a few seconds for paper-thin slices that barely change from raw, a minute for thicker pieces that cook through completely) and because the broth, which has been developing complexity for hours before it reaches the table, transfers its aromatic depth to each piece as it passes through. The broth for lẩu dê is built on goat bones simmered with lemongrass, galangal, dried turmeric, and annatto — the same aromatic foundation as the Central Vietnamese goat dishes it is related to — but with the addition of fresh coconut water in the final stage that gives the Mekong Delta version its specific mild sweetness, and fresh pineapple rings that add gentle acidity and help tenderize the thin-sliced raw goat the moment it enters the hot liquid. Lẩu dê is eaten over an extended period — never rushed, always with beer or rice wine alongside, the broth replenished as it reduces, new vegetables added as previous ones are consumed, the conversation expanding alongside the meal. The goat bones simmered all morning produce a broth that deepens with each hour, and by the end of the meal the liquid has absorbed not just the bones and aromatics but also the flavors of everything that has passed through it. The last ladleful of broth, poured over plain rice at the end of a lẩu dê session, is the meal's most complex moment.`,
+    intro: `Lẩu dê is the Vietnamese goat hot pot: a pot of fragrant broth made from goat bones, lemongrass, galangal and a little turmeric, kept bubbling in the middle of the table. Everyone dips paper-thin slices of goat, greens, tofu and mushrooms into it, cooks them for a few seconds, and eats them with rice noodles, herbs and a sharp, salty dipping sauce. A splash of coconut water and a few pineapple rings give the Southern version its mild sweetness.
+
+It is a slow, social meal, never rushed, with beer or rice wine on the side and the pot topped up as it goes. The last ladle of broth, poured over plain rice at the end, has taken on the flavour of everything cooked in it, and many people say it is the best bite of the evening. 2027 is the Year of the Goat in the Vietnamese zodiac, which makes lẩu dê a fitting dish for a New Year gathering.
+
+In Germany, goat is easier to find than you might think: Turkish and halal butchers (Metzgerei) often sell Ziegenfleisch or Zicklein, and some Asia shops have it frozen. Lamb shoulder works too. For the table, a fondue pot, an electric hot pot or a camping stove does the job: if you have ever had a Fondue or Raclette evening, you already know how lẩu works.`,
+    swaps: [
+        { need: "Goat meat and bones", buy: "Ziegenfleisch or Zicklein at Turkish or halal butchers; frozen at some Asia shops.", swap: "Lammschulter (lamb shoulder) and lamb bones: milder, very good." },
+        { need: "A hot pot at the table", buy: "Electric hot pot, fondue pot or a camping gas stove.", swap: "Keep the broth simmering on the stove and bring it to the table in small pots." },
+        { need: "Riềng (galangal)", buy: "Fresh or frozen Galgant at the Asia shop.", swap: "Fresh ginger plus a little lime zest." },
+        { need: "Rau muống (water spinach)", buy: "Wasserspinat at the Asia shop.", swap: "Baby spinach, Chinakohl or pak choi." },
+        { need: "Bắp chuối (banana blossom)", buy: "Canned banana blossom at the Asia shop.", swap: "Leave it out; add more bean sprouts and mushrooms." },
+        { need: "Kinh giới, rau răm, tía tô (herbs)", buy: "Asia shop, not always in stock.", swap: "Mint, Thai basil and coriander. Mint matters most with goat." },
+        { need: "Mắm tôm dipping sauce", buy: "Asia shop.", swap: "Fermented tofu (chao) sauce or nước chấm, both good with goat." },
+    ],
     ingredientSections: [
         {
             title: 'Goat bone broth',
