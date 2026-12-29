@@ -6,6 +6,17 @@ import { useMemo, useState } from 'react';
 import RelatedRecipes from './RelatedRecipes';
 import ShareButtons from '@/components/ShareButtons';
 import CookingSteps from './CookingSteps';
+import { SITE_URL } from '@/lib/constants';
+
+// "1 hr 30 min", "2 hrs", "45 min" → ISO 8601 (PT1H30M); anything else ("5 hrs + overnight") → undefined
+function isoDuration(s?: string): string | undefined {
+    if (!s) return undefined;
+    const m = s.trim().match(/^(?:(\d+(?:\.\d+)?)\s*(?:hrs?|hours?|h))?\s*(?:(\d+)\s*(?:min|mins|minutes|m))?$/i);
+    if (!m || (!m[1] && !m[2])) return undefined;
+    const mins = Math.round(parseFloat(m[1] || '0') * 60) + parseInt(m[2] || '0', 10);
+    const h = Math.floor(mins / 60), r = mins % 60;
+    return `PT${h ? h + 'H' : ''}${r ? r + 'M' : ''}`;
+}
 
 export type IngredientSection = {
     title: string;
@@ -133,12 +144,14 @@ const schema = {
         '@type': 'Recipe',
         name: recipe.title,
         alternateName: recipe.subtitle,
-        description: recipe.intro,
-        image: [recipe.heroImage],
+        description: (recipe.intro.split('\n\n')[0] || recipe.subtitle).slice(0, 500),
+        image: [recipe.heroImage.startsWith('http') ? recipe.heroImage : `${SITE_URL}${recipe.heroImage}`],
+        ...(isoDuration(recipe.totalTime) ? { totalTime: isoDuration(recipe.totalTime) } : {}),
         recipeCuisine: 'Vietnamese',
         recipeCategory: recipe.category,
         recipeYield: `${recipe.baseServings} servings`,
-        author: { '@type': 'Organization', name: 'FlavorNest Vietnam' },
+        author: { '@type': 'Person', name: 'Quan Huy Nguyen', url: `${SITE_URL}/about` },
+        publisher: { '@type': 'Organization', name: 'FlavorNest Vietnam', url: SITE_URL },
         recipeIngredient: recipe.ingredientSections.flatMap(s =>
             s.items.map(i => `${i.amount || ''} ${i.unit ?? ''} ${i.name}`.trim())
         ),
