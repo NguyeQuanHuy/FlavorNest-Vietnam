@@ -4,8 +4,8 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 
 const recipe: RecipeData = {
     slug: 'so-huyet-hap-sa',
-    title: `Lemongrass-Steamed Blood Cockles`,
-    subtitle: `Sò Huyết Hấp Sả — Fresh blood cockles steamed just open over lemongrass and ginger — Vietnam's most celebrated shellfish eaten the moment the shells crack.`,
+    title: `Steamed Blood Clams with Lemongrass (Sò Huyết Hấp Sả)`,
+    subtitle: `Blood clams (blood cockles, sò huyết) steamed over lemongrass and ginger until the shells open, with a lime, salt and pepper dip. How to buy them in Germany and cook them safely.`,
     category: 'APPETIZER',
     difficulty: 'Easy',
     totalTime: '30 min',
@@ -13,6 +13,12 @@ const recipe: RecipeData = {
     baseServings: 4,
     heroImage: `https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85`,
     intro: `Sò huyết hấp sả is the shellfish preparation that Vietnam's coastal seafood culture has elevated to ritual — a technique so minimal that it requires nothing beyond fresh blood cockles (sò huyết, Tegillarca granosa — the blood clam), lemongrass, ginger, and heat, yet produces an eating experience of extraordinary intensity when the cockles are genuinely fresh and correctly cooked to the exact moment the shells crack open.\n\nTegillarca granosa (blood clams) earn their name from their haemoglobin-rich blood — unlike most bivalves which have colourless hemolymph, blood clams use haemoglobin (the same oxygen-carrying protein as vertebrate blood) to transport oxygen, producing a bright red fluid visible when the shells are opened. This haemoglobin gives sò huyết a distinctly richer, more iron-forward flavour than other cockles or clams — slightly metallic in the best possible sense, deeply savoury, and with a sweetness that underlies the iron note and makes the combination uniquely compelling.\n\nThe steaming technique for sò huyết requires the most precise timing of any Vietnamese steamed preparation: the cockles must be removed from the heat the instant the shells begin to crack open — at this moment the flesh inside is just set, still slightly translucent at the thickest point, and has retained maximum moisture and flavour. An additional 60 seconds produces cockles that are fully cooked through but noticeably drier and tougher. Two additional minutes produces the rubbery, flavour-diminished cockle that gives blood clams an undeserved poor reputation among first-time eaters who encountered an overcooked version.`,
+    swaps: [
+        { need: "Fresh blood clams (sò huyết)", buy: "Live or frozen (TK Blutmuscheln / blood cockles) at larger Asia shops and Asian fishmongers.", swap: "Live Herzmuscheln (cockles) or Venusmuscheln (clams) from the fish counter: milder, cooked the same way." },
+        { need: "Food safety", buy: "Buy from a shop with fast turnover; live clams must close when tapped.", swap: "Steam until every shell is fully open, then 1 more minute. Throw away any that stay shut. Pregnant women, young children and older people should only eat them fully cooked." },
+        { need: "Lemongrass", buy: "Fresh at the Asia shop, sometimes at REWE or Edeka.", swap: "Frozen lemongrass stalks, or a thumb of ginger and a strip of lime zest." },
+        { need: "Rau răm (Vietnamese coriander)", buy: "Asia shop.", swap: "Coriander with a few mint leaves." },
+    ],
     ingredientSections: [
         {
             title: `Blood cockles`,

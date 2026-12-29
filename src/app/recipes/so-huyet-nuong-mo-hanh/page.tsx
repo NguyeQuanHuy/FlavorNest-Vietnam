@@ -3,7 +3,7 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 
 const recipe: RecipeData = {
     slug: 'so-huyet-nuong-mo-hanh',
-    title: 'Sò Huyết Nướng Mỡ Hành (Blood Cockles Grilled with Spring Onion Oil)',
+    title: 'Grilled Blood Clams with Spring Onion Oil (Sò Huyết Nướng Mỡ Hành)',
     subtitle: 'Live blood cockles placed directly on charcoal until the shells open and the briny, iron-rich flesh inside is barely cooked — finished with a spoonful of sizzling spring onion oil and crispy fried shallots that pool inside each open shell. The southern Vietnamese nhậu shellfish that is simultaneously the simplest and most addictive preparation on any charcoal grill.',
     category: 'APPETIZER',
     difficulty: 'Easy',
