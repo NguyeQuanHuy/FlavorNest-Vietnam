@@ -44,7 +44,7 @@ const SECTIONS = [
 
 const RELATED = [
     { title: 'Ca Kho To (Clay Pot Caramelised Fish)', href: '/recipes/ca-kho-to', time: '45 min' },
-    { title: 'Canh Chua (Vietnamese Sour Soup)', href: '/recipes/canh-chua', time: '40 min' },
+    { title: 'Canh Chua (Vietnamese Sour Fish Soup)', href: '/recipes/canh-chua-ca-basa-mien-nam', time: '40 min' },
     { title: 'How to Select and Prepare Fresh Seafood', href: '/how-to/select-fresh-seafood', time: '11 min read' },
 ];
 

@@ -740,7 +740,7 @@ export default function PhoBoRecipePage() {
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 20 }}>
                             {[
-                                { href: '/recipes/banh-mi-trung', title: 'Egg Bánh Mì', subtitle: 'Saigon\'s 10-minute breakfast', time: '15 min' },
+                                { href: '/recipes/banh-mi', title: 'Lemongrass Pork Bánh Mì', subtitle: 'Saigon\'s favourite sandwich', time: '45 min' },
                                 { href: '/recipes/xoi-xeo', title: 'Mung Bean Sticky Rice', subtitle: 'Hanoi\'s morning classic', time: '1 hr' },
                                 { href: '/recipes/banh-cuon', title: 'Steamed Rice Rolls', subtitle: 'Silky Northern delicacy', time: '45 min' },
                                 { href: '/stories/symphony-of-hanois-dawn', title: '📖 Story: Hanoi\'s Dawn', subtitle: 'The cultural history of pho', time: '5 min read' },

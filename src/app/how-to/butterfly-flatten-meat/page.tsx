@@ -44,7 +44,7 @@ const SECTIONS = [
 
 const RELATED = [
     { title: 'Suon Nuong (Vietnamese Grilled Pork Ribs)', href: '/recipes/suon-nuong', time: '45 min' },
-    { title: 'Ga Nuong (Vietnamese Grilled Chicken)', href: '/recipes/ga-nuong', time: '50 min' },
+    { title: 'Gà Nướng Mật Ong (Honey Grilled Chicken)', href: '/recipes/ga-nuong-mat-ong', time: '50 min' },
     { title: 'How to Velvet Meat for Vietnamese Stir-Fries', href: '/how-to/velvet-meat', time: '10 min read' },
 ];
 

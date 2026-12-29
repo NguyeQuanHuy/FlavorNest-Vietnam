@@ -45,7 +45,7 @@ const SECTIONS = [
 const RELATED = [
     { title: 'Banh Xeo (Vietnamese Sizzling Crepe)', href: '/recipes/banh-xeo', time: '45 min' },
     { title: 'Fresh Spring Rolls (Goi Cuon)', href: '/recipes/fresh-spring-rolls', time: '30 min' },
-    { title: 'How to Make Nuoc Cham', href: '/how-to/nuoc-cham-guide', time: '5 min' },
+    { title: 'How to Make Nuoc Cham', href: '/stories/nuoc-cham-guide', time: '5 min' },
 ];
 
 export default function BanhXeoBatterGuide() {

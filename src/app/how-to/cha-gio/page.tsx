@@ -45,7 +45,7 @@ const SECTIONS = [
 const RELATED = [
     { title: 'Fresh Spring Rolls (Gỏi Cuốn)', href: '/recipes/fresh-spring-rolls', time: '30 min' },
     { title: 'How to Deep Fry Without a Thermometer', href: '/how-to/deep-fry-no-thermometer', time: '10 min read' },
-    { title: 'How to Balance Nuoc Cham', href: '/how-to/nuoc-cham-guide', time: '5 min' },
+    { title: 'How to Balance Nuoc Cham', href: '/stories/nuoc-cham-guide', time: '5 min' },
 ];
 
 export default function ChaGioGuide() {

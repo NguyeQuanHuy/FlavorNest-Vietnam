@@ -38,12 +38,17 @@ function slugsWithSharpImage(): string[] {
     ]
 }
 
+// Stories that have their own page, as card slugs ("stories/<slug>")
+function storyPages(): string[] {
+    return STORIES.filter(s => fs.existsSync(path.join(process.cwd(), 'src/app/stories', s.slug, 'page.tsx'))).map(s => `stories/${s.slug}`)
+}
+
 export default function RecipesPage() {
     const withImage = slugsWithImage()
     const sharpImage = slugsWithSharpImage()
     return (
         <Suspense fallback={<div className="min-h-screen" style={{ background: '#FBF8F4' }} />}>
-            <RecipesClient withImage={withImage} sharpImage={sharpImage} recipeCount={getSiteStats().recipes} />
+            <RecipesClient withImage={withImage} sharpImage={sharpImage} recipeCount={getSiteStats().recipes} storyPages={storyPages()} />
         </Suspense>
     )
 }

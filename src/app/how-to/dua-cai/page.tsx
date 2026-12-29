@@ -44,7 +44,7 @@ const SECTIONS = [
 
 const RELATED = [
     { title: 'Thit Kho Tau (Caramelised Pork Belly)', href: '/recipes/thit-kho-tau', time: '1 hr 30 min' },
-    { title: 'Canh Chua (Vietnamese Sour Soup)', href: '/recipes/canh-chua', time: '40 min' },
+    { title: 'Canh Chua (Vietnamese Sour Fish Soup)', href: '/recipes/canh-chua-ca-basa-mien-nam', time: '40 min' },
     { title: 'Banh Mi', href: '/recipes/banh-mi', time: '30 min' },
 ];
 

@@ -13,7 +13,10 @@ import IngredientPeek, { LongPress, type PeekRecipe } from "./IngredientPeek";
 
 const RECIPES = getAllRecipes();
 
-const STORY_CARDS = STORIES.map(s => ({
+// A story card only makes sense if the story has its own page. Entries whose slug
+// is a recipe would duplicate the recipe card, so drop those too.
+const RECIPE_SLUGS = new Set(RECIPES.map(r => r.slug));
+const STORY_CARDS = STORIES.filter(s => !RECIPE_SLUGS.has(s.slug)).map(s => ({
     slug: `stories/${s.slug}`,
     title: s.title,
     subtitle: s.subtitle,
@@ -117,7 +120,7 @@ function NoPhoto({ title, subtitle }: { title: string; subtitle: string }) {
     );
 }
 
-export default function RecipesClient({ withImage, sharpImage = [], recipeCount }: { withImage: string[]; sharpImage?: string[]; recipeCount: number }) {
+export default function RecipesClient({ withImage, sharpImage = [], recipeCount, storyPages }: { withImage: string[]; sharpImage?: string[]; recipeCount: number; storyPages?: string[] }) {
     const hasImg = useMemo(() => new Set(withImage), [withImage]);
     const sharp = useMemo(() => new Set(sharpImage), [sharpImage]);
     // 0 = crisp photo, 1 = small photo, 2 = no photo yet
@@ -168,7 +171,9 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount 
         const q = normalize(localQuery.trim());
         const words = q.split(/\s+/).filter(Boolean);
 
+        const pages = storyPages ? new Set(storyPages) : null;
         return ALL_CONTENT.filter((r) => {
+            if (pages && r.category === 'Stories' && !pages.has(r.slug)) return false;
             const titleLower = (r.title + " " + r.subtitle).toLowerCase();
             const tagsLower = r.tags.map((t) => t.toLowerCase());
 
@@ -222,7 +227,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount 
             if (sortBy === 'quickest') return parseInt(a.time) - parseInt(b.time);
             return 0; // keep the curated catalogue order
         });
-    }, [activeCategory, activeRegion, localQuery, sortBy, tier]);
+    }, [activeCategory, activeRegion, localQuery, sortBy, tier, storyPages]);
     useEffect(() => { setPage(1); setShown(PER_PAGE); }, [activeCategory, activeRegion, localQuery, sortBy]);
 
     const clearSearch = () => { setLocalQuery(""); router.replace("/recipes"); };

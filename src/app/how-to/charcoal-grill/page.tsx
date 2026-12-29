@@ -44,7 +44,7 @@ const SECTIONS = [
 
 const RELATED = [
     { title: 'Spicy Grilled Chicken Feet (Chân Gà Nướng)', href: '/recipes/chan-ga-nuong-cay', time: '55 min' },
-    { title: 'Tamarind Glazed Chicken Wings', href: '/recipes/canh-ga-rang-me', time: '40 min' },
+    { title: 'Gà Nướng Mật Ong (Honey Grilled Chicken)', href: '/recipes/ga-nuong-mat-ong', time: '50 min' },
     { title: 'How to Butterfly and Flatten Meat for Grilling', href: '/how-to/butterfly-flatten-meat', time: '10 min read' },
 ];
 

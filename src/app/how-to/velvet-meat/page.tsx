@@ -44,7 +44,7 @@ const SECTIONS = [
 
 const RELATED = [
     { title: 'Bo Luc Lac (Shaking Beef)', href: '/recipes/bo-luc-lac', time: '25 min' },
-    { title: 'Thit Bo Xao (Vietnamese Beef Stir-Fry)', href: '/recipes/thit-bo-xao', time: '20 min' },
+    { title: 'Thịt Bò Xào (Beef Stir-Fry with Cabbage)', href: '/recipes/thit-bo-xao-bap-cai-ca-rot', time: '20 min' },
     { title: 'How to Deep Fry Without a Thermometer', href: '/how-to/deep-fry-no-thermometer', time: '10 min read' },
 ];
 

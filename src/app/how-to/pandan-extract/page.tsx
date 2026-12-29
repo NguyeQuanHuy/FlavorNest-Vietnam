@@ -43,9 +43,9 @@ const SECTIONS = [
 ];
 
 const RELATED = [
-    { title: 'Xôi Lá Dứa (Pandan Sticky Rice)', href: '/recipes/xoi-la-dua', time: '1 hr' },
+    { title: 'Xôi Lá Dứa (Pandan Sticky Rice)', href: '/recipes/xoi-hap-la-dua', time: '1 hr' },
     { title: 'Bánh Da Lợn (Steamed Layered Cake)', href: '/recipes/banh-da-lon', time: '1 hr 30 min' },
-    { title: 'How to Cook Perfect Sticky Rice (Xôi)', href: '/how-to/sticky-rice', time: '10 min read' },
+    { title: 'How to Use a Bamboo Steamer', href: '/how-to/bamboo-steamer', time: '10 min read' },
 ];
 
 export default function PandanExtractGuide() {
