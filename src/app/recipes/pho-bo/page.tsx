@@ -366,10 +366,10 @@ export default function PhoBoRecipePage() {
                 <section style={{ background: '#F5EDE3', padding: '48px 24px' }}>
                     <div style={{ maxWidth: 720, margin: '0 auto', textAlign: 'center' }}>
                         <p style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic', fontSize: 18, color: '#4B2E1A', lineHeight: 1.7, margin: '0 0 16px' }}>
-                            "Pho is not for the hurried. To achieve a broth as clear as a mirror, the cook must patiently simmer beef bones for ten full hours."
+                            Pho is not for the hurried. A broth as clear as a mirror only comes from beef bones simmered gently for many hours.
                         </p>
                         <p style={{ fontSize: 13, color: '#8B6F5A', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 20 }}>
-                            — Thạch Lam, Vietnamese writer
+                            The first rule of every Hanoi pho kitchen
                         </p>
                         <Link
                             href="/stories/symphony-of-hanois-dawn"
