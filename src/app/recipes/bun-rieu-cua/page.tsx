@@ -11,7 +11,16 @@ const recipe: RecipeData = {
     rating: 4.8,
     baseServings: 4,
     heroImage: '/images/recipes/bun-rieu-cua.jpg',
-    intro: `If pho is the meditative monk of Vietnamese soups — patient, restrained — then bun rieu cua is its loud, joyful, market-day cousin. Vivid scarlet from fresh tomatoes and annatto oil, built on a pork and crab broth, with fluffy crab-and-pork dumplings that bloom in the simmering liquid. A mountain of herbs, tofu, and shrimp paste on the side. It announces itself before you see it.`,
+    intro: `If pho is the meditative monk of Vietnamese soups — patient, restrained — then bun rieu cua is its loud, joyful, market-day cousin. Vivid scarlet from fresh tomatoes and annatto oil, built on a pork and crab broth, with fluffy crab-and-pork dumplings that bloom in the simmering liquid. A mountain of herbs, tofu, and shrimp paste on the side. It announces itself before you see it.
+
+Outside Vietnam, almost nobody pounds fresh paddy crabs, and you do not need to: Asian shops sell jars of crab paste in soybean oil (gạch cua or "riêu cua" seasoning), which give the soup its colour and flavour. In German winters, good canned tomatoes are better than pale fresh ones. Pork ribs, tofu and eggs come from any supermarket.`,
+    swaps: [
+        { need: "Crab paste (gạch cua)", buy: "Jars of crab paste in soybean oil at the Asia shop.", swap: "Canned crab meat (Krabbenfleisch) plus 1 extra egg for the dumplings: milder, still lovely." },
+        { need: "Ripe tomatoes", buy: "Fresh in summer.", swap: "Canned whole tomatoes (Dosentomaten) in winter: often riper and redder." },
+        { need: "Pork ribs or neck bones", buy: "Schälrippchen or Schweinerippchen at the meat counter.", swap: "Schweinenacken on the bone, or chicken stock." },
+        { need: "Firm tofu", buy: "Tofu natur in the fridge section of every supermarket.", swap: "Fry it in slices until golden before adding it to the soup." },
+        { need: "Mắm tôm (shrimp paste)", buy: "Asia shop.", swap: "Leave it out, or serve extra fish sauce with lime on the side." },
+    ],
     ingredientSections: [
         {
             title: 'Broth',

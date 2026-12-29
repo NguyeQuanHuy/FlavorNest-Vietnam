@@ -13,7 +13,16 @@ const recipe: RecipeData = {
     heroImage: '/images/recipes/bun-cha-hanoi.jpg',
     intro: `In May 2016, Barack Obama and Anthony Bourdain sat down at a plastic-stool eatery on Le Van Huu street in Hanoi and ordered bun cha. The photograph went viral within hours. But for Hanoians, bun cha had been their quiet lunchtime secret long before any president discovered it. Charcoal-grilled pork patties and sliced belly in a warm, tangy broth — cold vermicelli on the side, a mountain of fresh herbs, and a pot of warm dipping broth in which you submerge everything at once.
 
+In Germany, bún chả is the perfect dish for a summer barbecue: pork belly (Schweinebauch) and pork mince (Schweinehack) from any supermarket, grilled over charcoal on a normal Holzkohlegrill. In winter, the oven grill or a ridged grill pan gives good char too. Rice vermicelli, mint and coriander are easy to find; only perilla needs an Asia shop.
+
 Photo: "Bun cha Hanoi" by Valentin Orange, CC BY-SA 4.0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Pork belly", buy: "Schweinebauch, sliced 3–4 mm, at the meat counter, or packed Bauchscheiben.", swap: "Schweinenacken slices: a little leaner, still juicy." },
+        { need: "Minced pork", buy: "Schweinehackfleisch.", swap: "Avoid \"gemischtes Hack\": beef makes the patties dry." },
+        { need: "Charcoal grill", buy: "Any Holzkohlegrill in summer.", swap: "Oven grill (Grillfunktion) on the top rack, or a very hot ridged grill pan." },
+        { need: "Green papaya", buy: "Asia shop.", swap: "Thin slices of kohlrabi and carrot in the dipping broth." },
+        { need: "Perilla and Vietnamese herbs", buy: "Shiso / perilla at the Asia shop.", swap: "Mint, coriander and lettuce from the supermarket." },
+    ],
     ingredientSections: [
         {
             title: 'Grilled pork',

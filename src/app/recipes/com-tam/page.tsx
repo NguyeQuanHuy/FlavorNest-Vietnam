@@ -11,7 +11,15 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/com-tam.jpg',
-    intro: `Com tam means broken rice — the fractured grains left over after milling that were sold cheaply and became Saigon's most iconic dish. The plate arrives loaded: a char-grilled pork chop, a fried egg, scallion oil, and a pool of nuoc cham. The taste of Saigon at 7am.`,
+    intro: `Com tam means broken rice — the fractured grains left over after milling that were sold cheaply and became Saigon's most iconic dish. The plate arrives loaded: a char-grilled pork chop, a fried egg, scallion oil, and a pool of nuoc cham. The taste of Saigon at 7am.
+
+Broken rice (gạo tấm) is sold at most Asian shops in Germany, but you can make a very good cơm tấm with normal jasmine rice too. For the pork, ask for thin Schweinekoteletts, about 1 cm, so they caramelise before they dry out. The scallion oil and nước chấm need only supermarket ingredients.`,
+    swaps: [
+        { need: "Broken rice (gạo tấm)", buy: "Asia shop.", swap: "Jasmine rice: pulse the raw rice 3–4 times in a blender for a similar small grain, or simply use it whole." },
+        { need: "Pork chops", buy: "Schweinekotelett, ask for 1 cm thin, or Schweinenacken slices.", swap: "Pound thick chops flat between cling film." },
+        { need: "Lemongrass", buy: "Fresh or frozen at the Asia shop; sometimes fresh at REWE.", swap: "Frozen chopped lemongrass works perfectly in the marinade." },
+        { need: "Fish sauce", buy: "Asia shop or the Asia shelf of the supermarket.", swap: "Brands differ in saltiness: start with less and taste." },
+    ],
     ingredientSections: [
         {
             title: 'Grilled pork chop',

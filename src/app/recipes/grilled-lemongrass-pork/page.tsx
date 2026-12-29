@@ -11,7 +11,18 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/grilled-lemongrass-pork.jpg',
-    intro: `Suon nuong xa is the pork chop of Saigon's com tam stalls — marinated overnight in lemongrass, fish sauce, garlic, and five-spice, then grilled over charcoal until the exterior is deeply caramelised and the edges char. The lemongrass perfumes the meat throughout rather than just coating the surface. Served over broken rice with a fried egg and nuoc cham, it is one of the definitive tastes of the city.`,
+    intro: `Suon nuong xa is the pork chop of Saigon's com tam stalls — marinated overnight in lemongrass, fish sauce, garlic, and five-spice, then grilled over charcoal until the exterior is deeply caramelised and the edges char. The lemongrass perfumes the meat throughout rather than just coating the surface. Served over broken rice with a fried egg and nuoc cham, it is one of the definitive tastes of the city.
+
+This is the pork chop of Saigon's cơm tấm stalls, and it works brilliantly on a German summer grill. Buy thin Schweinekoteletts or Schweinenacken; lemongrass is in the freezer of every Asia shop. In winter, use the oven grill or a hot ridged pan.
+
+Photo: cơm tấm with grilled pork chop, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Pork chops", buy: "Schweinekotelett (1 cm) or Schweinenackensteaks.", swap: "Pound thick chops flat between cling film so they cook fast." },
+        { need: "Lemongrass", buy: "Fresh at some REWE and Edeka stores, frozen at the Asia shop.", swap: "Frozen chopped lemongrass, the same amount." },
+        { need: "Five-spice powder", buy: "Fünf-Gewürze-Pulver on the Asia shelf.", swap: "A pinch each of cinnamon and ground star anise." },
+        { need: "Charcoal grill", buy: "Any Holzkohlegrill.", swap: "Oven grill on the top rack or a very hot ridged grill pan." },
+        { need: "Pickled daikon and carrot", buy: "Make them: see our bánh mì recipe.", swap: "Weißer Rettich or kohlrabi with carrot, pickled for 1 hour." },
+    ],
     ingredientSections: [
         {
             title: 'Marinade',

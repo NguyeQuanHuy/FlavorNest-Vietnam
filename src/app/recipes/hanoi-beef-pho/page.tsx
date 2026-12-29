@@ -11,7 +11,18 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/hanoi-beef-pho.jpg',
-    intro: 'Pho bo Ha Noi is the dish Vietnam is known for everywhere in the world, and for good reason. The broth is a study in restraint — bones charred over open flame, ginger and onion blackened until sweet, a muslin bag of star anise, cinnamon, cloves, cardamom, and coriander seed simmered for three hours until the stock runs crystal clear and deeply savoury. The noodles are flat and silky. The beef is sliced paper-thin and added raw to the bowl, cooked only by the heat of the broth poured over at service. Every family has a version. This one leans Hanoi — clean, unfussy, and correct.\n\nPhoto: "Beef noodle soup (Phở bò) - Pho Hanoi Authentic" by Andy Li, CC0, via Wikimedia Commons.',
+    intro: `Pho bo Ha Noi is the dish Vietnam is known for everywhere in the world, and for good reason. The broth is a study in restraint — bones charred over open flame, ginger and onion blackened until sweet, a muslin bag of star anise, cinnamon, cloves, cardamom, and coriander seed simmered for three hours until the stock runs crystal clear and deeply savoury. The noodles are flat and silky. The beef is sliced paper-thin and added raw to the bowl, cooked only by the heat of the broth poured over at service. Every family has a version. This one leans Hanoi — clean, unfussy, and correct.
+
+Everything for this phở is in a German supermarket except the noodles and maybe black cardamom: beef bones (Rinderknochen, order at the meat counter), brisket (Rinderbrust), and star anise, cinnamon and cloves from the spice aisle. Rock sugar is Kandis, and you can char the onion and ginger in a dry cast-iron pan if you cook on induction. For the full 10-hour version and a complete shopping guide, see our pillar recipe phở bò.
+
+Photo: "Beef noodle soup (Phở bò) - Pho Hanoi Authentic" by Andy Li, CC0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Beef bones", buy: "Rinderknochen or Markknochen at the meat counter (order a day ahead).", swap: "1.5 kg Beinscheibe (beef shank with marrow) from the meat shelf." },
+        { need: "Brisket", buy: "Rinderbrust or Suppenfleisch.", swap: "Beinscheibe; take it out after 90 minutes." },
+        { need: "Raw beef for the top", buy: "Rinderhüfte or packed Roastbeef.", swap: "Freeze 30 minutes, then slice paper-thin." },
+        { need: "Rock sugar", buy: "Weißer Kandis in the tea aisle.", swap: "Plain sugar, a third less." },
+        { need: "Black cardamom", buy: "Asia shop only.", swap: "Leave it out and add half an extra cinnamon stick." },
+    ],
     ingredientSections: [
         {
             title: 'Broth',

@@ -13,7 +13,16 @@ const recipe: RecipeData = {
     heroImage: '/images/recipes/vietnamese-chicken-pho.jpg',
     intro: `Pho ga became widely popular in Hanoi during periods of meat scarcity in the twentieth century, when beef was expensive and chicken was what the home cook had. What began as a pragmatic substitution became a dish beloved on its own terms. The broth is golden, the spice profile softer than beef pho, and the whole thing comes together in a fraction of the time.
 
+In Germany, the best chicken for phở gà is a Suppenhuhn, the older boiling hen sold in most supermarkets. Like the free-range gà ta in Vietnam, it gives a deeper, more golden broth than a young roasting chicken (Hähnchen). Star anise, cinnamon and cloves are in every spice aisle, rock sugar is sold as Kandis, and German Röstzwiebeln are a good stand-in for Vietnamese fried shallots.
+
 Photo: "A Bowl of Pho - Hanoi" by Yamato Shiya, CC BY-SA 4.0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Gà ta (free-range chicken)", buy: "Suppenhuhn at REWE, Edeka or Kaufland, often frozen.", swap: "A young Hähnchen plus 4 chicken wings for extra gelatin. Cook it 1 hour, not longer." },
+        { need: "Rock sugar", buy: "Weißer Kandis in the tea aisle.", swap: "Plain sugar, a third less." },
+        { need: "Phở noodles", buy: "Reisbandnudeln (3–5 mm) on the Asia shelf.", swap: "Fresh bánh phở from the Go Asia fridge, if you have one nearby." },
+        { need: "Fried shallots (hành phi)", buy: "Asia shop.", swap: "Röstzwiebeln from the supermarket." },
+        { need: "Vietnamese coriander (rau răm)", buy: "Asia shop, not always available.", swap: "Normal coriander and a little mint." },
+    ],
     ingredientSections: [
         {
             title: 'Broth',
