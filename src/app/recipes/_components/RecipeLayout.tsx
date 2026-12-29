@@ -8,6 +8,9 @@ import ShareButtons from '@/components/ShareButtons';
 import CookingSteps from './CookingSteps';
 import { SITE_URL } from '@/lib/constants';
 import { usePathname } from 'next/navigation';
+import MISSING_HERO from '@/data/recipes-missing-hero.generated.json';
+
+const NO_HERO = new Set<string>(MISSING_HERO as string[]);
 
 // Tết recipes get a link to the Tết 2027 hub until Rằm tháng Giêng (21 Feb 2027)
 const TET_SLUGS = new Set(['banh-chung', 'banh-tet', 'thit-kho-hot-vit', 'dua-hanh', 'gio-lua', 'gio-thu', 'mut-gung', 'mut-dua', 'cha-gio', 'nem-ran', 'xoi-gac', 'che-kho', 'canh-kho-qua-nhoi-thit', 'thit-dong']);
@@ -104,7 +107,7 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     const [introOpen, setIntroOpen] = useState(false);
     // missing hero photo (hundreds of older pages): show a branded card instead of a broken image
     const heroRef = useRef<HTMLImageElement>(null);
-    const [heroFailed, setHeroFailed] = useState(false);
+    const [heroFailedLoad, setHeroFailed] = useState(false);
     useEffect(() => {
         const img = heroRef.current;
         if (img && img.complete && img.naturalWidth === 0) setHeroFailed(true);
@@ -113,6 +116,7 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && Date.now() < TET_UNTIL;
     // pages written as `recipeData` without a slug field (nem-ran, che-kho …) take it from the URL
     const slug = recipe.slug || pathname.split('/').pop() || '';
+    const heroFailed = heroFailedLoad || NO_HERO.has(slug);
     const [activeTab, setActiveTab] = useState<'ingredients'|'instructions'>('ingredients');
     // Mobile tabs: remember direction for the slide-in, and bring the tab bar back to the top
     // (instead of leaving the reader mid-way down the new panel)
@@ -161,7 +165,7 @@ const schema = {
         name: recipe.title,
         alternateName: recipe.subtitle,
         description: (recipe.intro.split('\n\n')[0] || recipe.subtitle).slice(0, 500),
-        image: [recipe.heroImage.startsWith('http') ? recipe.heroImage : `${SITE_URL}${recipe.heroImage}`],
+        ...(heroFailed || !recipe.heroImage ? {} : { image: [recipe.heroImage.startsWith('http') ? recipe.heroImage : `${SITE_URL}${recipe.heroImage}`] }),
         ...(isoDuration(recipe.totalTime) ? { totalTime: isoDuration(recipe.totalTime) } : {}),
         recipeCuisine: 'Vietnamese',
         recipeCategory: recipe.category,

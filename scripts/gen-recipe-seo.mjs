@@ -38,6 +38,7 @@ try {
 } catch { /* optional */ }
 
 const seo = {}
+const missingHero = []
 let created = 0
 for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
     if (slug.startsWith('[') || slug.startsWith('_') || LISTING.has(slug)) continue
@@ -62,7 +63,10 @@ for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
     // page subtitle is the curated one-liner; recipes.ts shortDescription is often step 1 → fallback only
     const description = clip(subtitle.length >= 60 ? subtitle : sd.length >= 60 ? sd : subtitle || sd || `How to make ${title} — authentic Vietnamese home cooking.`)
 
-    seo[slug] = { title, description, ...(image ? { image } : {}) }
+    // only advertise a hero image (OG tags, JSON-LD) when the file really exists in /public
+    const imageOk = image && (/^https?:/.test(image) || fs.existsSync(path.join(ROOT, 'public', image)))
+    if (image && !imageOk) missingHero.push(slug)
+    seo[slug] = { title, description, ...(imageOk ? { image } : {}) }
 
     const layoutPath = path.join(dir, 'layout.tsx')
     if (!fs.existsSync(layoutPath)) {
@@ -77,4 +81,5 @@ for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
 fs.writeFileSync(OUT, JSON.stringify(seo, null, 1) + '\n')
 // slugs that have a real page → recipes.ts hides cards of recipes without one
 fs.writeFileSync(path.join(ROOT, 'src/data/recipe-pages.generated.json'), JSON.stringify(Object.keys(seo)) + '\n')
-console.log(`[recipe-seo] ${Object.keys(seo).length} recipes → ${path.relative(ROOT, OUT)} · ${created} layout(s) created`)
+fs.writeFileSync(path.join(ROOT, 'src/data/recipes-missing-hero.generated.json'), JSON.stringify(missingHero) + '\n')
+console.log(`[recipe-seo] ${Object.keys(seo).length} recipes → ${path.relative(ROOT, OUT)} · ${created} layout(s) created · ${missingHero.length} without hero photo`)
