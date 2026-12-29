@@ -4,16 +4,27 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 const recipe: RecipeData = {
     slug: 'cha-gio',
     title: 'Chả Giò (Southern Vietnamese Crispy Spring Rolls)',
-    subtitle: 'Minced pork and shrimp with wood ear mushrooms, glass noodles, and taro wrapped in rice paper and deep-fried until the wrapper shatters into hundreds of delicate bubbled layers — the southern Vietnamese spring roll where the rice paper wrapper and the taro in the filling are the two elements that make it specifically different from every other fried roll in the Vietnamese repertoire.',
+    subtitle: "Southern Vietnamese crispy spring rolls with pork, shrimp, taro and glass noodles in rice paper. Eaten wrapped in lettuce and herbs, dipped in nước chấm.",
     category: 'APPETIZER',
     difficulty: 'Medium',
     totalTime: '1 hr',
     rating: 4.9,
     baseServings: 6,
     heroImage: '/images/recipes/cha-gio.jpg',
-    intro: `Chả giò is the southern Vietnamese fried spring roll — one of the most widely recognized Vietnamese dishes internationally and one of the most frequently misunderstood in the details that make it specifically southern and specifically Vietnamese rather than generically Asian fried roll. The preparation is known by different names in different parts of Vietnam: chả giò in the south, nem rán in the north, and spring roll in the international Vietnamese restaurant vocabulary — and these name differences reflect genuine preparation differences that go beyond regional naming conventions. The southern chả giò uses rice paper (bánh tráng) as its wrapper rather than the wheat-based wrappers used in northern nem rán and in most other Asian fried roll preparations. Rice paper produces a dramatically different fried exterior: where wheat wrappers fry to a smooth, uniformly golden surface, rice paper creates the characteristic bubbled, shatteringly crispy exterior of chả giò — hundreds of small air pockets between the translucent rice paper layers, each pocket creating a separate crispy surface area, producing a roll that shatters into delicate fragments on the first bite rather than yielding gradually. The filling also differs from northern nem rán in the addition of taro (khoai môn): grated or minced taro provides a specific starchy texture in the cooked filling that is lighter and more specifically savory than the carrot or jicama used in other versions, and it absorbs the pork and shrimp flavors during the brief cooking period inside the frying roll in a way that binds the filling without making it dense. Chả giò is eaten wrapped in a lettuce leaf with fresh herbs and dipped in nước chấm — the eating method that moderates the richness of the fried roll with the freshness of the herbs and the brightness of the dipping sauce.
+    intro: `Chả giò is the Southern name for Vietnam's fried spring roll; in the North it is called nem rán. The Southern version is known for its filling with grated taro, which makes it light and slightly sweet, and for its crust: rice paper that fries into tiny crisp bubbles and shatters when you bite. Nobody eats it on its own. You wrap a hot roll in lettuce with mint and perilla, dip it in nước chấm and get crisp, fresh, salty and sour in one bite.
+
+It is a dish for gatherings, above all for Tết, because it can be prepared ahead: roll the day before and keep them in the fridge, or freeze them raw for weeks, then fry them just before the guests sit down. For Tết 2027 (Saturday 6 February), roll them on 4 February and fry on the evening of 5 February.
+
+Most of the filling comes from a German supermarket. Taro and wood ear mushrooms are the only things that may need an Asian shop, and both have easy swaps below. For the Northern version with more vegetables, see our nem rán recipe.
 
 Photo: "Vietnamese fried spring rolls in Ho Chi Minh City" by Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Khoai môn (taro)", buy: "Fresh taro at some Asia shops, often frozen and pre-cut in the freezer section.", swap: "Grated sweet potato (Süßkartoffel), squeezed dry. It gives the same soft, slightly sweet bite." },
+        { need: "Bánh tráng (rice paper)", buy: "Reispapier on the Asia shelf at REWE, Edeka or Kaufland.", swap: "Frozen spring roll pastry (Frühlingsrollen-Teigblätter): smoother crust, still very good." },
+        { need: "Mộc nhĩ (wood ear mushroom)", buy: "Dried Mu-Err-Pilze on the Asia shelf.", swap: "Brown mushrooms (Champignons), chopped and fried dry." },
+        { need: "Minced pork", buy: "Schweinehackfleisch at every supermarket.", swap: "Avoid \"gemischtes Hack\" (pork and beef): the filling turns dry." },
+        { need: "Shrimp", buy: "Frozen raw prawns (TK Garnelen, roh) at Lidl, Aldi or REWE.", swap: "Leave them out and add 100 g more pork." },
+    ],
     ingredientSections: [
         {
             title: 'Filling',

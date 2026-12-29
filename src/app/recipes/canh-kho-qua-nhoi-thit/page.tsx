@@ -4,17 +4,25 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 
 const recipe: RecipeData = {
     slug: 'canh-kho-qua-nhoi-thit',
-    title: 'Stuffed Bitter Melon Soup',
-    subtitle:
-        'Canh Khổ Qua Nhồi Thịt — whole bitter melons stuffed with seasoned pork and wood ear, simmered in clear pork broth until the skin turns jade-green and tender.',
+    title: "Canh Khổ Qua Nhồi Thịt (Stuffed Bitter Melon Soup)",
+    subtitle: "Southern Vietnamese Tết soup: bitter melon rings stuffed with pork and wood ear, simmered in clear broth. \"Khổ qua\" means the hardship passes.",
     category: 'MAIN COURSE',
     difficulty: 'Medium',
     totalTime: '1 hr',
     rating: 4.6,
     baseServings: 4,
     heroImage: '/images/recipes/canh-kho-qua-nhoi-thit.jpg',
-    intro:
-        'The name khổ qua literally means "bitterness passes." This is why it lands on the Southern Tết table every year — an edible prayer that the hardships of the previous twelve months leave with the old year. The bitterness is real, but it softens in the broth, and the pork filling brings sweetness that balances the whole bowl. A dish that tastes like symbolism and comfort in equal parts.',
+    intro: `The name khổ qua sounds like "the hardship passes", and that is why this soup is on the Southern Tết table every year: a bowl that wishes the troubles of the old year away. The bitterness is real, but it softens in the broth, and the pork filling brings sweetness that balances the whole bowl.
+
+It is also the lightest dish of a rich Tết meal, a clear, comforting soup next to thịt kho, chả giò and sticky rice. For Tết 2027 (Saturday 6 February), stuff the rings in the morning of 5 February and simmer them an hour before dinner.
+
+In Germany bitter melon (Bittermelone or Bittergurke) is sold at most Asia shops and sometimes at Turkish or Indian grocers. Choose firm, bright green fruits; the darker and more wrinkled, the more bitter.`,
+    swaps: [
+        { need: "Khổ qua (bitter melon)", buy: "Bittermelone / Bittergurke at Asia shops, Indian or Turkish grocers.", swap: "Thick rings of courgette (Zucchini): not bitter, so the meaning is gone, but the soup is lovely." },
+        { need: "Mộc nhĩ (wood ear mushroom)", buy: "Dried Mu-Err-Pilze on the Asia shelf.", swap: "Finely chopped brown mushrooms (Champignons)." },
+        { need: "Glass noodles", buy: "Glasnudeln on the Asia shelf of every supermarket.", swap: "Leave them out." },
+        { need: "Pork bone stock", buy: "Schweineknochen at the meat counter, or a jar of Schweinefond.", swap: "Chicken stock (Hühnerbrühe) works well and is lighter." },
+    ],
     ingredientSections: [
         {
             title: 'Bitter melons',

@@ -4,16 +4,27 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 const recipe: RecipeData = {
     slug: 'gio-thu',
     title: 'Giò Thủ (Vietnamese Head Cheese)',
-    subtitle: 'Pig head meat, ears, and tongue simmered until tender, mixed with wood ear mushrooms, glass noodles, and black pepper, then pressed tightly into banana leaf cylinders and chilled until the natural gelatin sets into a dense, sliceable terrine — the essential Tết preparation of northern Vietnam.',
+    subtitle: "Vietnamese pork head cheese for Tết: ears, tongue and pork with wood ear mushrooms and black pepper, pressed in banana leaves and sliced cold.",
     category: 'MAIN COURSE',
     difficulty: 'Hard',
     totalTime: '6 hr + overnight chilling',
     rating: 4.9,
     baseServings: 10,
     heroImage: '/images/recipes/gio-thu.jpg',
-    intro: `Giò thủ is the Vietnamese head cheese — the preparation that transforms the most underutilized parts of the pig (head meat, ears, tongue, and skin) into one of the most refined cold cuts in Vietnamese cooking. The name giò means sausage or processed meat, and thủ means head: giò from the head. It is made in large quantities in northern Vietnamese households in the week before Tết, shaped into cylinders wrapped in banana leaves and tied tightly with bamboo string, boiled until the natural gelatin in the pig's head has distributed through the mixture, then pressed under heavy weights overnight until the gelatin sets and the cylinder can be unwrapped, sliced, and eaten cold. The resulting slice is firm, glossy from the set gelatin, visibly studded with the dark pieces of wood ear mushroom and glass noodle, and tasting of concentrated pork, black pepper, and the specific earthy note of the wood ear. Giò thủ is not a dish that can be rushed or simplified — the pig's head (or ear, tongue, and skin combination that approximates it) must be cleaned, blanched, simmered, and seasoned carefully at each stage. The banana leaf wrapping is not decorative: it imparts a specific green fragrance to the giò during boiling that is part of its taste. The pressing must be firm enough that the gelatin sets without air pockets. These are the variables of a Tết preparation that Vietnamese grandmothers have managed with complete certainty for generations and that anyone making it for the first time should approach with patience and a willingness to practice. The result — cold slices of giò thủ alongside a bowl of hot phở or with pickled vegetables on the Tết table — is one of the most specific and irreplaceable tastes of Vietnamese New Year.
+    intro: `Giò thủ is the Northern Vietnamese head cheese that belongs on the Tết table next to giò lụa and bánh chưng. Pig ear, tongue and a little lean pork are simmered, cut into thin strips, mixed with wood ear mushrooms, fried shallots and plenty of black pepper, then rolled tightly in banana leaves and pressed overnight. Sliced cold, every round shows a mosaic of pork and mushroom, and the ear gives a crunchy, chewy bite.
+
+If you know German Presskopf or Schwartenmagen, giò thủ is its Vietnamese cousin, with fish sauce and pepper instead of vinegar and onion. It is made a day or two before Tết and keeps for about a week in the fridge, which is exactly why families love it. For Tết 2027 (Saturday 6 February), make it on 3 or 4 February.
+
+In Germany the pork parts are the only challenge: a butcher (Metzgerei) can order ears and tongues for you, and many Asia shops sell them frozen. Everything else is easy, see the swaps below.
 
 Photo: "Khoanh giò thủ (2)" by Viethavvh, CC BY-SA 4.0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Tai heo (pig ears)", buy: "Schweineohren: order at a Metzgerei a few days ahead, or buy frozen at an Asia shop.", swap: "More pork skin (Schwarte) cut into strips: softer, but it still sets well." },
+        { need: "Lưỡi heo (pig tongue)", buy: "Schweinezunge at the butcher or the meat counter of a large Edeka or Kaufland.", swap: "Extra lean pork shoulder (Schweineschulter)." },
+        { need: "Da heo (pork skin)", buy: "Schweineschwarte: ask at any meat counter, it is often given cheaply.", swap: "A pork hock (Eisbein) simmered with the rest gives skin and gelatin." },
+        { need: "Lá chuối (banana leaves)", buy: "Frozen banana leaves at the Asia shop.", swap: "Baking paper and aluminium foil, rolled tightly and tied." },
+        { need: "Mộc nhĩ (wood ear mushroom)", buy: "Dried Mu-Err-Pilze on the Asia shelf.", swap: "Leave them out: you lose some crunch, not the flavour." },
+    ],
     ingredientSections: [
         {
             title: 'Pork',
