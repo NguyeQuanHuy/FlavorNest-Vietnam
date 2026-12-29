@@ -11,7 +11,16 @@ const recipe: RecipeData = {
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/pho-bo-ha-noi.webp',
-    intro: `Phở bò Hà Nội is the most imitated Vietnamese dish in the world and the least often replicated correctly. The difference between a good bowl and a great one is almost entirely in the broth — specifically, in the patience required to make it. This recipe does not cut corners. It asks for 4 hours of simmering, properly blanched bones, correctly charred aromatics, and a spice bundle toasted until fragrant. The result is a broth so clear you can see the bottom of the bowl, so deeply savory it needs nothing added, so aromatic that your kitchen will smell like Hanoi at dawn. It is worth every minute.`,
+    intro: `Phở bò Hà Nội is the most imitated Vietnamese dish in the world and the least often replicated correctly. The difference between a good bowl and a great one is almost entirely in the broth — specifically, in the patience required to make it. This recipe does not cut corners. It asks for 4 hours of simmering, properly blanched bones, correctly charred aromatics, and a spice bundle toasted until fragrant. The result is a broth so clear you can see the bottom of the bowl, so deeply savory it needs nothing added, so aromatic that your kitchen will smell like Hanoi at dawn. It is worth every minute.
+
+In Germany you can buy almost all of it in one supermarket trip: marrow and knuckle bones (Markknochen) at the meat counter, ordered a day ahead; brisket (Rinderbrust) or beef shank (Beinscheibe); star anise, cinnamon, cloves, coriander and fennel seeds in the spice aisle; and white Kandis instead of rock sugar. Only black cardamom and fresh bánh phở need an Asia shop. On an induction hob, char the onion and ginger in a dry cast-iron pan or under the oven grill.`,
+    swaps: [
+        { need: "Marrow and knuckle bones", buy: "Markknochen and Rinderknochen at the meat counter (order a day ahead), Metro or a Turkish butcher.", swap: "1.5 kg Beinscheibe (beef shank slices): bone, marrow and meat in one." },
+        { need: "Rock sugar", buy: "Weißer Kandis in the tea aisle.", swap: "Plain sugar, a third less." },
+        { need: "Fresh bánh phở", buy: "Fridge section at Go Asia or larger Asia shops.", swap: "Dried Reisbandnudeln (3–5 mm) from the supermarket Asia shelf." },
+        { need: "Eye of round for raw slices", buy: "Rinderhüfte or packed Roastbeef.", swap: "Freeze 30 minutes, then slice paper-thin." },
+        { need: "Black cardamom (thảo quả)", buy: "Asia shop.", swap: "Leave it out and add half an extra cinnamon stick." },
+    ],
     ingredientSections: [
         {
             title: 'The broth',
