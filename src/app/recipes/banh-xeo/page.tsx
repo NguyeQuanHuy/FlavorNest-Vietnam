@@ -3,15 +3,27 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 
 const recipe: RecipeData = {
     slug: 'banh-xeo',
-    title: 'Sizzling Savoury Crepe',
-    subtitle: `Named for the sound it makes when batter hits a hot wok.`,
+    title: "Bánh Xèo: Crispy Vietnamese Sizzling Pancake",
+    subtitle: "Turmeric-yellow rice flour pancakes with prawns, pork and bean sprouts, fried until the edges crackle. Made with supermarket rice flour and a normal non-stick pan.",
     category: 'MAIN COURSE',
     difficulty: 'Medium',
     totalTime: '45 min',
     rating: 4.9,
     baseServings: 4,
     heroImage: '/images/recipes/banh-xeo.jpg',
-    intro: `Banh xeo — the name is onomatopoeia for the sound the batter makes hitting the hot pan. A giant turmeric-yellow crepe, crispy at the edges and stuffed with shrimp, pork belly, and bean sprouts. You do not eat it with a fork. You break it apart with your hands, wrap each piece in a mustard leaf with fresh herbs, and dip into nuoc cham. The eating is as important as the cooking.`,
+    intro: `Bánh xèo is named after its sound: "xèo" is the hiss when the batter hits a hot pan. It is a thin, crisp, turmeric-yellow pancake made from rice flour and coconut milk, filled with prawns, pork belly and bean sprouts and folded in half like an omelette. You do not eat it with a knife and fork: you tear off a piece, wrap it in a lettuce or mustard leaf with mint and perilla, and dip it in nước chấm.
+
+Every region has its own version. In the South the pancakes are big and thin, in Central Vietnam small and thick (bánh khoái, bánh xèo miền Trung), and along the coast they are filled with squid or tiny shrimp. This recipe is the classic Southern one, and it is the best place to start.
+
+You can cook it with ingredients from a German supermarket and drugstore: rice flour (Reismehl) is in the organic or gluten-free baking section of many supermarkets and drugstores, turmeric, coconut milk and bean sprouts at any supermarket. You do not need a wok, only a good non-stick pan of 26 to 28 cm. The secret is a hot pan, a thin layer of batter and patience while the edges turn golden.`,
+    swaps: [
+        { need: "Rice flour", buy: "Reismehl, often in the organic or gluten-free baking section at REWE, dm or Rossmann; cheapest at the Asia shop.", swap: "No good swap: wheat flour makes a soft pancake, not a crisp one." },
+        { need: "Tapioca starch", buy: "Tapiokastärke at the Asia shop.", swap: "Speisestärke (corn starch) from any supermarket, the same amount." },
+        { need: "Cải bẹ xanh (mustard leaves)", buy: "Mustard greens at the Asia shop.", swap: "Soft lettuce (Kopfsalat) or Romana leaves for wrapping." },
+        { need: "Bean sprouts", buy: "Fresh Mungobohnensprossen in the vegetable fridge at REWE or Edeka.", swap: "Thinly sliced onion and mushrooms if you cannot find fresh sprouts. Jarred sprouts are too soft." },
+        { need: "Vietnamese herbs", buy: "Perilla (Shiso) and Thai basil at the Asia shop.", swap: "Mint and coriander from the supermarket." },
+        { need: "Prawns", buy: "Raw frozen prawns (TK Garnelen, roh) at Lidl, Aldi or REWE.", swap: "Leave them out and use more pork, or sliced mushrooms for a vegetarian version." },
+    ],
     ingredientSections: [
         {
             title: 'Crepe batter',
@@ -38,35 +50,37 @@ const recipe: RecipeData = {
         {
             title: 'To serve',
             items: [
-                { amount: 1, name: 'head mustard leaf or large lettuce leaves' },
-                { amount: 1, name: 'bunch Vietnamese mint and perilla' },
-                { amount: 120, unit: 'ml', name: 'nuoc cham' },
+                { amount: 1, name: 'head mustard leaf or soft lettuce', note: 'for wrapping' },
+                { amount: 1, name: 'bunch mint, perilla and coriander' },
+                { amount: 120, unit: 'ml', name: 'nước chấm', note: 'fish sauce, lime, sugar, garlic, chilli' },
             ],
         },
     ],
     steps: [
         {
-            title: 'Make the batter',
-            description: `Whisk rice flour, tapioca starch, coconut milk, water, turmeric, and salt until smooth. Rest 20 minutes. Stir in spring onions just before cooking.`,
-            tip: `Resting allows the starch to hydrate fully, producing a more even and crisper crepe.`,
+            title: "Make the batter",
+            description: "Whisk the rice flour, tapioca starch, coconut milk, cold water, turmeric and salt until smooth, like thin cream. Let it rest for at least 20 minutes. Stir in the spring onions just before cooking.",
+            tip: "Resting lets the flour soak up the liquid, so the pancakes turn out even and crisp. Stir the batter before every pancake: the flour sinks.",
         },
         {
-            title: 'Season the filling',
-            description: `Toss prawns and pork with fish sauce. Have bean sprouts and shallots in separate bowls ready for quick assembly.`,
+            title: "Prepare the filling",
+            description: "Toss the prawns and pork with the fish sauce. Put the bean sprouts and shallots in separate bowls next to the stove, so you can move fast.",
+            tip: "Have everything ready before the first pancake: once the pan is hot, it all goes quickly.",
         },
         {
-            title: 'Cook the crepe',
-            description: `Heat a 30cm non-stick pan over high heat until smoking. Add 2 tablespoons oil. Add 3 to 4 pork slices and 4 to 5 prawns. Cook 1 minute. Add bean sprouts and shallots. Pour in enough batter to coat the pan thinly — swirl immediately. Cover with lid for 3 minutes.`,
-            tip: `The pan must be very hot and the batter poured in one confident swirl. Hesitation produces uneven thickness and soft spots.`,
+            title: "Fry the filling, then pour the batter",
+            description: "Heat a 26 to 28 cm non-stick pan over medium-high heat with 1 tablespoon of oil. Add 3 to 4 slices of pork and 4 to 5 prawns and fry for 1 minute. Scatter over a few shallots, then pour in about a ladle of batter and immediately tilt and swirl the pan so it covers the bottom thinly. It should hiss. Add a handful of bean sprouts, cover with a lid and cook for 2 to 3 minutes.",
+            tip: "A hot pan is important, but do not heat a non-stick pan until it smokes. The batter layer should be thin: if you can see through it at the edges, it is right.",
         },
         {
-            title: 'Crisp uncovered',
-            description: `Remove lid. Cook 3 to 4 more minutes uncovered until the edges are deep golden and curl away from the pan. The underside should be uniformly crispy and release cleanly when you slide a spatula underneath.`,
+            title: "Crisp without the lid",
+            description: "Take off the lid, add a few drops of oil around the edge and cook for another 3 to 4 minutes, until the edges are deep golden, lacy and lift away from the pan. The bottom should be crisp and slide easily when you push it with a spatula.",
+            tip: "Turn the heat down a little if the edges brown too fast before the middle is crisp.",
         },
         {
-            title: 'Fold and serve',
-            description: `Fold crepe in half and slide onto a plate. Serve immediately with mustard leaves, fresh herbs, and nuoc cham. Tear pieces at the table, wrap in a leaf with herbs, and dip.`,
-            tip: `Banh xeo loses its crunch within 5 minutes. Cook and eat each crepe immediately rather than making a batch.`,
+            title: "Fold and eat at once",
+            description: "Fold the pancake in half and slide it onto a plate. Eat straight away: tear off a piece, wrap it in a leaf with herbs and dip it in nước chấm. Make the next pancake while the first one is being eaten.",
+            tip: "Bánh xèo goes soft within minutes. Keep the finished ones on a rack in the oven at 100°C if you want to serve several together.",
         },
     ],
 };
