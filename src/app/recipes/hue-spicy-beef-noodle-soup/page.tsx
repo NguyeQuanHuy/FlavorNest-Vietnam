@@ -4,7 +4,7 @@ import RecipeLayout, { RecipeData } from '../_components/RecipeLayout';
 
 const recipe: RecipeData = {
     slug: 'hue-spicy-beef-noodle-soup',
-    title: 'Hue Spicy Beef Noodle Soup',
+    title: 'Bún Bò Huế (Hue Spicy Beef Noodle Soup)',
     subtitle:
         'Bún Bò Huế — the fiery, lemongrass-scented noodle soup from the imperial city of Huế, with tender beef shank, pork knuckle, and a broth stained red from annatto and shrimp paste.',
     category: 'MAIN COURSE',
@@ -16,13 +16,24 @@ const recipe: RecipeData = {
     intro:
         `If phở is the quiet poetry of Hanoi, bún bò Huế is the defiant opera of central Vietnam. Born in the imperial city that once served the Nguyễn dynasty, this soup refuses to be polite. The broth is deep red-orange from annatto oil, perfumed with lemongrass, and funked with mắm ruốc — a fermented shrimp paste that divides first-time tasters and converts them for life. Anthony Bourdain called it "the greatest soup in the world." He wasn\'t wrong. Most of the 3 hours is passive simmering; the result tastes even better on day two.
 
+In Germany you can cook it almost entirely from a normal supermarket and one Asia shop. Beef shank is sold as Beinscheibe or Rinderhesse, pork knuckle as a raw (not smoked) Eisbein, and lemongrass is in the freezer of every Asia shop. The two things that make it Huế, the fermented shrimp paste mắm ruốc and the thick round noodles, are both in Asian shops; if you cannot find them, the swaps below still give you a very good bowl.
+
 Photo: "Bun Bo Hue from Huong Giang" by Kham Tran, CC BY 3.0, via Wikimedia Commons.`,
+    swaps: [
+        { need: "Beef shank", buy: "Beinscheibe or Rinderhesse at the meat counter or packed in the supermarket.", swap: "Rinderbrust (brisket) works, but take it out a little earlier." },
+        { need: "Pork knuckle (giò heo)", buy: "Raw Eisbein or Schweinshaxe, not smoked, at the meat counter. Ask them to cut it into 2–3 pieces.", swap: "Pork belly or pork ribs (Schweinerippchen) for the pork flavour." },
+        { need: "Mắm ruốc Huế (shrimp paste)", buy: "Jars at the Asia shop, often labelled \"shrimp paste\" or \"mắm ruốc\".", swap: "Thai shrimp paste (Kapi) in half the amount. Without any shrimp paste, add 1 extra tbsp fish sauce: milder, still good." },
+        { need: "Bún bò noodles (thick round)", buy: "Thick round rice noodles at the Asia shop.", swap: "The thickest rice vermicelli you can find. Udon is a different texture but works in a pinch." },
+        { need: "Annatto seeds (hạt điều màu)", buy: "Annattosamen at the Asia shop or in Latin American spice ranges.", swap: "1 tsp sweet paprika (Paprika edelsüß) stirred into the warm oil for colour." },
+        { need: "Lemongrass", buy: "Fresh at some REWE and Edeka stores, frozen at every Asia shop.", swap: "Frozen chopped lemongrass: tie it in a cloth or tea filter so it does not cloud the broth." },
+        { need: "Herb plate", buy: "Thai basil, banana blossom and rice paddy herb at the Asia shop.", swap: "Mint, coriander, bean sprouts and thinly sliced white cabbage (Weißkohl) for crunch." },
+    ],
     ingredientSections: [
         {
             title: 'Broth and meats',
             items: [
-                { amount: 1.5, unit: 'kg', name: 'beef shank', note: 'whole, with connective tissue' },
-                { amount: 1, unit: 'kg', name: 'pork knuckle', note: 'cut in 2 pieces' },
+                { amount: 1.5, unit: 'kg', name: 'beef shank', note: 'Beinscheibe or Rinderhesse, with connective tissue' },
+                { amount: 1, unit: 'kg', name: 'pork knuckle', note: 'raw Eisbein, cut in 2 pieces' },
                 { amount: 500, unit: 'g', name: 'beef bones', note: 'split, for marrow' },
                 { amount: 4, unit: 'L', name: 'water' },
                 { amount: 1, name: 'large yellow onion', note: 'charred whole' },
