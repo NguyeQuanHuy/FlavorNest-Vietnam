@@ -7,6 +7,11 @@ import RelatedRecipes from './RelatedRecipes';
 import ShareButtons from '@/components/ShareButtons';
 import CookingSteps from './CookingSteps';
 import { SITE_URL } from '@/lib/constants';
+import { usePathname } from 'next/navigation';
+
+// Tết recipes get a link to the Tết 2027 hub until Rằm tháng Giêng (21 Feb 2027)
+const TET_SLUGS = new Set(['banh-chung', 'banh-tet', 'thit-kho-hot-vit', 'dua-hanh', 'gio-lua', 'gio-thu', 'mut-gung', 'mut-dua', 'cha-gio', 'nem-ran', 'xoi-gac', 'che-kho', 'canh-kho-qua-nhoi-thit', 'thit-dong']);
+const TET_UNTIL = Date.UTC(2027, 1, 21);
 
 // "1 hr 30 min", "2 hrs", "45 min" → ISO 8601 (PT1H30M); anything else ("5 hrs + overnight") → undefined
 function isoDuration(s?: string): string | undefined {
@@ -97,6 +102,8 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     const [checkedIngredients, setCheckedIngredients] = useState<Set<string>>(new Set());
     const [doneSteps, setDoneSteps] = useState<Set<number>>(new Set());
     const [introOpen, setIntroOpen] = useState(false);
+    const pathname = usePathname() || '';
+    const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && Date.now() < TET_UNTIL;
     const [activeTab, setActiveTab] = useState<'ingredients'|'instructions'>('ingredients');
     // Mobile tabs: remember direction for the slide-in, and bring the tab bar back to the top
     // (instead of leaving the reader mid-way down the new panel)
@@ -402,6 +409,17 @@ const schema = {
                         </ul>
                     </motion.div>
                 </section>
+            )}
+            {isTetRecipe && (
+                <aside style={{ maxWidth: '860px', margin: '-20px auto 36px', padding: '0 24px' }}>
+                    <Link href="/stories/tet-2027" className="fn-tet-link" style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '14px 18px', borderRadius: 16, background: 'linear-gradient(135deg, #2D1A0E, #7A2E1A)', color: '#fff', textDecoration: 'none', fontFamily: "'DM Sans', sans-serif" }}>
+                        <span aria-hidden style={{ fontSize: 26 }}>🧧</span>
+                        <span style={{ flex: 1, fontSize: 15, lineHeight: 1.45 }}>
+                            <strong style={{ color: '#F5B041' }}>Cooking for Tết 2027?</strong> Saturday 6 February. See the key dates and a 3-week cooking plan for every Tết dish.
+                        </span>
+                        <span aria-hidden style={{ fontSize: 20, color: '#F5B041' }}>→</span>
+                    </Link>
+                </aside>
             )}
             <div id="recipe" aria-hidden style={{ scrollMarginTop: 120 }} />
             {/* Mobile Tab Switcher — segmented control with a sliding pill */}
