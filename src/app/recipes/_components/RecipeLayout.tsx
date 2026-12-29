@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import RelatedRecipes from './RelatedRecipes';
 import ShareButtons from '@/components/ShareButtons';
 import CookingSteps from './CookingSteps';
@@ -102,6 +102,13 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
     const [checkedIngredients, setCheckedIngredients] = useState<Set<string>>(new Set());
     const [doneSteps, setDoneSteps] = useState<Set<number>>(new Set());
     const [introOpen, setIntroOpen] = useState(false);
+    // missing hero photo (hundreds of older pages): show a branded card instead of a broken image
+    const heroRef = useRef<HTMLImageElement>(null);
+    const [heroFailed, setHeroFailed] = useState(false);
+    useEffect(() => {
+        const img = heroRef.current;
+        if (img && img.complete && img.naturalWidth === 0) setHeroFailed(true);
+    }, []);
     const pathname = usePathname() || '';
     const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && Date.now() < TET_UNTIL;
     // pages written as `recipeData` without a slug field (nem-ran, che-kho …) take it from the URL
@@ -326,8 +333,16 @@ const schema = {
 
                 {/* Image with Pin It */}
                 <div className="order-1 lg:order-2 group" style={{ position: 'relative', height: 'clamp(240px, 35vw, 460px)', borderRadius: 16, overflow: 'hidden', boxShadow: '0 20px 48px rgba(45,26,14,0.12)' }}>
-                    <img src={recipe.heroImage} alt={recipe.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
-                    <a
+                    {heroFailed ? (
+                        <div role="img" aria-label={recipe.title} style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 12, padding: 24, textAlign: 'center', background: 'radial-gradient(circle at 30% 20%, #7A2E1A 0%, #4B2E1A 45%, #2D1A0E 100%)' }}>
+                            <span aria-hidden style={{ fontSize: 48 }}>🍲</span>
+                            <span style={{ fontFamily: "'Playfair Display', serif", color: '#fff', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 700, lineHeight: 1.2, maxWidth: 420 }}>{recipe.title}</span>
+                            <span style={{ fontFamily: "'DM Sans', sans-serif", color: '#F5B041', fontSize: 13, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}>Photo coming soon</span>
+                        </div>
+                    ) : (
+                        <img ref={heroRef} src={recipe.heroImage} alt={recipe.title} onError={() => setHeroFailed(true)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                    )}
+                    {!heroFailed && <a
                         href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app/recipes/${slug}`)}&media=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -353,7 +368,7 @@ const schema = {
                     >
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
                         Save
-                    </a>
+                    </a>}
                 </div>
             </motion.div>
 
