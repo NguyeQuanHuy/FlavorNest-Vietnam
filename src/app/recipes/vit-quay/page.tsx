@@ -14,7 +14,14 @@ const recipe: RecipeData = {
     baseServings: 4,
     heroImage: '/images/recipes/vit-quay.jpg',
     intro:
-        'Vietnamese Roasted Duck is a celebration of patience and technique. Influenced by Cantonese traditions but refined with local flavors, the perfect "Vịt Quay" requires a dry, lacquered skin that yields to remarkably juicy meat. The secret lies in the internal marinade—a potent paste of spices sewn inside the cavity—ensuring that every fiber of the bird is seasoned from the inside out while the exterior is basted to a glass-like finish.',
+        'Vietnamese Roasted Duck is a celebration of patience and technique. Influenced by Cantonese traditions but refined with local flavors, the perfect "Vịt Quay" requires a dry, lacquered skin that yields to remarkably juicy meat. The secret lies in the internal marinade—a potent paste of spices sewn inside the cavity—ensuring that every fiber of the bird is seasoned from the inside out while the exterior is basted to a glass-like finish. In Germany, whole ducks are easy to find, especially from November to January when supermarkets stock them for the Christmas Weihnachtsente: a frozen Barbarie or Peking duck from Lidl, Aldi or Kaufland works well. Thaw it slowly in the fridge for 24 hours, then follow the drying step: a dry skin matters more than the oven.',
+    swaps: [
+        { need: "Whole duck", buy: "Frozen Barbarie- or Pekingente (2–2.5 kg) at Lidl, Aldi, Kaufland, especially before Christmas; fresh at the meat counter on order.", swap: "Duck legs (Entenkeulen): same marinade, 75 minutes at 170°C, no air-drying needed." },
+        { need: "Shaoxing wine", buy: "Asia shop.", swap: "Dry sherry (Sherry fino) or simply salted water to clean the duck." },
+        { need: "Chao đỏ (red fermented bean curd)", buy: "Jars at the Asia shop.", swap: "1 tbsp miso or 1 tbsp hoisin: different, but gives the same savoury depth." },
+        { need: "Maltose", buy: "Asia shop.", swap: "Honey, as in the recipe. Watch it in the last minutes: it burns faster." },
+        { need: "Hanging space for drying", buy: "—", swap: "Set the duck on a rack over a tray in the fridge, uncovered, breast up. Pat it dry with kitchen paper every few hours." },
+    ],
     ingredientSections: [
         {
             title: 'The Duck',
