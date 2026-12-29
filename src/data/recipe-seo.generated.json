@@ -809,6 +809,10 @@
   "description": "Rich, spicy, and deeply aromatic beef noodle soup from Hue — bold lemongrass broth with tender meat and pork hock.",
   "image": "/images/recipes/bun-bo-hue.jpg"
  },
+ "bun-bo-nam-bo": {
+  "title": "Bún Bò Nam Bộ (Vietnamese Beef Noodle Salad) Recipe",
+  "description": "Warm garlic-lemongrass beef over cool rice noodles, herbs, peanuts and nước chấm. The dish every Vietnamese restaurant in Germany sells, made at home in…"
+ },
  "bun-bo-phu-yen": {
   "title": "Bún Bò Phú Yên (Phú Yên Beef Vermicelli Soup) Recipe",
   "description": "Beef broth perfumed with lemongrass, shrimp paste, and annatto oil — lighter and less aggressively spiced than bún bò Huế but carrying the same…"

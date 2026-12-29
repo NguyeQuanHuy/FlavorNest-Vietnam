@@ -228,6 +228,7 @@ export default function NuocChamGuidePage() {
                         { t: 'Chả giò, crispy fried spring rolls', h: '/recipes/cha-gio' },
                         { t: 'Bánh xèo, crispy sizzling pancake', h: '/recipes/banh-xeo' },
                         { t: 'Bún chả Hà Nội, grilled pork with noodles', h: '/recipes/bun-cha-hanoi' },
+                        { t: 'Bún bò Nam Bộ, beef noodle salad', h: '/recipes/bun-bo-nam-bo' },
                         { t: 'Cơm tấm, Saigon broken rice', h: '/recipes/com-tam' },
                         { t: 'Fresh shrimp and pork spring rolls', h: '/recipes/fresh-spring-rolls' },
                         { t: 'How to balance Vietnamese flavours', h: '/how-to/balance-flavors' },
