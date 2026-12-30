@@ -9,8 +9,11 @@ import CookingSteps from './CookingSteps';
 import { SITE_URL } from '@/lib/constants';
 import { usePathname } from 'next/navigation';
 import MISSING_HERO from '@/data/recipes-missing-hero.generated.json';
+import IMAGE_CREDITS from '@/data/image-credits.json';
 
 const NO_HERO = new Set<string>(MISSING_HERO as string[]);
+// Photo credits for hero images added by scripts/hero-images/apply.mjs (CC licences need attribution)
+const CREDITS = IMAGE_CREDITS as Record<string, string>;
 
 // Tết recipes get a link to the Tết 2027 hub until Rằm tháng Giêng (21 Feb 2027)
 const TET_SLUGS = new Set(['banh-chung', 'banh-tet', 'thit-kho-hot-vit', 'dua-hanh', 'gio-lua', 'gio-thu', 'mut-gung', 'mut-dua', 'cha-gio', 'nem-ran', 'xoi-gac', 'che-kho', 'canh-kho-qua-nhoi-thit', 'thit-dong']);
@@ -345,6 +348,11 @@ const schema = {
                         </div>
                     ) : (
                         <img ref={heroRef} src={recipe.heroImage} alt={recipe.title} onError={() => setHeroFailed(true)} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                    )}
+                    {!heroFailed && CREDITS[slug] && (
+                        <span style={{ position: 'absolute', left: 10, bottom: 10, maxWidth: 'calc(100% - 20px)', padding: '3px 8px', borderRadius: 6, background: 'rgba(0,0,0,0.55)', color: 'rgba(255,255,255,0.9)', fontFamily: "'DM Sans', sans-serif", fontSize: 11, lineHeight: 1.35 }}>
+                            {CREDITS[slug]}
+                        </span>
                     )}
                     {!heroFailed && <a
                         href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app/recipes/${slug}`)}&media=${encodeURIComponent(`https://flavor-nest-vietnam.vercel.app${recipe.heroImage}`)}&description=${encodeURIComponent(`${recipe.title} — ${recipe.subtitle} | FlavorNest Vietnam`)}`}
