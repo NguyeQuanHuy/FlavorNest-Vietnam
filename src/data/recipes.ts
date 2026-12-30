@@ -1137,7 +1137,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/banh-mi-bo-kho.jpg',
         imageAlt: 'Bánh Mì Bò Kho Vietnamese dish',
         prepTime: '30 min', cookTime: '2 hrs 30 min', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.6, ratingCount: 185, tags: ['Northern Vietnam'],
     },
     {
@@ -2281,7 +2281,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/bot-chien.jpg',
         imageAlt: 'Bột Chiên Vietnamese dish',
         prepTime: '30 min (+ 4 hrs steaming & cooling)', cookTime: '20 min', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.9, ratingCount: 98, tags: ['Southern Vietnam'],
     },
     {
@@ -3073,7 +3073,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/ca-nuong-ba-don.jpg',
         imageAlt: 'Cá Nướng Ba Đồn Vietnamese dish',
         prepTime: '40 min', cookTime: '20 min', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.5, ratingCount: 129, tags: ['Central Vietnam'],
     },
     {
@@ -6560,7 +6560,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/hu-tieu-go.jpg',
         imageAlt: 'Hủ Tiếu Gõ Vietnamese dish',
         prepTime: '45 min', cookTime: '3 hrs', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.9, ratingCount: 177, tags: ['Northern Vietnam'],
     },
     {
@@ -8353,7 +8353,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/pha-lau.jpg',
         imageAlt: 'Phá Lấu Vietnamese dish',
         prepTime: '45 min', cookTime: '2 hrs 30 min', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.7, ratingCount: 115, tags: ['Northern Vietnam'],
     },
     {
@@ -9761,7 +9761,7 @@ const ALL_RECIPES: Recipe[] = [
         image: '/images/recipes/xoi-ga.jpg',
         imageAlt: 'Xôi Gà Vietnamese dish',
         prepTime: '30 min (+ 4 hrs soaking)', cookTime: '45 min', totalTime: '45 min',
-        servings: 4, difficulty: 'Intermediate', category: 'Dessert',
+        servings: 4, difficulty: 'Medium', category: 'Dessert',
         rating: 4.9, ratingCount: 138, tags: ['Northern Vietnam'],
     },
     {

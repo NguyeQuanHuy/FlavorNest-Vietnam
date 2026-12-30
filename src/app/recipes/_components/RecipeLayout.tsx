@@ -36,8 +36,12 @@ export type IngredientSection = {
 
 export type Step = {
     title: string;
-    description: string;
+    description?: string;
+    /** some older pages use `instruction` instead of `description` */
+    instruction?: string;
     tip?: string;
+    // older pages carry extra fields (time, temperature…) that are not rendered
+    [extra: string]: unknown;
 };
 
 export type RecipeData = {
@@ -54,6 +58,9 @@ export type RecipeData = {
     ingredientSections: IngredientSection[];
     steps: Step[];
     swaps?: Swap[];
+    tags?: string[];
+    // older pages carry extra fields (description, tags…) that are not rendered
+    [extra: string]: unknown;
 };
 
 // "Where to buy in Germany / easy swaps": optional, rendered under the intro
@@ -71,7 +78,12 @@ function splitAmount(raw: unknown): { amount: number; unit?: string } {
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function normalizeRecipe(raw: any): RecipeData {
-  if (raw.ingredientSections) return raw as RecipeData;
+  if (raw.ingredientSections) {
+    // older pages write steps as { instruction } instead of { description }: without this their steps render empty
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const steps = (raw.steps || []).map((s: any) => ({ ...s, description: s.description ?? s.instruction ?? '' }));
+    return { ...raw, steps } as RecipeData;
+  }
   return {
     slug: raw.slug || '',
     title: raw.title || '',
@@ -668,7 +680,7 @@ const schema = {
                 <main className={activeTab === 'instructions' ? 'fn-tab-panel' : 'hide-on-mobile'} data-dir="right">
                     <CookingSteps
                         slug={slug}
-                        steps={recipe.steps}
+                        steps={recipe.steps.map(s => ({ title: s.title, description: s.description ?? "", tip: s.tip }))}
                         ingredients={recipe.ingredientSections.map(sec => ({
                             title: sec.title,
                             items: sec.items.map(it => ({ qty: `${formatAmount(it.amount)}${it.unit ? ' ' + it.unit : ''}`, name: it.name })),
