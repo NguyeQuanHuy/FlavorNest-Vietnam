@@ -2,7 +2,9 @@
 
 import { Heart } from 'lucide-react' // Đổi Bookmark thành Heart
 
-export default function SaveButton({ recipe }: { recipe: any }) {
+type SavedRecipe = { slug: string; [key: string]: unknown }
+
+export default function SaveButton({ recipe }: { recipe: SavedRecipe }) {
 
     const handleSave = () => {
         if (typeof window === 'undefined') return;
@@ -10,7 +12,7 @@ export default function SaveButton({ recipe }: { recipe: any }) {
         try {
             const raw = localStorage.getItem('fn_favs')
             const existing = JSON.parse(raw || '[]')
-            const isExisted = existing.some((item: any) => item.slug === recipe.slug)
+            const isExisted = existing.some((item: SavedRecipe) => item.slug === recipe.slug)
 
             if (!isExisted) {
                 const newFavorite = {

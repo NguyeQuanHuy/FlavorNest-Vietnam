@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
@@ -108,10 +109,10 @@ export default function RootLayout({
             <Navbar />
             <noscript>
               <nav aria-label="Main navigation" style={{ padding: '12px 24px', background: '#2D1A0E', display: 'flex', gap: 24 }}>
-                <a href="/" style={{ color: '#F5EDE3', fontWeight: 700 }}>FlavorNest Vietnam</a>
-                <a href="/recipes" style={{ color: '#F5EDE3' }}>Recipes</a>
-                <a href="/stories" style={{ color: '#F5EDE3' }}>Stories</a>
-                <a href="/about" style={{ color: '#F5EDE3' }}>About</a>
+                <Link href="/" style={{ color: '#F5EDE3', fontWeight: 700 }}>FlavorNest Vietnam</Link>
+                <Link href="/recipes" style={{ color: '#F5EDE3' }}>Recipes</Link>
+                <Link href="/stories" style={{ color: '#F5EDE3' }}>Stories</Link>
+                <Link href="/about" style={{ color: '#F5EDE3' }}>About</Link>
               </nav>
             </noscript>
             <ReadingProgress />

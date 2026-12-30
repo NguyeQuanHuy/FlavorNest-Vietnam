@@ -11,6 +11,7 @@ const DIFF_COLOR: Record<string, string> = {
     Hard: '#DC2626',
 };
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- loose recipe shape from several data files
 function RecipeCard({ recipe, large = false, index = 0 }: { recipe: any; large?: boolean; index?: number }) {
     return (
         <motion.article
@@ -100,6 +101,7 @@ function RecipeCard({ recipe, large = false, index = 0 }: { recipe: any; large?:
     );
 }
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- loose recipe shape from several data files
 export default function FeaturedRecipes({ recipes }: { recipes: any[] }) {
     const display = recipes?.slice(0, 6) ?? [];
     const [hero, ...rest] = display;

@@ -128,7 +128,8 @@ export default function RecipeLayout({ recipe: rawRecipe }: { recipe: any }) {
         if (img && img.complete && img.naturalWidth === 0) setHeroFailed(true);
     }, []);
     const pathname = usePathname() || '';
-    const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && Date.now() < TET_UNTIL;
+    const [now] = useState(() => Date.now());
+    const isTetRecipe = TET_SLUGS.has(pathname.split('/').pop() || '') && now < TET_UNTIL;
     // pages written as `recipeData` without a slug field (nem-ran, che-kho …) take it from the URL
     const slug = recipe.slug || pathname.split('/').pop() || '';
     const heroFailed = heroFailedLoad || NO_HERO.has(slug);

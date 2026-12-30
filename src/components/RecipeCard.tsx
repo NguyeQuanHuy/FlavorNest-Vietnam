@@ -6,7 +6,9 @@ import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFavorites } from '@/hooks/useFavorites';
 
-export default function RecipeCard({ title, image, description, id, category, difficulty, time, rating }: any) {
+type RecipeCardProps = { title: string; image: string; description?: string; id: string; category?: string; difficulty?: string; time?: string; rating?: number | string };
+
+export default function RecipeCard({ title, image, description, id, category, difficulty, time, rating }: RecipeCardProps) {
   const { toggle, isFavorite, mounted } = useFavorites();
   const slug = id;
   const liked = mounted && isFavorite(slug);

@@ -12,7 +12,20 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // stray copies at the repo root and one-off CommonJS helper scripts
+    "patch.js",
+    "page.tsx",
+    "*/page.tsx",
+    "scripts/**/*.js",
   ]),
+  {
+    rules: {
+      // apostrophes and quotes in recipe prose are fine in JSX text
+      "react/no-unescaped-entities": "off",
+      // many components read localStorage after mount to avoid hydration mismatches; keep visible as warnings
+      "react-hooks/set-state-in-effect": "warn",
+    },
+  },
 ]);
 
 export default eslintConfig;

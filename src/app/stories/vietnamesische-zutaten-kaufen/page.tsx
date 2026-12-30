@@ -244,7 +244,7 @@ export default function VietnamesischeZutatenKaufenPage() {
                     <p style={{ ...sans, color: 'rgba(255,255,255,0.88)', fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', lineHeight: 1.55, margin: '0 0 24px', maxWidth: 680 }}>
                         Was der normale Supermarkt schon hat, wofür man einmal in den Asia-Markt muss – und die Wörter, mit denen man es findet.
                     </p>
-                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>Von Quan Huy Nguyen · 29. Dezember 2026 · 8 Min. Lesezeit · <a href="/stories/where-to-buy-vietnamese-ingredients-germany" lang="en" hrefLang="en" style={{ color: '#F5B041' }}>English version</a></p>
+                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>Von Quan Huy Nguyen · 29. Dezember 2026 · 8 Min. Lesezeit · <Link href="/stories/where-to-buy-vietnamese-ingredients-germany" lang="en" hrefLang="en" style={{ color: '#F5B041' }}>English version</Link></p>
                 </motion.div>
             </header>
 

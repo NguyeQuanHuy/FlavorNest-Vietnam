@@ -143,7 +143,7 @@ export default function WhereToBuyVietnameseIngredientsGermanyPage() {
                     <p style={{ ...sans, color: 'rgba(255,255,255,0.88)', fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', lineHeight: 1.55, margin: '0 0 24px', maxWidth: 680 }}>
                         What your normal supermarket already has, what needs one trip to an Asian shop, and the German words that get you there.
                     </p>
-                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>By Quan Huy Nguyen · December 27, 2026 · 8 min read · <a href="/stories/vietnamesische-zutaten-kaufen" lang="de" hrefLang="de" style={{ color: '#F5B041' }}>Auf Deutsch lesen</a></p>
+                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>By Quan Huy Nguyen · December 27, 2026 · 8 min read · <Link href="/stories/vietnamesische-zutaten-kaufen" lang="de" hrefLang="de" style={{ color: '#F5B041' }}>Auf Deutsch lesen</Link></p>
                 </motion.div>
             </header>
 

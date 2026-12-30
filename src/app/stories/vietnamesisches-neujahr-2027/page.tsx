@@ -349,7 +349,7 @@ export default function VietnamesischesNeujahr2027Page() {
                     <p style={{ ...sans, color: 'rgba(255,255,255,0.88)', fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', lineHeight: 1.55, margin: '0 0 24px', maxWidth: 700 }}>
                         Samstag, 6. Februar 2027. Alle wichtigen Termine, ein Live-Countdown und ein Kochplan, der in einer deutschen Küche funktioniert.
                     </p>
-                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>Von Quan Huy Nguyen · 29. Dezember 2026 · 6 Min. Lesezeit · <a href="/stories/tet-2027" lang="en" hrefLang="en" style={{ color: '#F5B041' }}>English version</a></p>
+                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>Von Quan Huy Nguyen · 29. Dezember 2026 · 6 Min. Lesezeit · <Link href="/stories/tet-2027" lang="en" hrefLang="en" style={{ color: '#F5B041' }}>English version</Link></p>
                 </motion.div>
             </header>
 

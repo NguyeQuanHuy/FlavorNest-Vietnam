@@ -151,7 +151,7 @@ export default function Tet2027Page() {
                     <p style={{ ...sans, color: 'rgba(255,255,255,0.88)', fontSize: 'clamp(1.05rem, 2vw, 1.3rem)', lineHeight: 1.55, margin: '0 0 24px', maxWidth: 700 }}>
                         Saturday 6 February 2027. The key dates, a live countdown, and a cooking plan that works in a German kitchen.
                     </p>
-                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>By Quan Huy Nguyen · December 28, 2026 · 6 min read · <a href="/stories/vietnamesisches-neujahr-2027" lang="de" hrefLang="de" style={{ color: '#F5B041' }}>Auf Deutsch lesen</a></p>
+                    <p style={{ ...sans, color: 'rgba(255,255,255,0.72)', fontSize: 14, margin: 0 }}>By Quan Huy Nguyen · December 28, 2026 · 6 min read · <Link href="/stories/vietnamesisches-neujahr-2027" lang="de" hrefLang="de" style={{ color: '#F5B041' }}>Auf Deutsch lesen</Link></p>
                 </motion.div>
             </header>
 

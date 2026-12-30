@@ -144,8 +144,7 @@ export const authConfig: NextAuthConfig = {
         async session({ session, token }) {
             if (session.user) {
                 session.user.id = token.id as string
-                // @ts-ignore
-                session.user.provider = token.provider as string
+                ;(session.user as { provider?: string }).provider = token.provider as string
             }
             return session
         },
