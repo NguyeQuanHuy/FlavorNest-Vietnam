@@ -120,7 +120,7 @@ When a page is rewritten, delete its line in `src/data/canonical-overrides.json`
 ## 8. New features on this branch
 
 - **Shopping in Germany** on every recipe without hand-written swaps: German name, shop type, swap
-  (`src/data/germany-ingredients.ts`, 70 ingredients).
+  (`src/data/germany-ingredients.ts`, 65 ingredients).
 - **Shopping list**: "🛒 Add to shopping list" on recipes (scaled to the chosen servings) → `/shopping-list`,
   grouped by shop with German names, copy/clear (localStorage `fn_shopping`).
 - **Techniques in this recipe**: links from each recipe to the matching how-to guides.
