@@ -230,7 +230,7 @@ const schema = {
                     body *:not(:has(.fn-print-card)):not(.fn-print-card):not(.fn-print-card *) { display: none !important; }
                     *:has(.fn-print-card) { padding: 0 !important; margin: 0 !important; background: none !important; min-height: 0 !important; box-shadow: none !important; border: 0 !important; }
                     .fn-print-card { display: block !important; width: 100%; background: #fff; color: #000; font-family: 'DM Sans', Arial, sans-serif; }
-                    .fn-print-card h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 24pt; margin: 0 0 4pt; }
+                    .fn-print-card .fn-print-title { font-family: 'Playfair Display', Georgia, serif; font-size: 24pt; margin: 0 0 4pt; }
                     .fn-print-card h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; margin: 14pt 0 6pt; border-bottom: 1px solid #999; padding-bottom: 3pt; }
                     .fn-print-card h3 { font-size: 10.5pt; margin: 8pt 0 3pt; text-transform: uppercase; letter-spacing: .06em; }
                     .fn-print-card p, .fn-print-card li { font-size: 10.5pt; line-height: 1.5; }
@@ -241,7 +241,7 @@ const schema = {
             <article className="fn-print-card" aria-hidden>
                 <div style={{ display: 'flex', gap: '14pt', alignItems: 'flex-start' }}>
                     <div style={{ flex: 1 }}>
-                        <h1>{recipe.title}</h1>
+                        <p className="fn-print-title">{recipe.title}</p>
                         <p style={{ margin: '0 0 8pt', color: '#444' }}>{recipe.subtitle}</p>
                         <p style={{ margin: 0 }}>
                             <strong>Total time:</strong> {recipe.totalTime} &nbsp;·&nbsp; <strong>Serves:</strong> {servings} &nbsp;·&nbsp; <strong>Difficulty:</strong> {recipe.difficulty}

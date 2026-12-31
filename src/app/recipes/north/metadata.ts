@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-    title: 'Northern Vietnamese Cuisine | Ẩm Thực Miền Bắc | FlavorNest Vietnam',
+    title: { absolute: 'Northern Vietnamese Recipes (Miền Bắc) | FlavorNest Vietnam' },
+    alternates: { canonical: '/recipes/north' },
     description: "Discover the soul of Northern Vietnamese cooking — from Hanoi's legendary Phở Bò to Bún Chả and Bánh Cuốn.",
     keywords: 'northern vietnamese food, hanoi recipes, pho bo, bun cha, banh cuon, am thuc mien bac',
     openGraph: {

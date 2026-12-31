@@ -48,7 +48,7 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-bong-lan-trung-muoi": {
-  "title": "Bánh Bông Lan Trứng Muối (Vietnamese Salted Egg Lava Cake) Recipe",
+  "title": "Bánh Bông Lan Trứng Muối Recipe",
   "description": "A soft Vietnamese sponge cake filled with a flowing salted egg yolk custard that runs when cut — the combination of sweet airy cake and rich, salty-savory…",
   "image": "/images/recipes/banh-bong-lan-trung-muoi.jpg"
  },
@@ -77,15 +77,15 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-can-nha-trang": {
-  "title": "Bánh Căn Nha Trang (Clay-Mould Mini Rice Cakes — Nha Trang’s Street Griddle) Recipe",
+  "title": "Bánh Căn Nha Trang (Clay-Mould Mini Rice Cakes) Recipe",
   "description": "Rice-flour batter — ladled into tiny, heated, clay moulds set into a charcoal brazier — cooked from below until the bottom crisps to a golden shell while…"
  },
  "banh-can-phan-rang": {
-  "title": "Bánh Căn Phan Rang (Clay-Mould Mini Rice Cakes — Ninh Thuận Style) Recipe",
+  "title": "Bánh Căn Phan Rang (Clay-Mould Mini Rice Cakes) Recipe",
   "description": "Rice batter poured into tiny, lidded, unglazed clay moulds set over a charcoal fire — cooked from below and above simultaneously until the bottom is…"
  },
  "banh-canh-ben-co": {
-  "title": "Bánh Canh Bến Có (Bến Có Market Pork-Knuckle Thick-Noodle Soup) Recipe",
+  "title": "Bánh Canh Bến Có Recipe",
   "description": "The bánh canh of one specific market in Trà Vinh city — a clear, collagen-heavy pork broth thickened naturally by a split trotter's own gelatin, poured…"
  },
  "banh-canh-bo-tuy-hoa": {
@@ -98,7 +98,7 @@
   "image": "/images/recipes/banh-canh-cha-ca.jpg"
  },
  "banh-canh-cha-ca-thu": {
-  "title": "Bánh Canh Chả Cá Thu (Thick Noodle Soup with Hand-Pounded Mackerel Cake) Recipe",
+  "title": "Bánh Canh Chả Cá Thu Recipe",
   "description": "The same hand-pounded mackerel paste that made the bún quậy balls and the cơm tấm cake, now shaped into rough dollops and dropped directly into a…"
  },
  "banh-canh-cua": {
@@ -121,7 +121,7 @@
   "description": "Nam Phổ Village Tapioca Noodle Soup with Crab & Pork Knuckle"
  },
  "banh-canh-trang-bang": {
-  "title": "Bánh Canh Trảng Bàng (Trảng Bàng Pork-Knuckle Thick-Noodle Soup) Recipe",
+  "title": "Bánh Canh Trảng Bàng Recipe",
   "description": "Hand-cut rice-and-tapioca noodles in a clear pork-bone broth, topped with a split pig’s trotter braised to trembling softness, sliced lean pork, pork skin…"
  },
  "banh-cay-thai-binh": {
@@ -153,11 +153,11 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-cong-soc-trang": {
-  "title": "Bánh Cống Sóc Trăng (Crispy Shrimp and Mung Bean Cakes — Khmer Heritage) Recipe",
+  "title": "Bánh Cống Sóc Trăng Recipe",
   "description": "A small cylindrical mould filled with rice-flour-and-mung-bean batter, topped with a whole shrimp and pork slice, lowered into deep oil until the batter…"
  },
  "banh-coong-phi": {
-  "title": "Bánh Coóng Phỉ — Cao Bằng Fried Sesame Glutinous Balls Recipe",
+  "title": "Bánh Coóng Phỉ Recipe",
   "description": "Glutinous rice dough filled with sweet mung bean paste, rolled in sesame seeds, and deep-fried until the exterior shatters and the interior stretches into…"
  },
  "banh-cuon": {
@@ -171,15 +171,15 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-cuon-cha-muc": {
-  "title": "Bánh Cuốn Chả Mực (Quảng Ninh Steamed Rice Rolls with Squid Cake) Recipe",
+  "title": "Bánh Cuốn Chả Mực Recipe",
   "description": "Thin-film retrogradation kinetics accelerate amylose double-helix formation from hours to seconds in the 50-200 µm rice sheet, creating a…"
  },
  "banh-cuon-cha-ram-binh-dinh": {
-  "title": "Bánh Cuốn Chả Ram Bình Định (Steamed Rice Sheets with Crispy Shrimp Rolls) Recipe",
+  "title": "Bánh Cuốn Chả Ram Bình Định Recipe",
   "description": "Bánh cuốn — the same paper-thin, translucent, steamed rice sheets the north fills with pork and mushroom — here served EMPTY: unfilled, unseasoned, draped…"
  },
  "banh-cuon-chan-canh": {
-  "title": "Bánh Cuốn Chan Canh Tuyên Quang (Steamed Rice Rolls in Bone Broth) Recipe",
+  "title": "Bánh Cuốn Chan Canh Tuyên Quang Recipe",
   "description": "The same paper-thin steamed rice sheets that Thanh Trì rolls around minced pork — but in Tuyên Quang they are torn into rough pieces, piled in a bowl, and…"
  },
  "banh-cuon-ha-noi": {
@@ -188,7 +188,7 @@
   "image": "/images/recipes/banh-cuon-ha-noi.jpg"
  },
  "banh-cuon-hai-phong": {
-  "title": "Bánh Cuốn Hải Phòng (Hải Phòng Steamed Rice Rolls — The Harbour City's Thick-Sheet, Fried-Shallot Architecture) Recipe",
+  "title": "Bánh Cuốn Hải Phòng (Hải Phòng Steamed Rice Rolls) Recipe",
   "description": "Steamed rice-flour sheets — THICKER than the Hà Nội gossamer, CHEWIER, rolled around a pork-and-wood-ear filling — served not with the northern chả lụa…"
  },
  "banh-cuon-heo-quay-quang-ngai": {
@@ -202,7 +202,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-cuon-phu-da": {
-  "title": "Bánh Cuốn Phú Đa (Steamed Rice Rolls — Vĩnh Phúc's Paper-Thin Sheets) Recipe",
+  "title": "Bánh Cuốn Phú Đa (Steamed Rice Rolls) Recipe",
   "description": "A ladleful of rice-flour batter — poured onto a cloth stretched taut over a pot of boiling water — steams in 30 seconds to a translucent, paper-thin…"
  },
  "banh-cuon-thanh-hoa": {
@@ -216,15 +216,15 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-cuon-trung-cao-bang": {
-  "title": "Bánh Cuốn Trứng Cao Bằng — Steamed Rice Rolls with Egg Recipe",
+  "title": "Bánh Cuốn Trứng Cao Bằng Recipe",
   "description": "Rice batter steamed over cloth into translucent sheets, each enclosing a whole soft-cooked egg — where the Tày people of Cao Bằng transformed Hanoi\\'s…"
  },
  "banh-cuon-trung-ha-giang": {
-  "title": "Bánh Cuốn Trứng Hà Giang (Egg-Filled Rice Rolls — Đồng Văn Market's Breakfast) Recipe",
+  "title": "Bánh Cuốn Trứng Hà Giang (Egg-Filled Rice Rolls) Recipe",
   "description": "The northern lowland's bánh cuốn — the translucent, 0.3-0.5 mm rice sheet the collection documented in Phú Đa — but here in the Hà Giang highland version…"
  },
  "banh-da-cua-hai-phong": {
-  "title": "Bánh Đa Cua Hải Phòng (Hải Phòng Red Rice Noodle Soup with Crab) Recipe",
+  "title": "Bánh Đa Cua Hải Phòng Recipe",
   "description": "The noodle soup of Hải Phòng — thick, dark red rice noodles in a clear crab and pork bone broth, topped with pounded crab curd, Vietnamese fish cake, pork…"
  },
  "banh-da-cua-thanh-hoa": {
@@ -251,7 +251,7 @@
   "image": "/images/recipes/banh-duc.jpg"
  },
  "banh-duc-lac": {
-  "title": "Bánh Đúc Lạc (Savoury Rice Cake with Peanuts — Vinh Style) Recipe",
+  "title": "Bánh Đúc Lạc (Savoury Rice Cake with Peanuts) Recipe",
   "description": "Rice flour and lime water — stirred constantly for 20 minutes until the slurry sets to a dense, trembling, alkaline-white slab studded with whole roasted…"
  },
  "banh-duc-ngo": {
@@ -282,20 +282,20 @@
   "image": "/images/recipes/banh-hoi-chao-long.jpg"
  },
  "banh-hoi-long-heo": {
-  "title": "Bánh Hỏi Lòng Heo (Woven Rice Vermicelli Sheets with Pork Offal — Bình Định) Recipe",
+  "title": "Bánh Hỏi Lòng Heo Recipe",
   "description": "Bánh hỏi — impossibly fine rice noodles, thinner than angel hair, steamed into flat, woven, fabric-like sheets that tear like silk — served with a platter…"
  },
  "banh-it-la-gai": {
-  "title": "Bánh Ít Lá Gai (Black-Leaf Sticky Rice Cake — Bình Định) Recipe",
+  "title": "Bánh Ít Lá Gai (Black-Leaf Sticky Rice Cake) Recipe",
   "description": "Glutinous rice dough — pounded with the dark, fibrous, iron-rich leaves of the lá gai plant until the white dough turns jet-black and smells of forest and…"
  },
  "banh-it-tran-hap": {
-  "title": "Central Vietnamese Naked Sticky Rice Dumpling (Bánh Ít Trần Hấp) Recipe",
+  "title": "Central Vietnamese Naked Sticky Rice Dumpling Recipe",
   "description": "Bánh Ít Trần Hấp — Unwrapped glutinous rice dumplings filled with shrimp and pork, steamed white and translucent — the most honest dumpling in Vietnamese…",
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-khoai-hue": {
-  "title": "Bánh Khoái (Huế Crispy \"Delight\" Crepe with Peanut-Liver Sauce) Recipe",
+  "title": "Bánh Khoái Recipe",
   "description": "The imperial city's answer to bánh xèo — smaller, thicker, enriched with egg, fried in a dedicated iron pan until the edge shatters and the centre stays…"
  },
  "banh-khoai-mi-nuong": {
@@ -308,7 +308,7 @@
   "image": "/images/recipes/banh-khot.jpg"
  },
  "banh-khuc-lang-diem": {
-  "title": "Bánh Khúc Làng Diềm (Cudweed Sticky Rice Balls with Mung Bean and Pork Fat) Recipe",
+  "title": "Bánh Khúc Làng Diềm Recipe",
   "description": "A wild cudweed leaf — picked in winter from the edges of the rice fields — boiled, pounded into glutinous rice dough until it turns the colour of moss…"
  },
  "banh-la-rang-bua": {
@@ -341,7 +341,7 @@
   "image": "/images/recipes/banh-mi-cha-ca.jpg"
  },
  "banh-mi-heo-quay-tuy-hoa": {
-  "title": "Bánh Mì Heo Quay Tuy Hòa (Tuy Hòa Crispy Pork Belly Bánh Mì) Recipe",
+  "title": "Bánh Mì Heo Quay Tuy Hòa Recipe",
   "description": "A Vietnamese baguette filled with slices of crispy pork belly, pork liver pâté, butter, pickled daikon and carrot, fresh cucumber, cilantro, spring onion…"
  },
  "banh-mi-sai-gon": {
@@ -369,7 +369,7 @@
   "description": "Thin Steamed Rice Rolls — The Amylose Film-Casting Precision"
  },
  "banh-muot-nghe-an": {
-  "title": "Bánh Mướt Nghệ An (Thin Steamed Rice Rolls — Nghệ An Style) Recipe",
+  "title": "Bánh Mướt Nghệ An (Thin Steamed Rice Rolls) Recipe",
   "description": "Bánh cuốn's leaner, thinner, more austere central-coast cousin — steamed on cloth over boiling water into sheets so thin they are nearly invisible, then…"
  },
  "banh-nam": {
@@ -378,7 +378,7 @@
   "image": "/images/recipes/banh-nam.jpg"
  },
  "banh-phong-khoai-lang": {
-  "title": "Bánh Phồng Khoai Lang Tím (Purple Sweet Potato Crackers) Recipe",
+  "title": "Bánh Phồng Khoai Lang Tím Recipe",
   "description": "Dried purple sweet potato crackers that expand in hot oil to a vivid violet-lavender color that is entirely natural — made from purple sweet potato purée…"
  },
  "banh-phong-son-doc": {
@@ -391,7 +391,7 @@
   "description": "Tapioca starch, fresh shrimp paste, salt and sugar — pressed into thin discs, sun-dried to translucent wafers, and deep-fried in three seconds until they…"
  },
  "banh-phong-tom-sot-bo-toi": {
-  "title": "Bánh Phồng Tôm Sốt Bơ Tỏi Parmesan (Shrimp Crackers with Garlic Butter and Parmesan) Recipe",
+  "title": "Bánh Phồng Tôm Sốt Bơ Tỏi Parmesan Recipe",
   "description": "Freshly fried shrimp crackers tossed immediately in browned garlic butter and dusted with finely grated parmesan, dried chili flakes, and spring onion…"
  },
  "banh-phong-tom-tu-lam": {
@@ -408,7 +408,7 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-pia-soc-trang": {
-  "title": "Bánh Pía Sóc Trăng (Durian and Salted Egg Flaky Pastry — Teochew Heritage) Recipe",
+  "title": "Bánh Pía Sóc Trăng Recipe",
   "description": "A flaky, laminated, multi-layered pastry — the Teochew Chinese mooncake's Vietnamese descendant — filled with a paste of mung bean, durian and a whole…"
  },
  "banh-quai-vac": {
@@ -421,11 +421,11 @@
   "description": "One glutinous rice dough, split in two and sent down opposite paths: half steamed into a soft, translucent dumpling with a shrimp-pork heart, half…"
  },
  "banh-ran-man": {
-  "title": "Bánh Rán Mặn (Savoury Fried Glutinous Rice Balls with Sesame Crust) Recipe",
+  "title": "Bánh Rán Mặn Recipe",
   "description": "Glutinous rice dough — soft, elastic, faintly sweet — wrapped around a filling of minced pork, glass noodles, wood-ear mushroom and onion, rolled in white…"
  },
  "banh-ran-ngot": {
-  "title": "Bánh Rán Ngọt (Sweet Fried Sesame Balls with Mung Bean Filling) Recipe",
+  "title": "Bánh Rán Ngọt Recipe",
   "description": "The savoury ball's sweeter sibling: the same glutinous rice dough, the same sesame-seed armour, but this one is hollow — puffed to a golden sphere twice…"
  },
  "banh-rang-bua": {
@@ -438,23 +438,23 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-tai-vinh-phuc": {
-  "title": "Bánh Tai Vĩnh Phúc (Ear-Shaped Rice Dumplings — Northern Village Comfort) Recipe",
+  "title": "Bánh Tai Vĩnh Phúc (Ear-Shaped Rice Dumplings) Recipe",
   "description": "Rice-flour dough — kneaded with boiling water until smooth and elastic, rolled thin, filled with a spoonful of seasoned pork and wood-ear mushroom, folded…"
  },
  "banh-tam-bi-bac-lieu": {
-  "title": "Bánh Tầm Bì Bạc Liêu (Bạc Liêu Thick Rice Noodles with Shredded Pork Skin in Coconut Cream — The Mekong Delta's Sweetest Noodle) Recipe",
+  "title": "Bánh Tầm Bì Bạc Liêu Recipe",
   "description": "Hand-rolled thick rice noodles — each strand 4-5 mm in diameter, soft-chewy, cut to chopstick-length — topped with bì (julienned pork skin mixed with…"
  },
  "banh-tam-bi-soc-trang": {
-  "title": "Bánh Tằm Bì Sóc Trăng (Silkworm Noodles with Coconut Cream and Shredded Pork Skin) Recipe",
+  "title": "Bánh Tằm Bì Sóc Trăng Recipe",
   "description": "Bánh tằm — thick, round, hand-rolled rice noodles that look like silkworms (tằm = silkworm) — topped with bì (shredded pork skin tossed in toasted rice…"
  },
  "banh-tam-bi-tra-vinh": {
-  "title": "Bánh Tằm Bì Trà Vinh (Silkworm Noodles with Pork Skin, Coconut Cream and Xíu Mại) Recipe",
+  "title": "Bánh Tằm Bì Trà Vinh Recipe",
   "description": "Fat, tangled, hand-rolled rice noodles named after the silkworms they resemble — short, stubby, chewy and deliberately irregular — piled with shredded…"
  },
  "banh-te-lang-cho": {
-  "title": "Bánh Tẻ Làng Chờ (Plain-Rice Leaf Cakes of Chờ Village) Recipe",
+  "title": "Bánh Tẻ Làng Chờ Recipe",
   "description": "Soaked plain rice — not glutinous — ground wet into a batter and cooked slowly on the stove until it sets into a firm, sliceable, translucent gel, wrapped…"
  },
  "banh-tet": {
@@ -468,7 +468,7 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-tet-tra-cuon": {
-  "title": "Bánh Tét Trà Cuôn (Trà Cuôn Village Banana-Leaf Sticky Rice Logs) Recipe",
+  "title": "Bánh Tét Trà Cuôn Recipe",
   "description": "A cylinder of glutinous rice wrapped around a core of mung bean, pork belly and banana, rolled tight in banana leaf and boiled for eight hours until the…"
  },
  "banh-tieu": {
@@ -481,11 +481,11 @@
   "description": "Whole shrimp pressed into a seasoned sweet potato and rice flour batter and deep-fried until the sweet potato shreds turn golden and crackling around the…"
  },
  "banh-trang-cuon-da-nang": {
-  "title": "Bánh Tráng Cuốn Thịt Heo Đà Nẵng — Đà Nẵng Pork & Herb Rice Paper Rolls Recipe",
+  "title": "Bánh Tráng Cuốn Thịt Heo Đà Nẵng Recipe",
   "description": "Wet rice paper layered with boiled pork belly, steamed rice noodle sheets, raw vegetables, and a fifteen-herb arsenal, dipped into mắm nêm — Đà Nẵng\\’s…"
  },
  "banh-trang-cuon-thit-heo": {
-  "title": "Bánh Tráng Cuốn Thịt Heo — Rice Paper Rolls with Boiled Pork & Herbs Recipe",
+  "title": "Bánh Tráng Cuốn Thịt Heo Recipe",
   "description": "The roll where NOTHING is cooked to impress — boiled pork belly (the least glamorous cooking method applied to the richest cut), raw herbs, and dry rice…"
  },
  "banh-trang-cuon-thit-heo-da-nang": {
@@ -493,7 +493,7 @@
   "description": "Thinly sliced boiled pork belly and pork skin rolled in sesame rice paper with fresh herbs, cucumber, green banana, starfruit, and pickled vegetables…"
  },
  "banh-trang-me-tay-ninh": {
-  "title": "Bánh Tráng Mè (Giant Sesame-Peanut Rice Paper Crackers) Recipe",
+  "title": "Bánh Tráng Mè Recipe",
   "description": "A full-arm's-span disc of rice paper, slathered thick with a batter of egg, scallion, sesame, peanuts and chili, then grilled over charcoal until it puffs…"
  },
  "banh-trang-my-long": {
@@ -512,11 +512,11 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-trang-phoi-suong-tay-ninh": {
-  "title": "Bánh Tráng Phơi Sương Tây Ninh (Tây Ninh Dew-Dried Rice Paper with Grilled Pork) Recipe",
+  "title": "Bánh Tráng Phơi Sương Tây Ninh Recipe",
   "description": "The uniquely soft, slightly chewy rice paper of Tây Ninh — dried in the morning dew rather than the midday sun, producing a wrapper that is flexible…"
  },
  "banh-trang-phoi-suong-trang-bang": {
-  "title": "Bánh Tráng Phơi Sương Trảng Bàng (Dew-Softened Rice Paper Wraps with Boiled Pork) Recipe",
+  "title": "Bánh Tráng Phơi Sương Trảng Bàng Recipe",
   "description": "Sun-dried rice paper set out at midnight and left to drink the night dew until it turns from brittle cracker to supple, faintly chewy sheet — then wrapped…"
  },
  "banh-trang-tron": {
@@ -549,7 +549,7 @@
   "image": "/images/recipes/banh-troi-nuoc.jpg"
  },
  "banh-trung-kien": {
-  "title": "Bánh Trứng Kiến (Tày Ant-Egg Cakes in Young Fig Leaves) Recipe",
+  "title": "Bánh Trứng Kiến Recipe",
   "description": "Glutinous rice dough pressed flat onto a young fig leaf, spread with a filling of black-ant eggs sautéed in pork fat with shallot, capped with a second…"
  },
  "banh-trung-kien-cao-bang": {
@@ -558,25 +558,25 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-uot-dau-he": {
-  "title": "Bánh Ướt Dầu Hẹ (Vietnamese Steamed Rice Sheets with Scallion Oil) Recipe",
+  "title": "Bánh Ướt Dầu Hẹ Recipe",
   "description": "Silky steamed rice sheets, paper-thin and slightly translucent, draped with fragrant scallion oil and topped with crispy fried shallots, chả lụa, and a…",
   "image": "/images/recipes/banh-cuon.jpg"
  },
  "banh-uot-dien-khanh": {
-  "title": "Bánh Ướt Diên Khánh (Wet Rice Sheets with Grilled Meat — Diên Khánh Style) Recipe",
+  "title": "Bánh Ướt Diên Khánh Recipe",
   "description": "Bánh ướt — \"wet cake,\" the steamed rice sheet served FLAT, UNFILLED and UNROLLED, stacked in soft, translucent, slippery layers on a plate — eaten by…"
  },
  "banh-uot-long-ga": {
-  "title": "Bánh Ướt Lòng Gà (Huế Steamed Rice Rolls with Chicken Offal) Recipe",
+  "title": "Bánh Ướt Lòng Gà Recipe",
   "description": "Silky steamed rice paper rolls served with stir-fried chicken offal — gizzard, liver, heart, and intestine — in a lemongrass-chili oil, with crispy…"
  },
  "banh-uot-long-ga-kon-tum": {
-  "title": "Kon Tum Fresh Rice Sheet with Chicken Offal (Bánh Ướt Lòng Gà Kon Tum) Recipe",
+  "title": "Kon Tum Fresh Rice Sheet with Chicken Offal Recipe",
   "description": "Bánh Ướt Lòng Gà Kon Tum — Steamed fresh rice sheets rolled around ginger-stir-fried chicken offal — Kon Tum's most beloved morning market dish.",
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-uot-thit-nuong-kim-long": {
-  "title": "Bánh Ướt Thịt Nướng Kim Long (Fresh Rice Sheets Rolled Around Charcoal Pork) Recipe",
+  "title": "Bánh Ướt Thịt Nướng Kim Long Recipe",
   "description": "Cool, silk-soft steamed rice sheets rolled by hand around slices of sesame-honey pork still smoking from the charcoal, from the garden-house village of…"
  },
  "banh-xeo": {
@@ -585,11 +585,11 @@
   "image": "/images/recipes/banh-xeo.jpg"
  },
  "banh-xeo-binh-dinh": {
-  "title": "Bánh Xèo Bình Định (Crispy Small Crepes — Central Coast Style) Recipe",
+  "title": "Bánh Xèo Bình Định (Crispy Small Crepes) Recipe",
   "description": "Small — palm-sized, not plate-sized — thin, shattering-crisp, turmeric-golden rice-flour crepes filled with shrimp, pork and bean sprouts, folded in half…"
  },
  "banh-xeo-bong-dien-dien": {
-  "title": "Bánh Xèo Bông Điên Điển (Mekong Flood-Season Crepe with Sesbania Blossoms) Recipe",
+  "title": "Bánh Xèo Bông Điên Điển Recipe",
   "description": "The standard Mekong crepe — turmeric batter, coconut milk, shrimp and bean sprouts — loaded with the vivid yellow blossoms of the Sesbania tree that…"
  },
  "banh-xeo-da-nang": {
@@ -598,15 +598,15 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-xeo-hai-san-da-nang": {
-  "title": "Bánh Xèo Hải Sản Đà Nẵng — Seafood Sizzling Pancake, Đà Nẵng Style Recipe",
+  "title": "Bánh Xèo Hải Sản Đà Nẵng (Seafood Sizzling Pancake) Recipe",
   "description": "A giant turmeric-coconut rice batter poured onto a screaming-hot cast iron pan with shrimp, squid, and mussel meat — the name \"xèo\" is ONOMATOPOEIA for…"
  },
  "banh-xeo-hen-cu-lao-dai": {
-  "title": "Bánh Xèo Hến Cù Lao Dài (Baby Clam Crepe from Cù Lao Dài Islet) Recipe",
+  "title": "Bánh Xèo Hến Cù Lao Dài Recipe",
   "description": "A turmeric-yellow rice crepe fried until the edges shatter like glass, filled not with pork and shrimp but with the tiny freshwater clams raked out of the…"
  },
  "banh-xeo-khanh-hoa": {
-  "title": "Bánh Xèo Khánh Hòa (Central-Style Mini Crispy Pancakes — Nha Trang's Sizzle) Recipe",
+  "title": "Bánh Xèo Khánh Hòa Recipe",
   "description": "Bánh xèo — but SMALL: 12-15 cm diameter, crispy as a chip, golden-yellow from turmeric, filled with a single shrimp and a handful of bean sprouts, folded…"
  },
  "banh-xeo-khoai-quang-binh": {
@@ -638,7 +638,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "banh-xeo-nui-cam": {
-  "title": "Bánh Xèo Núi Cấm (Seven-Mountain Crepe with Wild Mushrooms) Recipe",
+  "title": "Bánh Xèo Núi Cấm Recipe",
   "description": "The same turmeric batter, the same screaming wok — but on Núi Cấm, the highest of the Seven Mountains, the filling is not shrimp or pork but nấm mối, the…"
  },
  "banh-xeo-tom-nhay": {
@@ -656,7 +656,7 @@
   "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=85"
  },
  "bap-xao-tom-kho": {
-  "title": "Bắp Xào Tôm Khô — Corn Stir-Fried with Dried Shrimp & Scallion Oil Recipe",
+  "title": "Bắp Xào Tôm Khô Recipe",
   "description": "Sweet corn kernels at the milk stage contain 70-75% moisture locked inside cells with walls of CELLULOSE and HEMICELLULOSE — when the wok's 300°C surface…"
  },
  "be-thui-cau-mong": {
@@ -669,7 +669,7 @@
   "image": "/images/recipes/bi-do-xao-toi.jpg"
  },
  "bi-heo-chien-mam-toi": {
-  "title": "Crispy Pork Skin with Garlic Fish Sauce (Bì heo chiên mắm tỏi) Recipe",
+  "title": "Crispy Pork Skin with Garlic Fish Sauce Recipe",
   "description": "Bì heo chiên mắm tỏi — giòn tan, thấm mắm, ăn không biết dừng."
  },
  "bia-hoi": {
@@ -688,7 +688,7 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "bo-bia": {
-  "title": "Bò Bía (Saigon Fresh Spring Roll with Chinese Sausage) Recipe",
+  "title": "Bò Bía Recipe",
   "description": "Teochew-Vietnamese hybrid spring roll — rice paper plasticized to 35-45% moisture (Fick’s law 2-3s kinetic control), lạp xưởng with 10-15% sugar…"
  },
  "bo-cap-chien": {
@@ -700,15 +700,15 @@
   "description": "Young pigeon marinated in five-spice and soy sauce then deep-fried whole at 175°C for 12-14 minutes until every bone is edible and the skin shatters…"
  },
  "bo-cau-ham-thuoc-bac": {
-  "title": "Bồ Câu Hầm Thuốc Bắc (Pigeon Braised with Chinese Medicinal Herbs) Recipe",
+  "title": "Bồ Câu Hầm Thuốc Bắc Recipe",
   "description": "Whole pigeon braised in a sealed clay pot with goji berries, red dates, dried longan, lotus seeds, and Shaoxing wine until the broth is dark, sweet, and…"
  },
  "bo-cau-hap-mam-nhi": {
-  "title": "Bồ Câu Hấp Mắm Nhĩ Phú Yên (Phú Yên Steamed Pigeon with Premium Fish Sauce) Recipe",
+  "title": "Bồ Câu Hấp Mắm Nhĩ Phú Yên Recipe",
   "description": "Whole pigeon steamed over Vietnamese beer with lemongrass and ginger — the same aromatic bath used for Phú Yên's finest seafood — served with the mắm nhĩ…"
  },
  "bo-cau-nuong-muoi-ot": {
-  "title": "Bồ Câu Nướng Muối Ớt (Charcoal-Grilled Pigeon with Chili Salt) Recipe",
+  "title": "Bồ Câu Nướng Muối Ớt Recipe",
   "description": "Pigeon marinated in lemongrass, chili, and fish sauce then grilled over hardwood charcoal for 25-30 minutes until the skin renders and chars — the rich…"
  },
  "bo-cau-quay-mat-ong": {
@@ -744,7 +744,7 @@
   "image": "/images/recipes/bo-ne.jpg"
  },
  "bo-ne-da-nang": {
-  "title": "Bò Né Đà Nẵng — Sizzling Steak & Eggs on a Cast Iron Plate Recipe",
+  "title": "Bò Né Đà Nẵng Recipe",
   "description": "A screaming-hot cast iron plate bearing a butter-basted steak, fried eggs with lace-crispy edges, pâté toast, and a tomato-onion sauté — served still…"
  },
  "bo-nhung-dam": {
@@ -758,15 +758,15 @@
   "image": "/images/recipes/bo-nuong-la-lot.jpg"
  },
  "bo-nuong-ngoi": {
-  "title": "Bò Nướng Ngói (Beef Grilled on Roof Tiles — Sóc Trăng Style) Recipe",
+  "title": "Bò Nướng Ngói (Beef Grilled on Roof Tiles) Recipe",
   "description": "Thin-sliced beef — marinated in lemongrass, garlic and sesame oil — grilled not on a grate but on a ROOF TILE: a curved, terracotta, clay tile taken from…"
  },
  "bo-nuong-ngu-vi-khmer": {
-  "title": "Bò Nướng Ngũ Vị Kiểu Khmer (Khmer Five-Spice Grilled Beef) Recipe",
+  "title": "Bò Nướng Ngũ Vị Kiểu Khmer Recipe",
   "description": "Beef sliced thick, marinated in a Khmer spice paste of lemongrass, galangal, turmeric, garlic and makrut lime — grilled over coconut-shell charcoal until…"
  },
  "bo-sot-vang": {
-  "title": "Bò Sốt Vang (Vietnamese Red Wine Beef Stew — Hanoi Style) Recipe",
+  "title": "Bò Sốt Vang (Vietnamese Red Wine Beef Stew) Recipe",
   "description": "Beef chuck — seared dark, then braised in red wine with carrots, potatoes and bay leaf — served in a deep bowl with a crusty baguette torn by hand for…"
  },
  "bo-tai-chanh": {
@@ -779,7 +779,7 @@
   "description": "Paper-thin slices of raw beef dropped for five seconds into a pot of simmering vinegar-coconut water, pulled out still pink at the centre, and rolled in…"
  },
  "bo-xao-la-giang": {
-  "title": "Bò Xào Lá Giang (Beef Stir-Fried with Sour Giang Leaves) Recipe",
+  "title": "Bò Xào Lá Giang Recipe",
   "description": "Thinly sliced beef stir-fried at high heat with lá giang — the wild sour leaf of the central Vietnamese forest — until the natural acidity of the leaf…"
  },
  "bo-xao-la-lot": {
@@ -827,7 +827,7 @@
   "image": "/images/recipes/bun-bo-xao.jpg"
  },
  "bun-bung-ninh-binh": {
-  "title": "Bún Bung Hoa Chuối (Banana Blossom Noodle Soup — Ninh Bình's Countryside Bowl) Recipe",
+  "title": "Bún Bung Hoa Chuối (Banana Blossom Noodle Soup) Recipe",
   "description": "Bún in a pork-bone broth coloured PINK-PURPLE by the banana blossom's anthocyanin pigment, with slow-simmered pork ribs, pig's trotters (giò heo), and…"
  },
  "bun-ca": {
@@ -836,7 +836,7 @@
   "image": "/images/recipes/bun-ca.jpg"
  },
  "bun-ca-cay-hai-phong": {
-  "title": "Bún Cá Cay Hải Phòng (Spicy Fish Noodle Soup — Hải Phòng's Chili-Tomato Fire Bowl) Recipe",
+  "title": "Bún Cá Cay Hải Phòng (Spicy Fish Noodle Soup) Recipe",
   "description": "Bún in a TOMATO-CHILI broth — vivid orange-red, aggressively spicy, thick with dissolved tomato-pulp — topped with cá thu (mackerel) or cá rô phi…"
  },
  "bun-ca-chau-doc": {
@@ -845,7 +845,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "bun-ca-nha-trang": {
-  "title": "Bún Cá Nha Trang (Fish Noodle Soup with Jellyfish — Nha Trang Style) Recipe",
+  "title": "Bún Cá Nha Trang (Fish Noodle Soup with Jellyfish) Recipe",
   "description": "Bún in a fish broth built from cá ngừ (tuna) or cá thu (mackerel) simmered with tomato and dill — the central coast's aromatic pairing that no other…"
  },
  "bun-canh-ca-ngu": {
@@ -863,7 +863,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "bun-cha-ca-quy-nhon": {
-  "title": "Bún Chả Cá Quy Nhơn (Fish Cake Noodle Soup — Quy Nhơn Style) Recipe",
+  "title": "Bún Chả Cá Quy Nhơn (Fish Cake Noodle Soup) Recipe",
   "description": "Bún in a clear, ginger-bright, fish-bone broth — topped with two kinds of chả cá: one steamed (dense, bouncy, grey-white, pure myosin gel), one fried…"
  },
  "bun-cha-gio": {
@@ -882,19 +882,19 @@
   "image": "/images/recipes/bun-dau-mam-tom.jpg"
  },
  "bun-dau-mam-tom-hai-phong": {
-  "title": "Bún Đậu Mắm Tôm Hải Phòng (Fried Tofu with Shrimp Paste — Hải Phòng's Funk-and-Crunch Platter) Recipe",
+  "title": "Bún Đậu Mắm Tôm Hải Phòng Recipe",
   "description": "A platter of: bún lá (flat-pressed rice noodle blocks), đậu hũ chiên (golden fried tofu, crispy outside, custard-soft inside), chả cốm (green-rice pork…"
  },
  "bun-do-buon-ma-thuot": {
-  "title": "Bún Đỏ Buôn Ma Thuột (Red Noodle Soup — Buôn Ma Thuột's Own Bowl) Recipe",
+  "title": "Bún Đỏ Buôn Ma Thuột (Red Noodle Soup) Recipe",
   "description": "Bún in a crimson broth — red from annatto, red from tomato, red from the chili oil that floats on the surface — with crab riêu floating as a golden raft…"
  },
  "bun-dua-thanh-hoa": {
-  "title": "Bún Đũa Thanh Hóa (Thanh Hóa Chopstick-Thick Rice Noodles with Crab Soup) Recipe",
+  "title": "Bún Đũa Thanh Hóa Recipe",
   "description": "Noodle diameter scales from 1-2 mm to 3-5 mm reducing S/V ratio 2.5-5× and pushing Biot number above 1 creating core-shell dual-texture, Griffith critical…"
  },
  "bun-ga-nuong-hoi-an": {
-  "title": "Bún Gà Nướng Hội An (Hội An Grilled Chicken Noodle Bowl) Recipe",
+  "title": "Bún Gà Nướng Hội An Recipe",
   "description": "Cold rice vermicelli topped with lemongrass-grilled chicken, pickled daikon and carrot, sliced cucumber, roasted peanuts, crispy shallots, and fresh herbs…"
  },
  "bun-hen-hue": {
@@ -907,7 +907,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "bun-mam-an-giang": {
-  "title": "Bún Mắm An Giang (Fermented Fish Noodle Soup — An Giang Style) Recipe",
+  "title": "Bún Mắm An Giang (Fermented Fish Noodle Soup) Recipe",
   "description": "The broth that names itself after the jar: mắm cá lóc dissolved, strained, bloomed with lemongrass and garlic, then loaded with a parade of proteins…"
  },
  "bun-mam-can-tho": {
@@ -916,7 +916,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "bun-mam-da-nang": {
-  "title": "Bún Mắm Đà Nẵng — Đà Nẵng Fermented Fish Vermicelli Soup Recipe",
+  "title": "Bún Mắm Đà Nẵng Recipe",
   "description": "A broth built on PROTEOLYTIC DECOMPOSITION — whole fermented fish dissolved into a savory liquid so umami-dense it triggers gustatory saturation, loaded…"
  },
  "bun-mam-nem": {
@@ -930,11 +930,11 @@
   "image": "/images/recipes/bun-mang-ga.jpg"
  },
  "bun-moc-kim-son": {
-  "title": "Bún Mọc Kim Sơn (Pork Meatball Noodle Soup — Kim Sơn's Clear-Broth Comfort) Recipe",
+  "title": "Bún Mọc Kim Sơn (Pork Meatball Noodle Soup) Recipe",
   "description": "Bún in a CLEAR, LIGHT, meticulously-skimmed pork-bone broth, with mọc — hand-formed pork meatballs bound with wood-ear mushroom and a whisper of fish…"
  },
  "bun-nuoc-ken-an-giang": {
-  "title": "Bún Nước Kèn An Giang (Khmer Curry-Fish Noodle Soup — An Giang Style) Recipe",
+  "title": "Bún Nước Kèn An Giang (Khmer Curry-Fish Noodle Soup) Recipe",
   "description": "Bún in a thick, golden, coconut-milk-and-turmeric curry broth — built on cá lóc flesh pounded to a paste and dissolved into the liquid until the fish…"
  },
  "bun-nuoc-leo": {
@@ -947,7 +947,7 @@
   "description": "Khmer-Vietnamese Fermented Fish Noodle Soup — Where Two Civilisations Meet in One Bowl"
  },
  "bun-nuoc-leo-tra-vinh": {
-  "title": "Bún Nước Lèo Trà Vinh (Khmer Fermented-Fish Noodle Soup) Recipe",
+  "title": "Bún Nước Lèo Trà Vinh Recipe",
   "description": "A broth built on mắm bò hóc — the Khmer fermented mudfish paste that is the bedrock of Trà Vinh cooking — simmered with lemongrass, galangal and coconut…"
  },
  "bun-oc-ha-noi": {
@@ -955,7 +955,7 @@
   "description": "A clear, bright-sour tomato and pork bone broth with freshwater field snails, tofu, and pork ribs — the Hanoi noodle soup eaten at small pavement…"
  },
  "bun-quay-phu-quoc": {
-  "title": "Bún Quậy Phú Quốc (Stirred Noodle Soup with Mackerel Balls and Fish Cake) Recipe",
+  "title": "Bún Quậy Phú Quốc Recipe",
   "description": "A clear, light fish broth with hand-rolled mackerel balls and sliced fried fish cake, poured over fresh bún and — the name, the ritual, the whole point…"
  },
  "bun-rieu": {
@@ -983,7 +983,7 @@
   "image": "/images/recipes/bun-thang.jpg"
  },
  "bun-thang-vinh-phuc": {
-  "title": "Bún Thang Vĩnh Phúc (Northern Noodle Soup with Shredded Toppings — Vĩnh Phúc Countryside Style) Recipe",
+  "title": "Bún Thang Vĩnh Phúc Recipe",
   "description": "A clear, pale-gold, chicken-and-dried-shrimp broth — the most REFINED broth in the northern Vietnamese kitchen — served over bún with toppings shredded to…"
  },
  "bun-thit-nuong": {
@@ -992,15 +992,15 @@
   "image": "/images/recipes/bun-thit-nuong.jpg"
  },
  "bun-tom-chau-truc": {
-  "title": "Bún Tôm Châu Trúc (Fresh Shrimp Noodle Soup — Phù Mỹ Style) Recipe",
+  "title": "Bún Tôm Châu Trúc (Fresh Shrimp Noodle Soup) Recipe",
   "description": "Bún in a broth made from nothing but shrimp — whole shrimp simmered head-and-shell until the broth is a vivid, coral-orange, intensely crustacean liquid…"
  },
  "bun-tom-hai-phong": {
-  "title": "Bún Tôm Hải Phòng (Shrimp Noodle Soup — Hải Phòng’s Crispy-Battered Gulf Shrimp Bowl) Recipe",
+  "title": "Bún Tôm Hải Phòng (Shrimp Noodle Soup) Recipe",
   "description": "Bún in a SHRIMP-SHELL broth — clear-gold, crustacean-sweet, built from the shells of the same Tonkin Gulf shrimp whose bodies are: BATTERED in a…"
  },
  "ca-bong-kho-gung-phu-yen": {
-  "title": "Cá Bống Kho Gừng Phú Yên (Phú Yên River Goby Braised with Ginger) Recipe",
+  "title": "Cá Bống Kho Gừng Phú Yên Recipe",
   "description": "Small river gobies from the mountain streams of Phú Yên's interior braised in a clay pot with old ginger, fish sauce, and caramel until the sauce reduces…"
  },
  "ca-bong-song-tra": {
@@ -1009,7 +1009,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-bong-the-kho-tieu": {
-  "title": "Cá Bống Thệ Kho Tiêu (Perfume River Gobies Braised Dry with Black Pepper) Recipe",
+  "title": "Cá Bống Thệ Kho Tiêu Recipe",
   "description": "Finger-length gobies from where the Perfume River meets the Tam Giang lagoon, braised in a clay pot with caramel, fish sauce and a reckless quantity of…"
  },
  "ca-chep-hap-bia": {
@@ -1017,7 +1017,7 @@
   "description": "Whole carp steamed over Vietnamese beer, lemongrass, and ginger until the flesh is silky and the broth in the steaming plate has concentrated into a…"
  },
  "ca-chien-gion-sot-ca": {
-  "title": "Cá Chiên Giòn Sốt Cà Chua (Crispy Fried Whole Fish in Tomato Sauce) Recipe",
+  "title": "Cá Chiên Giòn Sốt Cà Chua Recipe",
   "description": "A whole river fish — scored to the bone, dredged in tapioca starch, deep-fried until the skin shatters and the fins go crisp as glass — then blanketed in…"
  },
  "ca-chien-sot-ca": {
@@ -1031,11 +1031,11 @@
   "image": "/images/recipes/ca-chim-sot-ca-chua.jpg"
  },
  "ca-coc-kho-nuoc-dua": {
-  "title": "Cá Cóc Kho Nước Dừa (Mekong River Carp Braised in Coconut Water) Recipe",
+  "title": "Cá Cóc Kho Nước Dừa Recipe",
   "description": "Thick steaks of ca coc, the prized river carp of the Co Chien, caramelized in a clay pot and braised down in fresh coconut water until the sauce turns…"
  },
  "ca-com-chien-gion": {
-  "title": "Cá Cơm Chiên Giòn Muối Ớt (Crispy Fried Anchovies with Chili Salt) Recipe",
+  "title": "Cá Cơm Chiên Giòn Muối Ớt Recipe",
   "description": "Fresh whole anchovies dried, coated in seasoned rice flour, and deep-fried at 185°C until every bone is crispy enough to eat — the entire fish consumed…"
  },
  "ca-com-kho-tieu": {
@@ -1043,16 +1043,16 @@
   "description": "Fresh anchovies braised in dark caramel with old ginger, lemongrass, and a very generous amount of coarsely ground black pepper until the sauce reduces to…"
  },
  "ca-com-rang-muoi-me": {
-  "title": "Cá Cơm Rang Muối Mè (Dry-Fried Anchovies with Salt and Sesame) Recipe",
+  "title": "Cá Cơm Rang Muối Mè Recipe",
   "description": "Dried anchovies pan-fried without oil until golden and crackling, then tossed with toasted sesame, garlic, chili, and a small amount of sugar — the…"
  },
  "ca-hap-gung-hanh-kieu-hoa": {
-  "title": "Cantonese-Style Steamed Fish (Cá Hấp Gừng Hành Kiểu Hoa) Recipe",
+  "title": "Cantonese-Style Steamed Fish Recipe",
   "description": "Cá Hấp Gừng Hành Kiểu Hoa — Whole fish steamed with ginger and spring onion, finished with hot oil and aged soy sauce — the purest expression of…",
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-keo-kho-rau-ram": {
-  "title": "Cá Kèo Kho Rau Răm (Mud Goby Braised Dry with Vietnamese Coriander) Recipe",
+  "title": "Cá Kèo Kho Rau Răm Recipe",
   "description": "The same thumbnail-length mud gobies the lẩu cá kèo dropped live into a sour hotpot — here braised dark and slow in a caramel-fish-sauce kho with black…"
  },
  "ca-keo-nuong": {
@@ -1061,7 +1061,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-kho-lang-vu-dai": {
-  "title": "Cá Kho Làng Vũ Đại (Black Carp Braised in Clay Pot with Galangal — Đại Hoàng Village) Recipe",
+  "title": "Cá Kho Làng Vũ Đại Recipe",
   "description": "A whole black carp — five kilograms or more — cut into steaks and braised for fourteen hours in a clay pot over a wood fire with galangal, black pepper…"
  },
  "ca-kho-rieng": {
@@ -1079,7 +1079,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-lang-song-serepok": {
-  "title": "Cá Lăng Sông Sêrêpốk (Sêrêpốk River Catfish — Grilled in Banana Leaf) Recipe",
+  "title": "Cá Lăng Sông Sêrêpốk (Sêrêpốk River Catfish) Recipe",
   "description": "Cá lăng — the large, smooth-skinned, river catfish that haunts the deep pools of the Sêrêpốk, the Tây Nguyên's wildest river — wrapped in banana leaf with…"
  },
  "ca-linh-non-chien-xu": {
@@ -1088,16 +1088,16 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-linh-non-kho-lat": {
-  "title": "Cá Linh Non Kho Lạt (Young Silver Barbs Braised Lightly with Caramel) Recipe",
+  "title": "Cá Linh Non Kho Lạt Recipe",
   "description": "Thumbnail-length juvenile silver barbs from the first weeks of the Mekong flood, braised barely — in a caramel so gentle it is called lạt, meaning bland…"
  },
  "ca-loc-hap-bau": {
-  "title": "Steamed Snakehead Fish with Bottle Gourd (Cá Lóc Hấp Bầu) Recipe",
+  "title": "Steamed Snakehead Fish with Bottle Gourd Recipe",
   "description": "Cá Lóc Hấp Bầu — Bến Tre's river snakehead steamed with young bottle gourd and coconut water, the simplest expression of Mekong Delta flavour.",
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-loc-nuong-cuon-la-sen": {
-  "title": "Cá Lóc Nướng Cuốn Lá Sen (Straw-Grilled Snakehead Wrapped in Young Lotus Leaf) Recipe",
+  "title": "Cá Lóc Nướng Cuốn Lá Sen Recipe",
   "description": "A whole snakehead fish skewered on sugarcane and burned black in a fire of rice straw, then scraped clean and wrapped — not in rice paper, but in the pale…"
  },
  "ca-loc-nuong-trui": {
@@ -1105,11 +1105,11 @@
   "description": "Rice straw pyrolysis at 600-800°C deposits furan and phenolic smoke compounds onto a sacrificial α-keratin/hydroxyapatite scale shield that ablates at…"
  },
  "ca-me-song-ma": {
-  "title": "Cá Mè Sông Mã Kho Riềng (Mã River Silver Carp Braised with Galangal) Recipe",
+  "title": "Cá Mè Sông Mã Kho Riềng Recipe",
   "description": "Intramuscular hydroxyapatite pin bones dissolve via H⁺ substitution at pH 4.5-5.5 over 2-4 hours rendering bones edible and calcium-bioavailable, galangal…"
  },
  "ca-ngu-dai-duong-phu-yen": {
-  "title": "Cá Ngừ Đại Dương Phú Yên (Phú Yên Ocean Tuna — Three Preparations) Recipe",
+  "title": "Cá Ngừ Đại Dương Phú Yên (Phú Yên Ocean Tuna) Recipe",
   "description": "The hand-line caught yellowfin and bigeye tuna of Phú Yên's deep-sea fleet — the fish that the province has staked its culinary reputation on — prepared…"
  },
  "ca-nien-nuong-dak-bla": {
@@ -1118,11 +1118,11 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-nuc-hap-cuon-banh-trang": {
-  "title": "Cá Nục Hấp Cuốn Bánh Tráng Phú Yên (Steamed Mackerel Scad Wrapped in Rice Paper) Recipe",
+  "title": "Cá Nục Hấp Cuốn Bánh Tráng Phú Yên Recipe",
   "description": "Whole mackerel scad steamed over lemongrass until the flesh is silky and slightly sweet, eaten by pulling pieces from the bone at the table and wrapping…"
  },
  "ca-nuc-kho-thom": {
-  "title": "Cá Nục Kho Thơm (Braised Mackerel Scad with Pineapple) Recipe",
+  "title": "Cá Nục Kho Thơm Recipe",
   "description": "Whole mackerel scad braised in a clay pot with caramelized fish sauce and fresh pineapple until the sauce reduces to a glossy sweet-sour glaze and the…",
   "image": "/images/recipes/ca-nuc-kho-thom.jpg"
  },
@@ -1152,7 +1152,7 @@
   "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-phe-chon-dak-lak": {
-  "title": "Cà Phê Chồn Đắk Lắk (Civet Coffee — The Weasel's Selection) Recipe",
+  "title": "Cà Phê Chồn Đắk Lắk (Civet Coffee) Recipe",
   "description": "Coffee cherries — eaten by the Asian palm civet (chồn hương, Paradoxurus hermaphroditus), digested for 12-24 hours in the animal's gut, and excreted as…"
  },
  "ca-phe-muoi": {
@@ -1179,7 +1179,7 @@
   "description": "Whole tilapia scored to the bone, turmeric-marinated, and deep-fried at 180°C until the skin shatters and the bones from the tail to the fin rays become…"
  },
  "ca-ro-phi-hap-gung-hanh": {
-  "title": "Cá Rô Phi Hấp Gừng Hành (Steamed Tilapia with Ginger and Spring Onion) Recipe",
+  "title": "Cá Rô Phi Hấp Gừng Hành Recipe",
   "description": "Whole tilapia steamed over ginger and Shaoxing wine until the flesh is silky and barely set — finished at the table with smoking-hot oil poured over…"
  },
  "ca-ro-phi-kho-to": {
@@ -1187,11 +1187,11 @@
   "description": "Tilapia sections caramelized in dark sugar then braised in a clay pot with old ginger, fresh turmeric, and fish sauce until the sauce reduces to a thick…"
  },
  "ca-ro-phi-nuong-muoi-ot": {
-  "title": "Cá Rô Phi Nướng Muối Ớt (Charcoal-Grilled Tilapia with Chili Salt) Recipe",
+  "title": "Cá Rô Phi Nướng Muối Ớt Recipe",
   "description": "Whole tilapia coated in a lemongrass-chili-salt paste and grilled slowly over hardwood charcoal until the skin chars and crisps and the paste caramelizes…"
  },
  "ca-ro-vuong": {
-  "title": "Cá Rô Vuông Kim Sơn (Climbing Perch — Kim Sơn's Crispy-Fried Paddy Fish) Recipe",
+  "title": "Cá Rô Vuông Kim Sơn (Climbing Perch) Recipe",
   "description": "Cá rô đồng — the climbing perch, a small, bony, resilient freshwater fish that thrives in the shallow paddies and ditches of Kim Sơn's coastal-reclamation…"
  },
  "ca-suoi-nuong-sapa": {
@@ -1209,7 +1209,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "ca-thinh-lap-thach": {
-  "title": "Cá Thính Lập Thạch (Fermented Fish with Roasted Rice Powder — Lập Thạch Style) Recipe",
+  "title": "Cá Thính Lập Thạch Recipe",
   "description": "Whole freshwater fish — carp, snakehead, or whatever the pond gave — salted, pressed, coated in thính (roasted rice powder) and packed in an earthenware…"
  },
  "ca-thu-mot-nang": {
@@ -1217,11 +1217,11 @@
   "description": "Spanish mackerel fillets salted and sun-dried for one full day under the Phú Yên coast sun until the surface firms and concentrates — grilled over…"
  },
  "ca-thu-nuong-cua-lo": {
-  "title": "Cá Thu Nướng Cửa Lò (Charcoal-Grilled Mackerel — Cửa Lò Beach) Recipe",
+  "title": "Cá Thu Nướng Cửa Lò (Charcoal-Grilled Mackerel) Recipe",
   "description": "A whole mackerel — the silver, torpedo-shaped, fat-rich king mackerel the central coast's waters produce — scored, salted, and grilled over charcoal at…"
  },
  "ca-thu-nuong-hai-phong": {
-  "title": "Cá Thu Nướng Hải Phòng (Hải Phòng Charcoal-Grilled Mackerel — The Harbour City's Oily-Fish-Over-Fire Masterclass) Recipe",
+  "title": "Cá Thu Nướng Hải Phòng Recipe",
   "description": "Whole mackerel steaks — cut cross-grain through the bone at 3 cm thickness — marinated in turmeric, galangal, and shrimp paste, then grilled over charcoal…"
  },
  "ca-tram-huong-nuong-cao-bang": {
@@ -1234,7 +1234,7 @@
   "description": "Black carp sections braised in dark caramel with galangal, ginger, and Vietnamese celery until the sauce reduces to a thick, peppery glaze — the northern…"
  },
  "ca-tre-chien-sa-ot": {
-  "title": "Cá Trê Chiên Sả Ớt (Crispy Fried Catfish with Lemongrass and Chili) Recipe",
+  "title": "Cá Trê Chiên Sả Ớt Recipe",
   "description": "Whole catfish scored, turmeric-marinated, and deep-fried until the skin is shatteringly crispy and the bones are soft enough to eat — then tossed in a hot…"
  },
  "ca-tre-kho-to": {
@@ -1242,11 +1242,11 @@
   "description": "Catfish sections caramelized in dark palm sugar then braised in a clay pot with old ginger, fresh turmeric, and coconut water until the sauce reduces to a…"
  },
  "ca-tre-nuong": {
-  "title": "Cá Trê Nướng (Charcoal-Grilled Catfish with Ginger Dipping Sauce) Recipe",
+  "title": "Cá Trê Nướng Recipe",
   "description": "Yellow catfish — the small, whisker-faced, mud-dwelling catfish of the paddy canals — grilled whole over charcoal until the skin blisters and the belly…"
  },
  "ca-tre-nuong-muoi-ot": {
-  "title": "Cá Trê Nướng Muối Ớt (Charcoal-Grilled Catfish with Chili Salt) Recipe",
+  "title": "Cá Trê Nướng Muối Ớt Recipe",
   "description": "Whole catfish scored and coated in a lemongrass-chili-salt paste then grilled slowly over charcoal until the skin renders and crisps — the fat dripping…"
  },
  "canh-atiso-ga-da-lat": {
@@ -1270,11 +1270,11 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-ca-chua-rau-den": {
-  "title": "Canh Cá Chua Rau Dền (Northern Sour Fish Soup with Amaranth) Recipe",
+  "title": "Canh Cá Chua Rau Dền Recipe",
   "description": "The northern Vietnamese sour fish soup — tomato-soured rather than tamarind-soured, with amaranth leaves (rau dền) that turn the broth a specific deep…"
  },
  "canh-ca-dang": {
-  "title": "Canh Cà Đắng (Bitter Eggplant Soup — Tây Nguyên Highland Soup) Recipe",
+  "title": "Canh Cà Đắng (Bitter Eggplant Soup) Recipe",
   "description": "Small, round, green-to-yellow, wild highland eggplants — intensely bitter, the bitterness of a plant that has not been bred for mildness — simmered with…"
  },
  "canh-ca-lach-bang": {
@@ -1283,7 +1283,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-ca-ro-dong": {
-  "title": "Canh Cá Rô Đồng Rau Cải (Paddy Field Climbing Perch Soup with Mustard Greens) Recipe",
+  "title": "Canh Cá Rô Đồng Rau Cải Recipe",
   "description": "Anabas testudineus labyrinth-organ physiology elevates myoglobin and free amino acid pools (taurine, glycine) producing intensely sweet flesh, mustard…"
  },
  "canh-ca-ro-dong-thai-binh": {
@@ -1292,7 +1292,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-cai-chua-suon": {
-  "title": "Sour Mustard Greens Soup with Pork Ribs (Canh Cai Chua Suon) Recipe",
+  "title": "Sour Mustard Greens Soup with Pork Ribs Recipe",
   "description": "Tangy fermented mustard greens soup with tender pork ribs — a classic Vietnamese comfort dish.",
   "image": "/images/recipes/canh-cai-chua-suon.jpg"
  },
@@ -1302,16 +1302,16 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-chua-bong-so-dua": {
-  "title": "Canh Chua Bông So Đũa (Sour Soup with White Sesbania Blossoms) Recipe",
+  "title": "Canh Chua Bông So Đũa Recipe",
   "description": "The Delta's sour soup — tamarind-sharp, pineapple-sweet, loaded with fish — made with bông so đũa, the white blossoms of the Sesbania grandiflora tree…"
  },
  "canh-chua-ca-basa-mien-nam": {
-  "title": "Southern Vietnamese Sour Fish Soup (Canh Chua Cá Basa Miền Nam) Recipe",
+  "title": "Southern Vietnamese Sour Fish Soup Recipe",
   "description": "Canh Chua Cá Basa Miền Nam — The Mekong Delta's defining sour soup: basa fish with tamarind, pineapple, tomato, and okra in a broth that balances four…",
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-chua-ca-bong-lau": {
-  "title": "Canh Chua Cá Bông Lau (Sour Tamarind Soup with Mekong Catfish) Recipe",
+  "title": "Canh Chua Cá Bông Lau Recipe",
   "description": "The sweetest fish in the Hau river, poached for six minutes in a tamarind broth loaded with pineapple, bac ha, tomato and okra, and finished with a…"
  },
  "canh-chua-ca-com": {
@@ -1337,11 +1337,11 @@
   "description": "The Mekong Delta sour soup built on tamarind broth with catfish, bạc hà taro stems, bean sprouts, tomato, pineapple, and the specific rau đồng herbs of…"
  },
  "canh-chua-tom-dong": {
-  "title": "Canh Chua Tôm Đồng (Mekong Sour Soup with Freshwater Shrimp) Recipe",
+  "title": "Canh Chua Tôm Đồng Recipe",
   "description": "The Mekong Delta version of canh chua — a clear tamarind broth with small freshwater field shrimp, water lily stems, bean sprouts, tomato, pineapple, and…"
  },
  "canh-cua-rau-day": {
-  "title": "Canh Cua Rau Đay (Crab Soup with Jute Leaves — Nghệ An Summer Soup) Recipe",
+  "title": "Canh Cua Rau Đay (Crab Soup with Jute Leaves) Recipe",
   "description": "Paddy crabs — the tiny, wild, field crabs caught in the rice paddies after rain — pounded whole in a mortar, strained into water, and simmered until the…"
  },
  "canh-hat-sen-suon-non": {
@@ -1389,26 +1389,26 @@
   "image": "/images/recipes/canh-ngao-mong-toi.jpg"
  },
  "canh-ngao-nau-dua": {
-  "title": "Clam and Pickled Mustard Green Soup (Canh Ngao Nấu Dưa) Recipe",
+  "title": "Clam and Pickled Mustard Green Soup Recipe",
   "description": "Canh Ngao Nấu Dưa — Fresh clams simmered with fermented mustard greens and tomato — the most perfectly balanced sour-briny soup in the Vietnamese coastal…",
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-rau-ngot-thit-bam": {
-  "title": "Sweet Leaf Soup with Minced Pork (Canh Rau Ngót Thịt Băm) Recipe",
+  "title": "Sweet Leaf Soup with Minced Pork Recipe",
   "description": "Canh Rau Ngót Thịt Băm — a clear jade-green broth with bruised sweet leaves and tender flecks of minced pork, ready in twenty minutes.",
   "image": "/images/recipes/canh-rau-ngot-thit-bam.jpg"
  },
  "canh-rau-ngot-thit-xay": {
-  "title": "Vietnamese Spinach and Pork Soup (Canh Rau Ngót Thịt Xay) Recipe",
+  "title": "Vietnamese Spinach and Pork Soup Recipe",
   "description": "Canh Rau Ngót Thịt Xay — Northern Vietnam's clearest, most nutritious daily soup: sauropus leaves with pork mince in a broth that turns emerald green in…",
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "canh-rong-bien-suon": {
-  "title": "Canh Rong Biển Hầm Sườn (Seaweed and Pork Rib Tonic Soup) Recipe",
+  "title": "Canh Rong Biển Hầm Sườn Recipe",
   "description": "Pork ribs simmered for one hour into a rich, slightly cloudy stock — joined by rehydrated seaweed, silken tofu, and dried wolfberries in the final 15…"
  },
  "canh-rong-bien-thit-bam": {
-  "title": "Canh Rong Biển Thịt Băm (Seaweed Soup with Minced Pork) Recipe",
+  "title": "Canh Rong Biển Thịt Băm Recipe",
   "description": "Dried wakame seaweed rehydrated and simmered in a clear pork broth with minced pork meatballs, tofu, spring onion, and ginger — the northern Vietnamese…"
  },
  "canh-su-su-tom": {
@@ -1417,7 +1417,7 @@
   "image": "/images/recipes/canh-su-su-tom.jpg"
  },
  "canh-suon-ham-bi-dao": {
-  "title": "Canh Sườn Hầm Bí Đao (Pork Rib Soup with Winter Melon) Recipe",
+  "title": "Canh Sườn Hầm Bí Đao Recipe",
   "description": "Pork ribs — simmered low for two hours until the collagen dissolves and the broth is golden and gelatinous — with chunks of winter melon that cook to a…"
  },
  "canh-suon-ham-cu-sen": {
@@ -1436,7 +1436,7 @@
   "image": "/images/recipes/canh-trung-ca-chua.jpg"
  },
  "canh-xuong-ham-mang-kho": {
-  "title": "Canh Xương Hầm Măng Khô (Pork Bone Soup with Dried Bamboo Shoots) Recipe",
+  "title": "Canh Xương Hầm Măng Khô Recipe",
   "description": "Pork neck bones simmered for two hours with dried bamboo shoots that have been reconstituted and braised until tender — a deeply savory, slightly earthy…",
   "image": "/images/recipes/canh-xuong-ham-mang-kho.jpg"
  },
@@ -1446,7 +1446,7 @@
   "image": "/images/recipes/cao-lau.jpg"
  },
  "cha-bo-nuong-la-lot": {
-  "title": "Chả Bò Nướng Lá Lốt (Beef Wrapped in Wild Betel Leaves) Recipe",
+  "title": "Chả Bò Nướng Lá Lốt Recipe",
   "description": "Seasoned minced beef mixed with lemongrass, garlic, and fish sauce wrapped in fresh lá lốt leaves and grilled over charcoal until the leaf chars and…"
  },
  "cha-ca-bao-ninh": {
@@ -1454,7 +1454,7 @@
   "description": "Bảo Ninh Pounded Fish Cake — The Two-Bounce Test and the Physics of Surimi Without a Factory"
  },
  "cha-ca-hap-la-chuoi": {
-  "title": "Steamed Fish Cake in Banana Leaf (Chả Cá Hấp Lá Chuối) Recipe",
+  "title": "Steamed Fish Cake in Banana Leaf Recipe",
   "description": "Chả Cá Hấp Lá Chuối — Northern-style minced fish paste steamed in banana leaf parcels with dill and spring onion oil — delicate, aromatic, and entirely…",
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
@@ -1486,7 +1486,7 @@
   "description": "Fresh oysters folded into a seasoned rice flour batter with egg, spring onion, and bean sprouts then fried in generous oil until each oyster cake has a…"
  },
  "cha-lua-tu-lam": {
-  "title": "Chả Lụa Tự Làm (Homemade Vietnamese Steamed Pork Roll) Recipe",
+  "title": "Chả Lụa Tự Làm Recipe",
   "description": "Lean pork blended to a smooth, elastic paste with fish sauce, baking powder, and ice-cold water then wrapped tightly in banana leaf and steamed until it…"
  },
  "cha-muc-ha-long": {
@@ -1494,11 +1494,11 @@
   "description": "Squid paramyosin 30-40% of myofibrillar protein forms catch-state cross-bridges yielding rigid gel G' 10-50 kPa for signature crispy-bouncy texture…"
  },
  "cha-phuong": {
-  "title": "Chả Phượng (Phoenix Spring Roll — Huế Imperial Court Style) Recipe",
+  "title": "Chả Phượng (Phoenix Spring Roll) Recipe",
   "description": "A nem rán — the same fried spring roll the north wraps by the hundred at every wedding — but shaped, by hand, into a phoenix: the mythical bird of rebirth…"
  },
  "cha-ram-tom-dat": {
-  "title": "Chả Ram Tôm Đất (Central Vietnamese Fried Shrimp Rolls) Recipe",
+  "title": "Chả Ram Tôm Đất Recipe",
   "description": "Seasoned shrimp paste wrapped in thin rice paper and deep-fried until the wrapper blisters and crackles — the Bình Định and Phú Yên street food that looks…",
   "image": "/images/recipes/cha-ram-tom-dat.jpg"
  },
@@ -1507,7 +1507,7 @@
   "description": "Sandworm Omelette — The Omega-3 Phospholipid Emulsion Cake"
  },
  "cha-ruoi-hai-phong": {
-  "title": "Chả Rươi Hải Phòng (Polychaete Worm Fritter — The Harbour City's Once-a-Year Seasonal Delicacy) Recipe",
+  "title": "Chả Rươi Hải Phòng (Polychaete Worm Fritter) Recipe",
   "description": "Rươi — the marine polychaete worm (Tylorrhynchus heterochaetus) that swarms in the brackish estuaries of Hải Phòng for exactly 3-5 days each autumn…"
  },
  "cha-tom-hue": {
@@ -1528,11 +1528,11 @@
   "description": "Type II collagen, hyaluronic acid, and chondroitin sulfate — the three compounds the beauty industry sells as supplements — delivered in their native…"
  },
  "chao-am-tra-vinh": {
-  "title": "Cháo Ám Trà Vinh (Khmer-Style Fish Congee with Wild Greens) Recipe",
+  "title": "Cháo Ám Trà Vinh Recipe",
   "description": "A thin, clear, deliberately un-thick rice soup loaded with snakehead fish, shrimp and a wilderness of greens — water spinach, banana blossom, young squash…"
  },
  "chao-au-tau": {
-  "title": "Cháo Ấu Tẩu — Aconite Porridge (Poison-Tamed Medicinal Congee) Recipe",
+  "title": "Cháo Ấu Tẩu — Aconite Porridge Recipe",
   "description": "Aconitum carmichaelii — one of the deadliest plants in the Northern Hemisphere — simmered for 12 hours until its lethal alkaloids hydrolyze into…"
  },
  "chao-bo-tri-ton": {
@@ -1546,7 +1546,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "chao-ca-loc-rau-dang": {
-  "title": "Cháo Cá Lóc Rau Đắng (Snakehead Fish Congee with Bitter Herb) Recipe",
+  "title": "Cháo Cá Lóc Rau Đắng Recipe",
   "description": "The Delta's medicinal congee: snakehead fish — poached in its own stock, flaked into a thick rice porridge — served with a fistful of rau đắng đất, the…"
  },
  "chao-ca-tre-gung": {
@@ -1558,7 +1558,7 @@
   "description": "Chao canh Quang Binh — hand-rolled flat wheat noodles in a clear pork-and-shrimp broth, the breakfast Quang Binh defends against all comers."
  },
  "chao-canh-ha-tinh": {
-  "title": "Cháo Canh Hà Tĩnh (Thick Hand-Cut Noodle Soup with Shrimp and Pork) Recipe",
+  "title": "Cháo Canh Hà Tĩnh Recipe",
   "description": "Neither a porridge nor a soup but the thing in between: fat hand-cut wheat noodles boiled directly in their own broth until the released starch thickens…"
  },
  "chao-canh-quang-binh": {
@@ -1603,11 +1603,11 @@
   "description": "A whole chicken poached in clear broth, the meat shredded and returned to the pot with jasmine rice cooked until each grain blooms and dissolves into a…"
  },
  "chao-ga-nui-ba-den": {
-  "title": "Cháo Gà Núi Bà Đen (Black Virgin Mountain Free-Range Chicken Congee) Recipe",
+  "title": "Cháo Gà Núi Bà Đen Recipe",
   "description": "A scrawny, dark-meated, fiercely flavoured free-range hen from the slopes of the Black Virgin Mountain, simmered until the broth is gold, the meat…"
  },
  "chao-hanh-trung": {
-  "title": "Cháo Hành Trứng (Scallion and Egg Congee — The Cold-and-Flu Porridge) Recipe",
+  "title": "Cháo Hành Trứng (Scallion and Egg Congee) Recipe",
   "description": "Plain rice congee with two additions: sliced scallion stirred in at the last minute and a raw egg cracked into the hot porridge, swirled into silky…"
  },
  "chao-hau-gung": {
@@ -1620,7 +1620,7 @@
   "image": "/images/recipes/chao-long.jpg"
  },
  "chao-luon-binh-dinh": {
-  "title": "Cháo Lươn Bình Định (Eel Congee with Toasted Rice Paper — Central Coast Style) Recipe",
+  "title": "Cháo Lươn Bình Định Recipe",
   "description": "Paddy eel — turmeric-fried, golden, crispy-edged — set atop a thick rice congee and served with a sheet of bánh tráng nướng (charcoal-toasted rice paper)…"
  },
  "chao-luon-nghe-an": {
@@ -1638,7 +1638,7 @@
   "image": "/images/recipes/chao-tom.jpg"
  },
  "chao-tom-thanh-hoa": {
-  "title": "Chạo Tôm Thanh Hóa (Thanh Hóa Shrimp Paste Grilled on Lemongrass Stalks) Recipe",
+  "title": "Chạo Tôm Thanh Hóa Recipe",
   "description": "Lemongrass monocot vascular bundles provide anisotropic tensile strength 100-300 MPa preventing longitudinal splintering while citral steam-distills in…",
   "image": "/images/recipes/chao-tom-thanh-hoa.jpg"
  },
@@ -1675,7 +1675,7 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "che-bot-loc-heo-quay": {
-  "title": "Chè Bột Lọc Heo Quay (Sweet Ginger Soup with Roast-Pork Tapioca Dumplings) Recipe",
+  "title": "Chè Bột Lọc Heo Quay Recipe",
   "description": "Cubes of crisp-skinned roast pork sealed inside translucent tapioca dumplings and served warm in a clear ginger-sugar syrup. The most argued-about dessert…"
  },
  "che-buoi": {
@@ -1701,7 +1701,7 @@
   "image": "/images/recipes/che-dau-do.jpg"
  },
  "che-dau-van-kon-tum": {
-  "title": "Kon Tum Hyacinth Bean Sweet Soup (Chè Đậu Ván Kon Tum) Recipe",
+  "title": "Kon Tum Hyacinth Bean Sweet Soup Recipe",
   "description": "Chè Đậu Ván Kon Tum — Flat white hyacinth beans simmered in coconut milk with pandan and palm sugar — Kon Tum's night market closing dessert.",
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
@@ -1711,7 +1711,7 @@
   "image": "/images/recipes/che-dau-xanh.jpg"
  },
  "che-dau-xanh-nha-dam": {
-  "title": "Chè Đậu Xanh Nha Đam (Mung Bean and Aloe Vera Sweet Soup) Recipe",
+  "title": "Chè Đậu Xanh Nha Đam Recipe",
   "description": "Mung beans — simmered to a soft, golden, starchy purée — served with translucent cubes of aloe vera gel in a light rock-sugar syrup. The Vietnamese…"
  },
  "che-do-den": {
@@ -1720,7 +1720,7 @@
   "image": "/images/recipes/che-do-den.jpg"
  },
  "che-hat-sen-long-nhan": {
-  "title": "Chè Hạt Sen Long Nhãn (Lotus Seed and Longan Sweet Soup — Huế Wedding Style) Recipe",
+  "title": "Chè Hạt Sen Long Nhãn Recipe",
   "description": "Dried lotus seeds — simmered to ivory-soft, faintly bitter, starchy-sweet — each one tucked inside a peeled longan fruit so the seed fills the hole the…"
  },
  "che-hue-cung-dinh": {
@@ -1752,7 +1752,7 @@
   "image": "/images/recipes/che-long-nhan.jpg"
  },
  "che-sai-gon": {
-  "title": "Chè Ba Màu + Chè Thập Cẩm (Three-Colour Sweet Soup and Mixed Sweet Soup, Saigon Style) Recipe",
+  "title": "Chè Ba Màu + Chè Thập Cẩm Recipe",
   "description": "Layers of mung bean, red bean, pandan jelly, coconut cream and crushed ice in a tall glass — or a bowl of everything the chè cart has, in whatever…"
  },
  "che-sen": {
@@ -1779,19 +1779,19 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "che-troi-nuoc": {
-  "title": "Glutinous Rice Dumplings in Ginger Syrup (Che Troi Nuoc) Recipe",
+  "title": "Glutinous Rice Dumplings in Ginger Syrup Recipe",
   "description": "Soft sticky rice balls filled with mung bean, served in warm ginger syrup — a classic Vietnamese dessert."
  },
  "che-xoa-xoa-hat-luu": {
-  "title": "Chè Xoa Xoa Hạt Lựu — Agar Jelly & Pomegranate-Style Tapioca Pearls in Coconut Milk Recipe",
+  "title": "Chè Xoa Xoa Hạt Lựu Recipe",
   "description": "A layered Central Vietnamese dessert of hand-cut agar jelly cubes suspended in sweetened coconut milk with jewel-red tapioca pearls that mimic pomegranate…"
  },
  "che-yen-sao-khanh-hoa": {
-  "title": "Chè Yến Sào Khánh Hòa (Bird's Nest Sweet Soup — Khánh Hòa's Rarest Dessert) Recipe",
+  "title": "Chè Yến Sào Khánh Hòa (Bird's Nest Sweet Soup) Recipe",
   "description": "Yến sào — the dried nest of the edible-nest swiftlet, built from the bird's own solidified saliva on the cliff-faces of Khánh Hòa's offshore islands…"
  },
  "chim-cut-chien-gion": {
-  "title": "Chim Cút Chiên Giòn (Crispy Fried Quail with Fish Sauce Glaze) Recipe",
+  "title": "Chim Cút Chiên Giòn Recipe",
   "description": "Whole quail deep-fried until every bone is edible and the skin shatters — then tossed in a wok with caramelized fish sauce, garlic, and chili that coats…"
  },
  "chim-cut-nuong-mat-ong": {
@@ -1799,7 +1799,7 @@
   "description": "Whole quail marinated in lemongrass, fish sauce, and five-spice then grilled over charcoal with repeated honey basting until the skin turns deep mahogany…"
  },
  "chim-cut-nuong-muoi-la-e": {
-  "title": "Chim Cút Nướng Muối Lá É (Phú Yên Charcoal Quail with Litsea Leaf Salt) Recipe",
+  "title": "Chim Cút Nướng Muối Lá É Recipe",
   "description": "Spatchcocked quail marinated in lemongrass and fish sauce then grilled over charcoal until the skin chars and crisps — served not with the standard muối…"
  },
  "chim-cut-nuong-sa-te": {
@@ -1816,11 +1816,11 @@
   "description": "Ripe bananas wrapped in spring roll wrappers with a touch of butter, brown sugar, and cinnamon then deep-fried until the exterior is shatteringly crispy…"
  },
  "chuoi-nuong-nuoc-cot-dua": {
-  "title": "Chuối Nướng Nước Cốt Dừa (Charcoal-Grilled Banana in Warm Coconut Cream) Recipe",
+  "title": "Chuối Nướng Nước Cốt Dừa Recipe",
   "description": "A short, plump Mekong banana — the chuối xiêm, too starchy to eat raw, too sweet to ignore — grilled whole over charcoal until the skin blisters black and…"
  },
  "chuot-dong-nuong-lu": {
-  "title": "Chuột Đồng Nướng Lu (Mekong Delta Clay-Oven Roasted Field Rat — The Rice Paddy's Most Controversial Protein) Recipe",
+  "title": "Chuột Đồng Nướng Lu Recipe",
   "description": "Young rice-paddy field rats — cleaned, marinated in lemongrass, garlic, five-spice, and fish sauce — roasted upright inside a clay lu oven until the skin…"
  },
  "com-am-phu": {
@@ -1828,7 +1828,7 @@
   "description": "Huế \"Underworld Rice\" — The Nocturnal Seven-Component Platter"
  },
  "com-chay-ninh-binh": {
-  "title": "Cơm Cháy Ninh Bình (Scorched Rice Crisps — Ninh Bình's Golden Crackers) Recipe",
+  "title": "Cơm Cháy Ninh Bình (Scorched Rice Crisps) Recipe",
   "description": "Cooked rice — pressed flat into thin discs, sun-dried until rigid, then deep-fried in hot oil until the discs PUFF and SHATTER into golden, airy…"
  },
  "com-chien-ca-com": {
@@ -1851,7 +1851,7 @@
   "image": "/images/recipes/com-chien-hai-san.jpg"
  },
  "com-dep-khmer": {
-  "title": "Cốm Dẹp Khmer (Flattened Young Rice with Coconut and Palm Sugar) Recipe",
+  "title": "Cốm Dẹp Khmer Recipe",
   "description": "Young green sticky rice, still milky in the grain, roasted in sand until it puffs, then pounded flat in a tall wooden mortar to the rhythm of four women…"
  },
  "com-ga-hai-nam": {
@@ -1860,7 +1860,7 @@
   "image": "/images/recipes/com-ga-hai-nam.jpg"
  },
  "com-ga-hoi-an": {
-  "title": "Hoi An Chicken Rice (Cơm Gà Hội An (Hoi An Chicken Rice)) Recipe",
+  "title": "Hoi An Chicken Rice Recipe",
   "description": "Cơm Gà Hội An (Hoi An Chicken Rice) — fragrant turmeric-stained rice served with hand-shredded chicken, crunchy lime-marinated onions, and fresh…",
   "image": "/images/recipes/com-ga-hoi-an.jpg"
  },
@@ -1879,7 +1879,7 @@
   "image": "/images/recipes/com-hen.jpg"
  },
  "com-hen-da-nang": {
-  "title": "Cơm Hến Đà Nẵng — Baby Clam Rice with Pork Crackling & Herb Garden Recipe",
+  "title": "Cơm Hến Đà Nẵng Recipe",
   "description": "Cold leftover rice tossed with flash-sautéed baby river clams, pork crackling shards, roasted peanuts, sesame seeds, and a twelve-component condiment…"
  },
  "com-hen-hue": {
@@ -1891,7 +1891,7 @@
   "description": "Quảng Trị Baby Clam Rice — The Cold Rice That Proved Poverty Could Be Delicious"
  },
  "com-hen-vinh": {
-  "title": "Cơm Hến Vinh (Cold Rice with Stir-Fried River Clams — Sông Lam Style) Recipe",
+  "title": "Cơm Hến Vinh (Cold Rice with Stir-Fried River Clams) Recipe",
   "description": "Cold leftover rice — yesterday's rice, deliberately cold, deliberately stale — topped with tiny river clams stir-fried in lemongrass, chili and mắm ruốc…"
  },
  "com-lam": {
@@ -1909,23 +1909,23 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "com-lam-tam-dao": {
-  "title": "Cơm Lam Tam Đảo (Bamboo-Tube Rice — Tam Đảo Mountain Style) Recipe",
+  "title": "Cơm Lam Tam Đảo (Bamboo-Tube Rice) Recipe",
   "description": "Sticky rice steamed inside green bamboo tubes over a charcoal fire — the same bamboo-vessel technique the Đắk Lắk Ê Đê collection documented — here in the…"
  },
  "com-nam-la-sen": {
-  "title": "Cơm Nắm Lá Sen (Lotus-Leaf Compressed Rice — Ninh Bình's Portable Lunch) Recipe",
+  "title": "Cơm Nắm Lá Sen (Lotus-Leaf Compressed Rice) Recipe",
   "description": "Freshly steamed rice — pressed by hand into a firm, dense, palm-sized cylinder while still hot, wrapped in a FRESH LOTUS LEAF, and left to cool inside the…"
  },
  "com-nam-muoi-vung": {
-  "title": "Cơm Nắm Muối Vừng (Hand-Pressed Rice Balls with Sesame Salt) Recipe",
+  "title": "Cơm Nắm Muối Vừng Recipe",
   "description": "Hot steamed rice — pressed by hand into dense, smooth, palm-sized cylinders while still warm enough to fuse the grains together — wrapped in banana leaf…"
  },
  "com-ni-ca-ri": {
-  "title": "Cơm Nị Cà Ri (Chăm Turmeric Rice with Chicken Curry — Châu Giang Style) Recipe",
+  "title": "Cơm Nị Cà Ri (Chăm Turmeric Rice with Chicken Curry) Recipe",
   "description": "Cơm nị — rice cooked with turmeric, ghee and whole spices until every grain is golden, fragrant and glistening with clarified-butter fat — served with a…"
  },
  "com-ong-nua-thit-nuong-e-de": {
-  "title": "Cơm Ống Nứa Thịt Nướng Ê Đê (Bamboo-Tube Rice with Grilled Meat — The Complete Ê Đê Meal) Recipe",
+  "title": "Cơm Ống Nứa Thịt Nướng Ê Đê Recipe",
   "description": "The full highland plate: cơm lam (sticky rice steamed inside a green bamboo tube over charcoal until the rice absorbs the bamboo's sweet, woody…"
  },
  "com-rang-trung": {
@@ -1943,7 +1943,7 @@
   "image": "/images/recipes/com-tam.jpg"
  },
  "com-tam-cha-ca-phu-quoc": {
-  "title": "Cơm Tấm Chả Cá Phú Quốc (Broken Rice with Fish Cake — Island Style) Recipe",
+  "title": "Cơm Tấm Chả Cá Phú Quốc (Broken Rice with Fish Cake) Recipe",
   "description": "The island's answer to Saigon's cơm tấm sườn: broken rice topped not with grilled pork but with a thick, golden, hand-pounded mackerel cake fried until…"
  },
  "com-tam-long-xuyen": {
@@ -1975,7 +1975,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "cua-da-nuong-muoi-ot": {
-  "title": "Cua Đá Nướng Muối Ớt (Phú Yên Rock Crab Grilled with Chili Salt) Recipe",
+  "title": "Cua Đá Nướng Muối Ớt Recipe",
   "description": "Wild rock crabs harvested from the basalt columns of Gành Đá Đĩa and the rocky outcrops along the Phú Yên coast, coated in chili-salt paste and grilled…"
  },
  "cua-hap-bia-sa": {
@@ -1988,7 +1988,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "cua-huynh-de-hap-bia": {
-  "title": "Cua Huỳnh Đế Hấp Bia (Phú Yên Slipper Lobster Steamed with Beer) Recipe",
+  "title": "Cua Huỳnh Đế Hấp Bia Recipe",
   "description": "The rarest seafood of Phú Yên — cua huỳnh đế, the royal slipper lobster found only in the deep waters off the central Vietnamese coast — steamed over…"
  },
  "cua-ram": {
@@ -2011,7 +2011,7 @@
   "image": "/images/recipes/dau-hu-sot-ca.jpg"
  },
  "dau-phu-chien-mam-toi": {
-  "title": "Crispy Tofu with Garlic Fish Sauce (Đậu phụ chiên mắm tỏi) Recipe",
+  "title": "Crispy Tofu with Garlic Fish Sauce Recipe",
   "description": "Đậu phụ chiên mắm tỏi — vàng giòn, thấm mắm, đơn giản mà nghiện.",
   "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1600&q=85"
  },
@@ -2021,7 +2021,7 @@
   "image": "/images/recipes/dau-phu-chien-ron.jpg"
  },
  "dau-phu-trong-dinh": {
-  "title": "Đậu Phụ Trọng Đình Chấm Mắm Tôm (Village Tofu Dipped in Fermented Shrimp Paste) Recipe",
+  "title": "Đậu Phụ Trọng Đình Chấm Mắm Tôm Recipe",
   "description": "Tofu made that morning — still warm, trembling-soft, smelling of the soybean and nothing else — fried golden on both faces and dipped in mắm tôm whipped…"
  },
  "dau-tay-da-lat-mut-tuoi": {
@@ -2030,11 +2030,11 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "de-ham-sa-gung": {
-  "title": "Dê Hầm Sả Gừng (Slow-Braised Goat with Lemongrass and Ginger) Recipe",
+  "title": "Dê Hầm Sả Gừng Recipe",
   "description": "Bone-in goat pieces braised for two hours in a clay pot with lemongrass, galangal, ginger, and yellow wine until the meat pulls from the bone and the…"
  },
  "de-hap-muoi-hoa-tieu": {
-  "title": "Dê Hấp Muối Hoa Tiêu (Goat Steamed with Sichuan Pepper Salt) Recipe",
+  "title": "Dê Hấp Muối Hoa Tiêu Recipe",
   "description": "Young goat pieces salted with coarse sea salt and Sichuan peppercorns then steamed over lemongrass and ginger until the flesh is silky and juicy — served…"
  },
  "de-nau-mit-non": {
@@ -2042,15 +2042,15 @@
   "description": "Bone-in goat pieces braised with unripe green jackfruit in a lemongrass-galangal broth until both become tender — the jackfruit absorbing the goat fat and…"
  },
  "de-nuong-la-lot": {
-  "title": "Dê Nướng Lá Lốt (Grilled Goat Wrapped in Wild Pepper Leaf) Recipe",
+  "title": "Dê Nướng Lá Lốt Recipe",
   "description": "Minced goat meat seasoned with lemongrass, galangal, and fish sauce, wrapped in lá lốt leaves and grilled over charcoal until the leaf chars and the goat…"
  },
  "de-tai-chanh-huong-son": {
-  "title": "Dê Tái Chanh Hương Sơn (Lime-Cured Rare Mountain Goat) Recipe",
+  "title": "Dê Tái Chanh Hương Sơn Recipe",
   "description": "Goat from the limestone hills on the Laos border — seared for thirty seconds, chilled hard, shaved translucent, and turned rare in lime juice. Tossed with…"
  },
  "de-tai-chanh-phu-yen": {
-  "title": "Dê Tái Chanh Phú Yên (Phú Yên Lime-Cured Goat with Lá É Salt) Recipe",
+  "title": "Dê Tái Chanh Phú Yên Recipe",
   "description": "Thin-sliced young goat cured in fresh lime juice with lemongrass and galangal — served not with the fermented shrimp paste of northern versions but with…"
  },
  "de-thui-ninh-binh": {
@@ -2072,7 +2072,7 @@
   "image": "/images/recipes/che-thai.jpg"
  },
  "dua-chuot-ngam-chua-ngot": {
-  "title": "Dưa Chuột Ngâm Chua Ngọt (Vietnamese Sweet and Sour Pickled Cucumber) Recipe",
+  "title": "Dưa Chuột Ngâm Chua Ngọt Recipe",
   "description": "Cucumber slices quick-pickled in rice vinegar, sugar, garlic, and chili — ready in 30 minutes, eaten as a side dish, palate cleanser, or condiment…",
   "image": "/images/recipes/dua-chuot-ngam-chua-ngot.jpg"
  },
@@ -2081,7 +2081,7 @@
   "description": "Vietnamese Pickled Shallots for Tết: crunchy, sour, and made with only salt, water and a week of patience"
  },
  "dua-sap-cau-ke": {
-  "title": "Dừa Sáp Cầu Kè (Wax Coconut of Cầu Kè — Eaten Fresh or as Kem) Recipe",
+  "title": "Dừa Sáp Cầu Kè (Wax Coconut of Cầu Kè) Recipe",
   "description": "A genetic mutation found in one district of one province: a coconut whose meat has thickened from a crisp white shell into a dense, waxy, jelly-like mass…"
  },
  "duong-dua-nuong": {
@@ -2089,19 +2089,19 @@
   "description": "The fat, cream-white larvae of the red palm weevil — Rhynchophorus ferrugineus — harvested from the rotting trunks of felled coconut palms, threaded on…"
  },
  "ech-chien-bo-toi": {
-  "title": "Ếch Chiên Bơ Tỏi (Crispy Fried Frog with Garlic Butter) Recipe",
+  "title": "Ếch Chiên Bơ Tỏi Recipe",
   "description": "Frog legs coated in seasoned rice flour and deep-fried until the coating shatters and the flesh inside stays juicy — tossed immediately in a wok with…"
  },
  "ech-hap-gung-hanh": {
-  "title": "Ếch Hấp Gừng Hành (Steamed Frog with Ginger and Spring Onion) Recipe",
+  "title": "Ếch Hấp Gừng Hành Recipe",
   "description": "Whole frog or frog sections steamed over ginger and Shaoxing wine until the flesh is silky and barely set — finished at the table with smoking-hot oil…"
  },
  "ech-hap-mam-nhi-phu-yen": {
-  "title": "Ếch Hấp Mắm Nhĩ Phú Yên (Phú Yên Steamed Frog with Premium Fish Sauce) Recipe",
+  "title": "Ếch Hấp Mắm Nhĩ Phú Yên Recipe",
   "description": "Whole frog or frog sections steamed over beer, lemongrass, and ginger using the exact technique the province applies to its finest crabs and lobsters…"
  },
  "ech-kho-sa-rieng-phu-yen": {
-  "title": "Ếch Kho Sả Riềng Phú Yên (Phú Yên Frog Braised with Lemongrass and Galangal) Recipe",
+  "title": "Ếch Kho Sả Riềng Phú Yên Recipe",
   "description": "Frog sections caramelized in dark sugar then braised in a clay pot with lemongrass, galangal, mắm nhĩ, and fresh chili until the sauce reduces to a dark…"
  },
  "ech-nau-chao-dau-xanh": {
@@ -2109,11 +2109,11 @@
   "description": "A congee that exploits the STARCH DISINTEGRATION CONTINUUM: rice grains are cooked past gelatinization, past granule rupture, past amylose leaching — into…"
  },
  "ech-nuong-moi-phu-yen": {
-  "title": "Ếch Nướng Mọi Phú Yên (Phú Yên Whole-Fire Grilled Frog) Recipe",
+  "title": "Ếch Nướng Mọi Phú Yên Recipe",
   "description": "Whole frogs salted and grilled directly over hardwood charcoal with no marinade — the same fire-and-salt philosophy as gà nướng mọi applied to the paddy…"
  },
  "ech-tai-chanh-mam-nhi": {
-  "title": "Ếch Tái Chanh Mắm Nhĩ Phú Yên (Phú Yên Lime-Cured Frog with Premium Fish Sauce) Recipe",
+  "title": "Ếch Tái Chanh Mắm Nhĩ Phú Yên Recipe",
   "description": "Frog legs sliced thin and cured in fresh lime juice and mắm nhĩ until the flesh turns from translucent to opaque white — tossed with rau răm, ginger…"
  },
  "ech-xao-lan": {
@@ -2121,7 +2121,7 @@
   "description": "Frog pieces caramelized in a clay pot then rolled continuously in a wok with lemongrass, galangal, ginger, and fish sauce until the aromatic paste dries…"
  },
  "ech-xao-mang-rung": {
-  "title": "Ếch Xào Măng Rừng Phú Yên (Phú Yên Frog Stir-Fried with Forest Bamboo Shoots) Recipe",
+  "title": "Ếch Xào Măng Rừng Phú Yên Recipe",
   "description": "Paddy frogs from Phú Yên's highland rice fields stir-fried with fresh forest bamboo shoots from the Sơn Hòa mountain forests — the sweet, delicate frog…"
  },
  "fresh-spring-rolls": {
@@ -2130,7 +2130,7 @@
   "image": "/images/recipes/fresh-spring-rolls.jpg"
  },
  "ga-bop-rau-ram-phu-yen": {
-  "title": "Gà Bóp Rau Răm Phú Yên (Phú Yên Chicken Salad with Vietnamese Coriander) Recipe",
+  "title": "Gà Bóp Rau Răm Phú Yên Recipe",
   "description": "Poached chicken torn into pieces and kneaded with rau răm, fresh ginger, shallots, and lime juice until the herbs perfume every strand — served with…"
  },
  "ga-chien-nuoc-mam": {
@@ -2139,11 +2139,11 @@
   "image": "/images/recipes/ga-chien-nuoc-mam.jpg"
  },
  "ga-den-hmong": {
-  "title": "Gà Đen H'Mông (Black Chicken Herbal Stew — The H'Mông's Melanistic Breed) Recipe",
+  "title": "Gà Đen H'Mông (Black Chicken Herbal Stew) Recipe",
   "description": "Gà đen — the H'Mông's BLACK CHICKEN, a breed whose skin is black, whose bones are black, whose meat is dark-grey, whose organs are black, and whose comb…"
  },
  "ga-doi-tam-dao": {
-  "title": "Gà Đồi Tam Đảo (Free-Range Hill Chicken of Tam Đảo, Steamed with Kaffir Lime Leaf) Recipe",
+  "title": "Gà Đồi Tam Đảo (Free-Range Hill Chicken of Tam Đảo) Recipe",
   "description": "A small, lean, free-range chicken from the forested hills of Tam Đảo — steamed whole over a broth of ginger and scallion, with kaffir lime leaves tucked…"
  },
  "ga-doi-tien-yen": {
@@ -2174,11 +2174,11 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "ga-hap-muoi-kieu-hoa": {
-  "title": "Gà Hấp Muối Kiểu Hoa (Chinese-Style Salt-Steamed Chicken) Recipe",
+  "title": "Gà Hấp Muối Kiểu Hoa Recipe",
   "description": "Whole chicken rubbed inside and out with salt and five-spice, then steamed over aromatics until the skin is pale gold and silky and the meat is the most…"
  },
  "ga-ho-bac-ninh": {
-  "title": "Gà Hồ Luộc Chấm Muối Tiêu Chanh (Boiled Hồ Village Heritage Chicken with Salt-Pepper-Lime Dip) Recipe",
+  "title": "Gà Hồ Luộc Chấm Muối Tiêu Chanh Recipe",
   "description": "A rooster of the Hồ breed — thin-boned, tight-skinned, yellow-fleshed, and raised for a year in the village gardens of Thuận Thành — boiled whole in plain…"
  },
  "ga-kho-gung": {
@@ -2197,7 +2197,7 @@
   "image": "/images/recipes/ga-la-e-phu-yen.jpg"
  },
  "ga-luoc-la-chanh": {
-  "title": "Gà Luộc Lá Chanh (Vietnamese Poached Chicken with Kaffir Lime Leaf) Recipe",
+  "title": "Gà Luộc Lá Chanh Recipe",
   "description": "Whole chicken poached in an aromatic broth of ginger and spring onion until the skin is smooth and golden, then rubbed with kaffir lime leaf oil while…",
   "image": "/images/recipes/ga-luoc-la-chanh.jpg"
  },
@@ -2206,7 +2206,7 @@
   "description": "Chicken pieces braised in Vietnamese rice spirit with fresh ginger, turmeric, and lemongrass until the alcohol cooks off and the braise reduces to a…"
  },
  "ga-nuong-ban-don": {
-  "title": "Gà Nướng Bản Đôn (Charcoal-Grilled Free-Range Chicken — Buôn Đôn Style) Recipe",
+  "title": "Gà Nướng Bản Đôn Recipe",
   "description": "A whole free-range chicken — small, lean, dark-muscled, the kind that runs the red-dirt yard of a Tây Nguyên homestead — butterflied, marinated in…"
  },
  "ga-nuong-la-mac-mat": {
@@ -2239,7 +2239,7 @@
   "image": "/images/recipes/ga-nuong-sa-te.jpg"
  },
  "ga-nuong-tieu-son-tra": {
-  "title": "Gà Nướng Tiêu Sơn Trà — Sơn Trà Peninsula Black Pepper Grilled Chicken Recipe",
+  "title": "Gà Nướng Tiêu Sơn Trà Recipe",
   "description": "Free-range mountain chicken spatchcocked flat, dry-brined with wild Sơn Trà pepper and fish sauce, then grilled over longan-wood charcoal until the skin…"
  },
  "ga-rang-muoi": {
@@ -2248,7 +2248,7 @@
   "image": "/images/recipes/ga-rang-muoi.jpg"
  },
  "ga-ri-nuong-moi-phu-yen": {
-  "title": "Gà Ri Nướng Mọi Phú Yên (Phú Yên Bantam Chicken Whole-Fire Grilled) Recipe",
+  "title": "Gà Ri Nướng Mọi Phú Yên Recipe",
   "description": "The small free-range bantam chickens of Phú Yên grilled whole over hardwood charcoal with nothing but coarse salt — the fire doing what marinades attempt…"
  },
  "ga-tan-thuoc-bac": {
@@ -2256,7 +2256,7 @@
   "description": "A whole small chicken slow-braised in a clay pot with Chinese medicinal herbs — astragalus, goji berries, red dates, longan, lotus seeds, and ginger…"
  },
  "ga-tiem-nam-dong-co": {
-  "title": "Gà Tiềm Nấm Đông Cô (Slow-Braised Chicken with Shiitake) Recipe",
+  "title": "Gà Tiềm Nấm Đông Cô Recipe",
   "description": "Whole chicken braised in a covered clay pot with dried shiitake mushrooms, lotus seeds, goji berries, and rice wine until the broth is dark, complex, and…"
  },
  "ga-u-muoi": {
@@ -2268,7 +2268,7 @@
   "description": "Chicken pieces marinated in lemongrass and spices, dusted in rice flour, then wok-fried until the coating crisps and caramelizes — finished with shrimp…"
  },
  "ga-xao-mang-tuoi": {
-  "title": "Gà Xào Măng Tươi (Chicken Stir-Fry with Fresh Bamboo Shoots) Recipe",
+  "title": "Gà Xào Măng Tươi Recipe",
   "description": "Free-range chicken stir-fried with fresh bamboo shoots harvested in the rainy season — the shoots tender-crunchy and slightly bitter, the chicken…"
  },
  "ga-xao-sa-ot": {
@@ -2282,19 +2282,19 @@
   "image": "/images/recipes/ga-xe-soi.jpg"
  },
  "ghe-ham-ninh": {
-  "title": "Ghẹ Hàm Ninh (Hàm Ninh Steamed Crab with Salt-Pepper-Lime) Recipe",
+  "title": "Ghẹ Hàm Ninh Recipe",
   "description": "Mud crabs from the mangrove flats of Hàm Ninh village, steamed in nothing but seawater and beer until the shells turn vermillion and the roe inside sets…"
  },
  "ghe-hap-sa-mam-nhi": {
-  "title": "Ghẹ Hấp Sả Mắm Nhĩ (Phú Yên Flower Crab Steamed with Lemongrass) Recipe",
+  "title": "Ghẹ Hấp Sả Mắm Nhĩ Recipe",
   "description": "Live flower crabs from the Phú Yên coast steamed over lemongrass, ginger, and beer — served with a dipping sauce of mắm nhĩ thinned with lime juice and…"
  },
  "ghe-rang-muoi-ot-sa": {
-  "title": "Ghẹ Rang Muối Ớt Sả (Phú Yên Salt and Pepper Flower Crab) Recipe",
+  "title": "Ghẹ Rang Muối Ớt Sả Recipe",
   "description": "Flower crabs deep-fried until their naturally thin shells become crispy and partially edible, then tossed in a smoking wok with the four-stalk lemongrass…"
  },
  "gio-heo-ham-mang-chua": {
-  "title": "Giò Heo Hầm Măng Chua (Pork Hock Braised with Sour Bamboo Shoots) Recipe",
+  "title": "Giò Heo Hầm Măng Chua Recipe",
   "description": "A whole pork hock braised low and slow in a clay pot with sour fermented bamboo shoots from the Phú Yên mountains until the collagen renders completely…"
  },
  "gio-lua": {
@@ -2312,7 +2312,7 @@
   "description": "Beef shank simmered until the collagen renders and the meat becomes dense and yielding, sliced thin and tossed with Vietnamese coriander, ginger…"
  },
  "goi-bong-dien-dien": {
-  "title": "Gỏi Bông Điên Điển (Sesbania Blossom Salad with Dried Shrimp and Roasted Rice Powder) Recipe",
+  "title": "Gỏi Bông Điên Điển Recipe",
   "description": "The yellow blossoms of the flood season, tossed raw with dried shrimp, shredded pork ear, roasted rice powder, crushed peanuts and rau răm — dressed in a…"
  },
  "goi-buoi-da-xanh": {
@@ -2325,7 +2325,7 @@
   "description": "Pomelo segments — pulled apart by hand into clusters of juice vesicles, each one a tiny transparent capsule of sweet-sour-bitter citrus — tossed with…"
  },
  "goi-buoi-vinh-phuc": {
-  "title": "Gỏi Bưởi Vĩnh Phúc (Pomelo Salad — Northern Citrus Style) Recipe",
+  "title": "Gỏi Bưởi Vĩnh Phúc (Pomelo Salad) Recipe",
   "description": "Bưởi — the pomelo, the largest citrus fruit, the north's autumn gift — segmented, each segment's VESICLE CELLS separated by hand into individual…"
  },
  "goi-ca-bien-hoa": {
@@ -2334,15 +2334,15 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "goi-ca-bong-song-lo": {
-  "title": "Gỏi Cá Bỗng Sông Lô (Raw Bỗng Carp Salad with Toasted-Bone Sauce) Recipe",
+  "title": "Gỏi Cá Bỗng Sông Lô Recipe",
   "description": "A fish raised for five to ten years in the spring-fed ponds of Hàm Yên, sliced raw, firmed in lime, tossed in roasted rice powder — and dipped in chẻo, a…"
  },
  "goi-ca-chinh-mun": {
-  "title": "Gỏi Cá Chình Mun (Grilled Marbled Eel Salad — Quảng Bình Style) Recipe",
+  "title": "Gỏi Cá Chình Mun (Grilled Marbled Eel Salad) Recipe",
   "description": "Cá chình mun — the marbled eel of Quảng Bình’s mountain streams, a dark, muscular, snake-like freshwater eel prized above every other fish in the province…"
  },
  "goi-ca-duc": {
-  "title": "Gỏi Cá Đục (Raw Sillago Cured in Lime and Roasted Rice Powder) Recipe",
+  "title": "Gỏi Cá Đục Recipe",
   "description": "Silver sillago pulled from the surf at Nghi Xuân, filleted while still stiff, pressed dry, cured in lime and tossed in roasted rice powder — then wrapped…"
  },
  "goi-ca-linh": {
@@ -2375,7 +2375,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "goi-ca-trich-phu-quoc": {
-  "title": "Gỏi Cá Trích Phú Quốc (Herring Sashimi Salad with Coconut and Peanuts) Recipe",
+  "title": "Gỏi Cá Trích Phú Quốc Recipe",
   "description": "Fresh herring filleted by hand on the dock, sliced paper-thin, cured for ten minutes in lime juice, tossed with shredded young coconut, crushed roasted…"
  },
  "goi-canh-sen": {
@@ -2397,11 +2397,11 @@
   "image": "/images/recipes/goi-cuon.jpg"
  },
  "goi-cuon-banh-phong-tom": {
-  "title": "Gỏi Cuốn Bánh Phồng Tôm (Fresh Rolls Wrapped in Shrimp Crackers) Recipe",
+  "title": "Gỏi Cuốn Bánh Phồng Tôm Recipe",
   "description": "The Vietnamese fresh roll reimagined with a fried shrimp cracker as the wrapper instead of rice paper — the filling of shrimp, pork, herbs, and vermicelli…"
  },
  "goi-cuon-trang-bang": {
-  "title": "Gỏi Cuốn Trảng Bàng (Trảng Bàng Fresh Rolls with Boiled Pork and Wild Herbs) Recipe",
+  "title": "Gỏi Cuốn Trảng Bàng Recipe",
   "description": "The same boiled pork belly, the same rau rừng, the same two sauces — but rolled in ordinary dipped rice paper instead of the dew-softened sheet, and built…"
  },
  "goi-du-du": {
@@ -2414,7 +2414,7 @@
   "description": "Saigon’s papain-gated proteolytic salad: green papaya with crystalline cellulose CI ≈ 65% fiber-reinforced crunch meets beef jerky in Lucas-Washburn…"
  },
  "goi-du-du-tom-kho": {
-  "title": "Gỏi Đu Đủ Tôm Khô (Green Papaya Salad with Dried Shrimp and Beef Jerky) Recipe",
+  "title": "Gỏi Đu Đủ Tôm Khô Recipe",
   "description": "Green papaya — shredded into crunchy, water-white julienne — tossed with rehydrated dried shrimp, torn Vietnamese beef jerky, rau răm, crushed peanuts and…"
  },
  "goi-ga-hanh-tay": {
@@ -2426,7 +2426,7 @@
   "description": "Fresh flower crab meat tossed with green mango, rau răm, shallots, roasted peanuts, and a dressing of mắm nhĩ and lime — the Phú Yên salad where the…"
  },
  "goi-la-cach-ca-duoi": {
-  "title": "Gỏi Lá Cách Cá Đuối (Stingray Salad with Wild Pepper Leaf — Cà Mau Style) Recipe",
+  "title": "Gỏi Lá Cách Cá Đuối Recipe",
   "description": "Stingray wing — poached until the cartilage softens and the flesh falls into silky, gelatinous ribbons — tossed with lá cách, the wild pepper leaf whose…"
  },
  "goi-la-kon-tum": {
@@ -2435,7 +2435,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "goi-la-rung": {
-  "title": "Gỏi Lá Rừng (Forest Leaf Wraps — Tây Nguyên's Wild Herb Roll) Recipe",
+  "title": "Gỏi Lá Rừng (Forest Leaf Wraps) Recipe",
   "description": "Boiled pork belly set on a stack of 8-12 different wild forest leaves — each a different flavour — rolled into a single wrap and dipped in mắm nêm. One…"
  },
  "goi-mang-cut": {
@@ -2444,7 +2444,7 @@
   "image": "/images/recipes/goi-mang-cut.jpg"
  },
  "goi-muc-mam-nhi-phu-yen": {
-  "title": "Gỏi Mực Mắm Nhĩ Phú Yên (Phú Yên Squid Salad with Premium Fish Sauce) Recipe",
+  "title": "Gỏi Mực Mắm Nhĩ Phú Yên Recipe",
   "description": "Squid blanched 30 seconds and tossed warm with the mắm nhĩ-lime dressing that Phú Yên uses for its finest seafood — the same sauce as for steamed crab…"
  },
  "goi-muc-tuoi": {
@@ -2452,7 +2452,7 @@
   "description": "Squid scored and blanched for exactly 30 seconds until it curls and firms — tossed while still warm with shredded green mango, rau răm, mint, roasted…"
  },
  "goi-ngo-sen-tom-thit": {
-  "title": "Gỏi Ngó Sen Tôm Thịt (Lotus Root Salad with Shrimp and Pork) Recipe",
+  "title": "Gỏi Ngó Sen Tôm Thịt Recipe",
   "description": "Thinly sliced lotus root tossed with poached shrimp, boiled pork, Vietnamese herbs, roasted peanuts, and crispy shallots in a bright lime-fish sauce…",
   "image": "/images/recipes/goi-ngo-sen-tom-thit.jpg"
  },
@@ -2461,7 +2461,7 @@
   "description": "Swamp eel mucin glycoprotein 0.5-20 MDa shear-thinning gel removed by salt abrasion phase transition, vinegar pH 3-4 pre-denatures surface myosin before…"
  },
  "goi-oc-huong": {
-  "title": "Gỏi Ốc Hương — Sea Snail Salad with Lemongrass & Vietnamese Herbs Recipe",
+  "title": "Gỏi Ốc Hương Recipe",
   "description": "Babylonia areolata — a carnivorous marine gastropod whose foot muscle is 78-82% protein by dry weight — poached at exactly 75°C for 4 minutes to hit the…"
  },
  "goi-sau-dau": {
@@ -2492,12 +2492,12 @@
   "image": "/images/recipes/goi-xoai.jpg"
  },
  "goi-xoai-rau-bach-tuoc": {
-  "title": "Green Mango & Octopus Tentacle Salad (Gỏi xoài râu bạch tuộc) Recipe",
+  "title": "Green Mango & Octopus Tentacle Salad Recipe",
   "description": "Gỏi xoài râu bạch tuộc — dai giòn, chua cay, tươi mát, đầy cá tính.",
   "image": "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=1600&q=85"
  },
  "goi-xoai-xanh-kho-ca": {
-  "title": "Gỏi Xoài Xanh Khô Cá (Green Mango Salad with Dried Fish and Mắm Dressing) Recipe",
+  "title": "Gỏi Xoài Xanh Khô Cá Recipe",
   "description": "Unripe mango — sour, crunchy, astringent, aggressively green — shredded into julienne and tossed with toasted dried fish, crushed peanuts, fried shallots…"
  },
  "grilled-lemongrass-pork": {
@@ -2506,7 +2506,7 @@
   "image": "/images/recipes/grilled-lemongrass-pork.jpg"
  },
  "hai-san-nuong-nha-trang": {
-  "title": "Hải Sản Nướng Nha Trang (Charcoal-Grilled Seafood Platter — Nha Trang Night Market) Recipe",
+  "title": "Hải Sản Nướng Nha Trang Recipe",
   "description": "The Nha Trang night: a charcoal grill glowing on the sidewalk, the bay's dark water behind it, and on the grate: sò điệp nướng mỡ hành (scallops with…"
  },
  "hanoi-beef-pho": {
@@ -2519,19 +2519,19 @@
   "description": "Fresh lotus seeds stir-fried with shrimp, garlic, and oyster sauce until the seeds are just tender with a faint crunch — a gentle, clean-flavored…"
  },
  "hau-hap-gung-hanh": {
-  "title": "Hàu Hấp Gừng Hành (Steamed Oysters with Ginger and Spring Onion) Recipe",
+  "title": "Hàu Hấp Gừng Hành Recipe",
   "description": "Fresh oysters steamed on the half shell over ginger and Shaoxing wine for exactly 3 minutes — finished with julienned ginger, spring onion, and…"
  },
  "hau-nuong-mo-hanh": {
-  "title": "Hàu Nướng Mỡ Hành (Quảng Ninh Grilled Oysters with Scallion Oil) Recipe",
+  "title": "Hàu Nướng Mỡ Hành Recipe",
   "description": "Aragonite shell functions as ceramic radiant heat reflector with k 2.0-2.7 W/m·K redistributing charcoal IR uniformly, glycogen 4-8% hydrolyzes to glucose…"
  },
  "hau-sot-bo-toi-pho-mai": {
-  "title": "Hàu Nướng Bơ Tỏi Phô Mai (Baked Oysters with Garlic Butter and Cheese) Recipe",
+  "title": "Hàu Nướng Bơ Tỏi Phô Mai Recipe",
   "description": "Fresh oysters on the half shell topped with a garlic butter sauce, grated parmesan, and spring onion then baked until the butter bubbles and the cheese…"
  },
  "hen-song-la-xuc-banh-da": {
-  "title": "Hến Sông La Xúc Bánh Đa (River La Clams Scooped with Sesame Rice Crackers) Recipe",
+  "title": "Hến Sông La Xúc Bánh Đa Recipe",
   "description": "Baby clams raked from the sandbars of the River La, stir-fried hard and fast with shallot and pepper, then scooped up with shards of charcoal-blistered…"
  },
  "heo-quay": {
@@ -2564,7 +2564,7 @@
   "image": "/images/recipes/hu-tieu-kho.jpg"
  },
  "hu-tieu-my-tho": {
-  "title": "Hủ Tiếu Mỹ Tho (Mekong Pork & Seafood Clear Noodle Soup) Recipe",
+  "title": "Hủ Tiếu Mỹ Tho Recipe",
   "description": "Hủ Tiếu Mỹ Tho — chewy Gò Cát rice noodles in a crystal-clear pork-bone broth sweetened with dried squid, topped with sliced pork, shrimp and fried garlic.",
   "image": "/images/recipes/hu-tieu-my-tho.jpg"
  },
@@ -2588,7 +2588,7 @@
   "description": "Flat rice noodles in a rich, nutty, chili-red broth of roasted peanuts, sesame, lemongrass, and sa tế paste with tender beef slices — the…"
  },
  "hu-tieu-soc-trang": {
-  "title": "Hủ Tiếu Sóc Trăng (Clear-Broth Rice Noodle Soup — Southern Style) Recipe",
+  "title": "Hủ Tiếu Sóc Trăng (Clear-Broth Rice Noodle Soup) Recipe",
   "description": "Hủ tiếu — the thin, translucent, slightly chewy, sun-dried-then-rehydrated rice noodle the southern Vietnamese kitchen prizes above all other noodle…"
  },
  "hue-spicy-beef-noodle-soup": {
@@ -2630,7 +2630,7 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "kho-ca-tra-phong": {
-  "title": "Khô Cá Tra Phồng (Puffed Dried Pangasius — Châu Đốc's Crispy Fish) Recipe",
+  "title": "Khô Cá Tra Phồng (Puffed Dried Pangasius) Recipe",
   "description": "Cá tra — the Mekong's farmed pangasius, the fish Vietnam exports by the hundred thousand tonnes — filleted, salted, sun-dried to leathery flatness, and…"
  },
  "kho-qua-xao-trung": {
@@ -2644,7 +2644,7 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "khoai-lang-mam-song": {
-  "title": "Khoai Lang Mắm Sống (Steamed Sweet Potato with Raw Fermented Fish) Recipe",
+  "title": "Khoai Lang Mắm Sống Recipe",
   "description": "Purple sweet potatoes from the Binh Tan fields, steamed until they crack open, eaten with uncooked fermented fish pounded with garlic, chili and lime…"
  },
  "lap-xuong-hun-khoi-cao-bang": {
@@ -2663,11 +2663,11 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "lau-ca-keo-tinh-bien": {
-  "title": "Lẩu Cá Kèo Lá Giang (Goby Hotpot with Sour Giang Leaf) Recipe",
+  "title": "Lẩu Cá Kèo Lá Giang Recipe",
   "description": "Live mud gobies — thumbnail-length, wriggling, barely worth scaling — dropped alive into a boiling sour broth of lá giang and tamarind, where they cook in…"
  },
  "lau-ca-linh-bong-dien-dien": {
-  "title": "Lẩu Cá Linh Bông Điên Điển (Mekong Flood-Season Hotpot — River Fish with Golden Flowers) Recipe",
+  "title": "Lẩu Cá Linh Bông Điên Điển Recipe",
   "description": "Cá linh — the tiny, silver, bony, seasonal Mekong fish that arrives with the October flood and vanishes by December — simmered in a sour tamarind broth…"
  },
  "lau-ca-tam-da-lat": {
@@ -2684,15 +2684,15 @@
   "description": "Vietnamese goat hot pot: a lemongrass and galangal goat broth bubbling at the table, with thin-sliced goat, greens and herbs. A dish for the Year of the…"
  },
  "lau-ech-sa-ot": {
-  "title": "Lẩu Ếch Sả Ớt (Frog Hot Pot with Lemongrass and Chili) Recipe",
+  "title": "Lẩu Ếch Sả Ớt Recipe",
   "description": "A fragrant, spicy lemongrass-galangal broth kept bubbling at the center of the table while thin-sliced frog pieces cook in seconds — eaten with water…"
  },
  "lau-ga-noi-la-cach": {
-  "title": "Lẩu Gà Nòi Lá Cách (Fighting-Cock Hotpot with Premna Leaf) Recipe",
+  "title": "Lẩu Gà Nòi Lá Cách Recipe",
   "description": "A tough, lean old fighting cock simmered ninety minutes into a broth of terrifying clarity, then set on the table over a flame with baskets of la cach…"
  },
  "lau-hai-san-nha-trang": {
-  "title": "Lẩu Hải Sản Nha Trang (Seafood Hotpot — Nha Trang Bay's Ocean Feast) Recipe",
+  "title": "Lẩu Hải Sản Nha Trang (Seafood Hotpot) Recipe",
   "description": "A bubbling pot of lemongrass-ginger-tomato broth set on the table, surrounded by platters of the South China Sea's finest: tôm hùm (lobster), mực (squid)…"
  },
  "lau-la-kho-qua-rung": {
@@ -2701,7 +2701,7 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "lau-la-rung": {
-  "title": "Lẩu Lá Rừng (Forest Leaf Hotpot — Tây Nguyên's Wild Herb Broth) Recipe",
+  "title": "Lẩu Lá Rừng (Forest Leaf Hotpot) Recipe",
   "description": "A bubbling pot of broth — but the broth is not made from bones or meat. It is made from LEAVES: 10-15 species of wild highland leaves simmered together…"
  },
  "lau-mam": {
@@ -2709,7 +2709,7 @@
   "description": "The boldest hot pot in Vietnam — fermented fish broth with eggplant, pork, and a mountain of fresh herbs."
  },
  "lau-mam-dong-thap": {
-  "title": "Lẩu Mắm Đồng Tháp (Fermented Fish Hotpot of the Mekong Flood Season) Recipe",
+  "title": "Lẩu Mắm Đồng Tháp Recipe",
   "description": "A hotpot broth built from mắm cá linh — the fermented silver barb of the annual Mekong flood — simmered with lemongrass, galangal and garlic until the raw…"
  },
  "lau-mam-mien-tay": {
@@ -2718,11 +2718,11 @@
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
  },
  "lau-mam-soc-trang": {
-  "title": "Lẩu Mắm Sóc Trăng (Fermented Fish Hotpot — Mekong Delta's Deepest Pot) Recipe",
+  "title": "Lẩu Mắm Sóc Trăng (Fermented Fish Hotpot) Recipe",
   "description": "A bubbling cauldron of mắm cá linh — the Mekong Delta's fermented river-fish paste, dissolved into a pork-bone and lemongrass broth until the pot turns…"
  },
  "lau-mam-u": {
-  "title": "Lẩu Mắm U (Catfish-Head Fermented Fish Hotpot — Cà Mau Style) Recipe",
+  "title": "Lẩu Mắm U (Catfish-Head Fermented Fish Hotpot) Recipe",
   "description": "The heaviest, darkest, most uncompromising mắm hotpot in the Delta — built not from the standard mắm cá linh but from mắm cá u, a fermented paste made…"
  },
  "lau-tha-phan-thiet": {
@@ -2736,7 +2736,7 @@
   "image": "/images/recipes/lau-thai.jpg"
  },
  "lau-thang-co-de": {
-  "title": "Lẩu Thắng Cố Dê (Goat Thắng Cố — Đồng Văn's Stone-Plateau Hotpot) Recipe",
+  "title": "Lẩu Thắng Cố Dê (Goat Thắng Cố) Recipe",
   "description": "The thắng cố format — the H'Mông communal organ-stew the collection documented with horse/beef — here built from DÊ NÚI ĐÁ: the mountain goat that climbs…"
  },
  "lon-quay-mac-mat": {
@@ -2749,16 +2749,16 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "long-heo-xao-sa-ot": {
-  "title": "Lòng Heo Xào Sả Ớt (Pork Offal Stir-Fried with Lemongrass and Chili) Recipe",
+  "title": "Lòng Heo Xào Sả Ớt Recipe",
   "description": "Pork intestine, liver, heart, and crispy caul fat stir-fried at maximum heat with finely minced lemongrass, fresh chili, and garlic — each organ cleaned…"
  },
  "long-nuong-muoi-ot": {
-  "title": "Lòng Nướng Muối Ớt (Grilled Pork Intestine with Salt and Chili) Recipe",
+  "title": "Lòng Nướng Muối Ớt Recipe",
   "description": "The street food that requires the most commitment and delivers the most reward — pork intestine cleaned, marinated in lemongrass and garlic, grilled over…",
   "image": "/images/recipes/long-nuong-muoi-ot.jpg"
  },
  "luon-nuong-rieng-me": {
-  "title": "Grilled Eel with Galangal and Fermented Rice (Lươn Nướng Riềng Mẻ) Recipe",
+  "title": "Grilled Eel with Galangal and Fermented Rice Recipe",
   "description": "Lươn Nướng Riềng Mẻ — Northern Vietnamese freshwater eel grilled on skewers with galangal and fermented rice paste — the most complexly flavoured grilled…",
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
@@ -2768,19 +2768,19 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "luon-um-chuoi-dau": {
-  "title": "Lươn Um Chuối Đậu (Paddy Eel Braised with Green Banana, Turmeric and Peanuts) Recipe",
+  "title": "Lươn Um Chuối Đậu Recipe",
   "description": "Paddy eels — the same small, slippery, iron-rich eels the cháo lươn Nghệ An simmered into congee — here braised whole in a clay pot with green banana…"
  },
  "luon-um-la-nhau": {
-  "title": "Lươn Um Lá Nhàu (Mekong Delta Eel Braised in Coconut Milk with Noni Leaves — The Swamp Kitchen's Medicinal Braise) Recipe",
+  "title": "Lươn Um Lá Nhàu Recipe",
   "description": "Fresh paddy-field eel — cleaned, cut into 5 cm segments — braised in coconut cream with noni leaves (lá nhàu), lemongrass, turmeric, and chili, until the…"
  },
  "luon-xao-lan": {
-  "title": "Vietnamese Stir-Fried Eel with Lemongrass & Turmeric (Lươn xào lăn) Recipe",
+  "title": "Vietnamese Stir-Fried Eel with Lemongrass & Turmeric Recipe",
   "description": "Rub the eel pieces thoroughly with salt and white vinegar to remove the slime coating — this is essential or the dish will have an unpleasant textu..."
  },
  "luon-xao-sa-ot": {
-  "title": "Lươn Xào Sả Ớt (Eel Stir-Fried with Lemongrass and Chili) Recipe",
+  "title": "Lươn Xào Sả Ớt Recipe",
   "description": "Fresh rice paddy eel pieces coated in turmeric and stir-fried at maximum wok heat with lemongrass, galangal, garlic, and fresh chili until the exterior…"
  },
  "mam-bo-hoc": {
@@ -2788,11 +2788,11 @@
   "description": "The ingredient that seasons everything in Trà Vinh and appears in nothing outside it: whole Mekong mudfish, salted, sun-dried, pounded and fermented in…"
  },
  "mam-ca-ruong-chiem-hoa": {
-  "title": "Mắm Cá Ruộng Chiêm Hóa (Fermented Rice-Paddy Carp of the Tày) Recipe",
+  "title": "Mắm Cá Ruộng Chiêm Hóa Recipe",
   "description": "Small carp raised in the flooded rice terraces themselves, layered in stoneware jars with galangal, cooked sticky rice and a wild leaf-yeast starter, and…"
  },
  "mam-chau-doc": {
-  "title": "Mắm Châu Đốc (The Fermented Fish of Vietnam's Mắm Capital) Recipe",
+  "title": "Mắm Châu Đốc Recipe",
   "description": "Whole Mekong fish — cá lóc, cá linh, cá sặc, cá trèn — salted, sun-dried, packed in earthenware with roasted rice powder and palm sugar, and aged six…"
  },
  "mam-nem-da-nang": {
@@ -2810,7 +2810,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "mam-tep-chung-tay-ninh": {
-  "title": "Mắm Tép Chưng (Steamed Fermented Freshwater Shrimp with Pork and Egg) Recipe",
+  "title": "Mắm Tép Chưng Recipe",
   "description": "Tiny river shrimp fermented for months in the Vàm Cỏ Đông basin, mashed with minced pork and egg, studded with black pepper and steamed into a firm…"
  },
  "mam-thai-an-giang": {
@@ -2819,7 +2819,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "mam-thai-chau-doc": {
-  "title": "Mắm Thái Châu Đốc (Sliced Fermented Fish Salad — Châu Đốc's Mắm Table) Recipe",
+  "title": "Mắm Thái Châu Đốc (Sliced Fermented Fish Salad) Recipe",
   "description": "Mắm cá lóc — the whole fermented snakehead fish Châu Đốc is famous for — sliced thin, tossed with julienned green papaya, boiled pork belly, roasted…"
  },
  "mango-sticky-rice": {
@@ -2832,7 +2832,7 @@
   "image": "/images/recipes/mat-ca-ngu.jpg"
  },
  "me-lao-soc-trang": {
-  "title": "Mè Láo Sóc Trăng (Black Sesame Candy — Vĩnh Châu's Teochew Confection) Recipe",
+  "title": "Mè Láo Sóc Trăng (Black Sesame Candy) Recipe",
   "description": "Black sesame seeds — toasted to a smoky, nutty intensity — bound in mạch nha (malt syrup) cooked to hard-ball stage, pulled and stretched like taffy until…"
  },
  "me-xung-hue": {
@@ -2840,7 +2840,7 @@
   "description": "A translucent amber candy — sugar, maltose and a tapioca slurry cooked into a gel that bends before it yields — studded with peanuts and armoured on both…"
  },
  "men-men-ha-giang": {
-  "title": "Mèn Mén (Steamed Corn Flour — H'Mông's Stone-Plateau Staple) Recipe",
+  "title": "Mèn Mén (Steamed Corn Flour) Recipe",
   "description": "Ground corn — stone-milled from the kernels the H'Mông grow on the thin soil between the Đồng Văn karst's limestone outcrops — steamed TWICE (first dry…"
  },
  "mi-quang": {
@@ -2873,7 +2873,7 @@
   "image": "/images/recipes/mien-luon.jpg"
  },
  "mien-luon-ninh-binh": {
-  "title": "Miến Lươn Ninh Bình (Glass Noodle Eel Soup — Ninh Bình's Clear-Broth Comfort) Recipe",
+  "title": "Miến Lươn Ninh Bình (Glass Noodle Eel Soup) Recipe",
   "description": "Miến dong (canna-starch glass noodles) — translucent, slippery, absorbing broth with every second in the bowl — swimming in a CLEAR, GOLDEN, eel-bone…"
  },
  "mien-xao-cua": {
@@ -2907,7 +2907,7 @@
   "image": "/images/recipes/muc-hap-sa.jpg"
  },
  "muc-hap-sa-mam-nhi": {
-  "title": "Mực Hấp Sả Mắm Nhĩ Phú Yên (Phú Yên Steamed Squid with Lemongrass and Premium Fish Sauce) Recipe",
+  "title": "Mực Hấp Sả Mắm Nhĩ Phú Yên Recipe",
   "description": "Whole squid steamed over beer and lemongrass for 6-8 minutes until the flesh is silky and barely set — served with the mắm nhĩ and microplane-grated…"
  },
  "muc-kho-tieu": {
@@ -2919,19 +2919,19 @@
   "description": "Fresh squid salted and sun-dried for one full day until the surface firms and sweetens — grilled over charcoal until the exterior chars and caramelizes…"
  },
  "muc-nhay-vung-ang": {
-  "title": "Mực Nhảy Vũng Áng (Live Squid Blanched at the Water's Edge) Recipe",
+  "title": "Mực Nhảy Vũng Áng Recipe",
   "description": "Squid lifted alive from a net cage in Vũng Áng bay, still flashing colour, dropped into boiling water for ninety seconds and eaten on the pier with ginger…"
  },
  "muc-nhoi-thit-hap-gung": {
-  "title": "Mực Nhồi Thịt Hấp Gừng (Stuffed Squid Steamed with Ginger) Recipe",
+  "title": "Mực Nhồi Thịt Hấp Gừng Recipe",
   "description": "Whole squid tubes stuffed with a seasoned mixture of minced pork, wood ear mushrooms, glass noodles, and spring onion then steamed over ginger and…"
  },
  "muc-nuong-banh-phong-tom": {
-  "title": "Mực Nướng Kèm Bánh Phồng Tôm (Charcoal Squid with Tableside Fried Shrimp Crackers) Recipe",
+  "title": "Mực Nướng Kèm Bánh Phồng Tôm Recipe",
   "description": "Whole squid marinated in lemongrass and fish sauce then grilled over charcoal until the skin chars and the body firms — served with a small tabletop fryer…"
  },
  "muc-nuong-muoi-la-e": {
-  "title": "Mực Nướng Muối Lá É Phú Yên (Phú Yên Charcoal Squid with Litsea Leaf Salt) Recipe",
+  "title": "Mực Nướng Muối Lá É Phú Yên Recipe",
   "description": "Fresh whole squid rubbed with coarse salt and grilled directly over hardwood charcoal until the skin chars and blisters — the mọi philosophy applied to…"
  },
  "muc-nuong-phan-thiet": {
@@ -2969,11 +2969,11 @@
   "image": "/images/recipes/muc-xao.jpg"
  },
  "muc-xao-rieng-sa-phu-yen": {
-  "title": "Mực Xào Riềng Sả Phú Yên (Phú Yên Squid Stir-Fried with Galangal and Lemongrass) Recipe",
+  "title": "Mực Xào Riềng Sả Phú Yên Recipe",
   "description": "Fresh squid stir-fried at maximum wok heat with the galangal-forward aromatic combination that defines Phú Yên's inland and highland cooking — more…"
  },
  "muc-xao-sa-ot": {
-  "title": "Mực Xào Sả Ớt (Squid Stir-Fried with Lemongrass and Chili) Recipe",
+  "title": "Mực Xào Sả Ớt Recipe",
   "description": "Fresh squid rings and tentacles stir-fried at maximum wok heat with lemongrass, garlic, and fresh chili for exactly 90 seconds — the time window between…"
  },
  "muoi-kien-vang-e-de": {
@@ -2982,7 +2982,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "muoi-la-e-tay-nguyen": {
-  "title": "Central Highlands Holy Basil Salt (Muối Lá É Tây Nguyên) Recipe",
+  "title": "Central Highlands Holy Basil Salt Recipe",
   "description": "Muối Lá É Tây Nguyên — Kon Tum's forest holy basil toasted with salt, chili, and sesame — the universal condiment of the Central Highlands table.",
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
@@ -3010,7 +3010,7 @@
   "image": "/images/recipes/my-tron.jpg"
  },
  "nam-pia-son-la": {
-  "title": "Nậm Pịa Sơn La (Black Thai Offal Stew with Digestive Bitter) Recipe",
+  "title": "Nậm Pịa Sơn La Recipe",
   "description": "Buffalo tripe, intestine, liver and stomach — simmered in a broth made bitter by pịa: the partially digested grass extract from the buffalo's upper…"
  },
  "nam-xao": {
@@ -3090,11 +3090,11 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "nem-nuong-nha-trang": {
-  "title": "Nem Nướng Nha Trang (Grilled Pork Sausage Rolls — Nha Trang Style) Recipe",
+  "title": "Nem Nướng Nha Trang (Grilled Pork Sausage Rolls) Recipe",
   "description": "Pork mince — pounded with garlic, sugar, fish sauce and baking powder until the paste is sticky, springy and cohesive enough to cling to a bamboo skewer…"
  },
  "nem-nuong-ninh-hoa": {
-  "title": "Nem Nướng Ninh Hòa (Grilled Pork Sausage — Khánh Hòa's Most Famous Wrap) Recipe",
+  "title": "Nem Nướng Ninh Hòa (Grilled Pork Sausage) Recipe",
   "description": "Ground pork — pounded with garlic, sugar, baking powder and a splash of nước mắm until the myosin extracts into a sticky, springy, bouncy paste — shaped…"
  },
  "nem-ran": {
@@ -3103,15 +3103,15 @@
   "image": "/images/recipes/nem-ran.jpg"
  },
  "nem-ran-ha-noi": {
-  "title": "Nem Rán Hà Nội (Northern Vietnamese Fried Spring Rolls) Recipe",
+  "title": "Nem Rán Hà Nội Recipe",
   "description": "Minced pork, crab meat, glass noodles, wood ear mushrooms, and taro wrapped in thin wheat spring roll wrappers and deep-fried until the exterior is…"
  },
  "nem-yen-mac": {
-  "title": "Nem Yên Mạc (Fermented Pork Roll — Ninh Bình's Guava-Leaf Nem Chua) Recipe",
+  "title": "Nem Yên Mạc (Fermented Pork Roll) Recipe",
   "description": "Ground pork — mixed with pork skin, thính (roasted rice powder), garlic and chili — wrapped tightly in banana leaves layered with LÁ ỔI (guava leaves)…"
  },
  "ngan-nuong-mac-mat": {
-  "title": "Ngan Nướng Mắc Mật — Grilled Muscovy Duck with Wild Lime Leaf Sauce Recipe",
+  "title": "Ngan Nướng Mắc Mật Recipe",
   "description": "Cairina moschata — not a duck at all, but a perching bird from a separate evolutionary lineage — grilled over longan-wood charcoal until its lean…"
  },
  "nhan-long-hung-yen": {
@@ -3120,16 +3120,16 @@
   "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=85"
  },
  "nhech-nuong-nghe-an": {
-  "title": "Nhệch Nướng (Grilled Swamp Eel Nghệ An — Cửa Lò Style) Recipe",
+  "title": "Nhệch Nướng (Grilled Swamp Eel Nghệ An) Recipe",
   "description": "Nhệch — the long, slippery, snake-like brackish-water eel of Nghệ An's estuaries — marinated in turmeric, lemongrass and galangal, wrapped in banana leaf…"
  },
  "nhum-bien-nuong-mo-hanh": {
-  "title": "Grilled Sea Urchin with Spring Onion Oil (Nhum Biển Nướng Mỡ Hành) Recipe",
+  "title": "Grilled Sea Urchin with Spring Onion Oil Recipe",
   "description": "Nhum Biển Nướng Mỡ Hành — Live sea urchin grilled in the shell, finished with sizzling spring onion oil and eaten with rice crackers.",
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "nhum-nuong-mo-hanh": {
-  "title": "Nhum Nướng Mỡ Hành (Sea Urchin Grilled with Scallion Oil and Peanuts) Recipe",
+  "title": "Nhum Nướng Mỡ Hành Recipe",
   "description": "A whole sea urchin — split open, its five tongues of golden roe still in the shell — grilled directly over charcoal with a spoonful of sizzling scallion…"
  },
  "nhut-thanh-chuong": {
@@ -3137,7 +3137,7 @@
   "description": "Fermented Jackfruit Pickle — The Anaerobic Lactic Acid Biofilm Reactor"
  },
  "nom-hoa-chuoi": {
-  "title": "Nộm Hoa Chuối (Northern Banana Blossom Salad with Chicken) Recipe",
+  "title": "Nộm Hoa Chuối Recipe",
   "description": "Banana blossom — the heavy, purple, torpedo-shaped flower of the banana tree — shredded into paper-thin slivers, soaked in lime water to stop the…"
  },
  "nom-rau-don": {
@@ -3170,7 +3170,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "nuoc-mam-phu-quoc": {
-  "title": "Nước Mắm Phú Quốc (Phú Quốc Fish Sauce — Traditional Barrel-Aged) Recipe",
+  "title": "Nước Mắm Phú Quốc (Phú Quốc Fish Sauce) Recipe",
   "description": "Cá cơm — black anchovy, caught at night under lamplight off the island's north coast — layered with sea salt in thousand-litre wooden barrels made from…"
  },
  "nuoc-mat-ong-chanh": {
@@ -3198,7 +3198,7 @@
   "image": "/images/recipes/nuoc-sam.jpg"
  },
  "nuoc-uoi-nghe-an": {
-  "title": "Nước Ươi (Swollen Forest-Seed Drink — Nghệ An's Cooling Gel) Recipe",
+  "title": "Nước Ươi (Swollen Forest-Seed Drink) Recipe",
   "description": "Hạt ươi — the small, brown, wrinkled seed of a tropical forest tree — soaked in water until it swells to 5x its dry size, splits open, and releases a…"
  },
  "oc-buou-nhoi-thit": {
@@ -3206,31 +3206,31 @@
   "description": "Stuffed Apple Snail — The Gastropod Pressure Vessel"
  },
  "oc-buou-xao-bo-toi-tay-ninh": {
-  "title": "Ốc Bươu Xào Bơ Tỏi (Butter-Garlic Apple Snails, Tây Ninh Style) Recipe",
+  "title": "Ốc Bươu Xào Bơ Tỏi (Butter-Garlic Apple Snails) Recipe",
   "description": "Giant apple snails from the Tây Ninh paddies, purged three days in chili water, trimmed of their gut sac, and stir-fried ferociously fast in foaming…"
  },
  "oc-buou-xao-sa-ot": {
-  "title": "Ốc Bươu Xào Sả Ớt (Golden Apple Snails Stir-Fried with Lemongrass and Chili) Recipe",
+  "title": "Ốc Bươu Xào Sả Ớt Recipe",
   "description": "Large freshwater golden apple snails from the rice paddies and canals of the Mekong Delta and central Vietnam stir-fried in a smoking wok with lemongrass…"
  },
  "oc-do-xao-sa-ot-phu-yen": {
-  "title": "Ốc Đỏ Xào Sả Ớt Phú Yên (Phú Yên Red Snails Stir-Fried with Lemongrass and Chili) Recipe",
+  "title": "Ốc Đỏ Xào Sả Ớt Phú Yên Recipe",
   "description": "The vivid red snails of Phú Yên's rocky intertidal zones stir-fried in a wok with the four-stalk lemongrass paste and chili-salt that defines the…"
  },
  "oc-dua-nuong-muoi-ot": {
-  "title": "Ốc Dừa Nướng Muối Ớt (Giant Baler Shell Snail Grilled with Chili Salt) Recipe",
+  "title": "Ốc Dừa Nướng Muối Ớt Recipe",
   "description": "The largest edible snail on the Vietnamese coast — ốc dừa, the giant baler shell, with a shell the size of a human head and flesh that feeds four people…"
  },
  "oc-giac-hap-sa": {
-  "title": "Ốc Giác Hấp Sả (Turban Snails Steamed with Lemongrass) Recipe",
+  "title": "Ốc Giác Hấp Sả Recipe",
   "description": "Large turban snails from the rocky coastal waters of central Vietnam steamed over lemongrass, ginger, and beer until the shells turn iridescent and the…"
  },
  "oc-huong-hap-mam-nhi": {
-  "title": "Ốc Hương Hấp Mắm Nhĩ Phú Yên (Phú Yên Fragrant Snails Steamed with Premium Fish Sauce) Recipe",
+  "title": "Ốc Hương Hấp Mắm Nhĩ Phú Yên Recipe",
   "description": "The sweet fragrant snails of the Phú Yên coast steamed over beer and lemongrass until the shells turn coral-orange and the flesh inside is silky and…"
  },
  "oc-huong-khanh-hoa": {
-  "title": "Ốc Hương Khánh Hòa (Fragrant Sea Snails — Lemongrass-Steamed Whelks) Recipe",
+  "title": "Ốc Hương Khánh Hòa (Fragrant Sea Snails) Recipe",
   "description": "Ốc hương — \"fragrant snails,\" the Vietnamese coast's most prized gastropod — steamed alive on a bed of lemongrass and ginger until the spiralled shells…"
  },
  "oc-huong-sot-pho-mai": {
@@ -3243,15 +3243,15 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200"
  },
  "oc-hut-da-nang": {
-  "title": "Ốc Hút Đà Nẵng — Đà Nẵng Sucking Snails in Lemongrass Chili Sauce Recipe",
+  "title": "Ốc Hút Đà Nẵng Recipe",
   "description": "River snails stir-fried in a lemongrass-chili-coconut sauce so viscous and aromatic that the only extraction method is negative-pressure oral suction…"
  },
  "oc-lac-hap-la-gung": {
-  "title": "Ốc Lác Hấp Lá Gừng (Field Snails Steamed in Ginger Leaf) Recipe",
+  "title": "Ốc Lác Hấp Lá Gừng Recipe",
   "description": "Fat apple snails from the flooded fields, starved for two days on chili water until they purge themselves clean, then packed into a pot with young ginger…"
  },
  "oc-len-xao-dua": {
-  "title": "Ốc Len Xào Dừa (Mud Creeper Snails Stir-Fried with Coconut Milk) Recipe",
+  "title": "Ốc Len Xào Dừa Recipe",
   "description": "Small mud creeper snails from the mangrove waterways of Cần Giờ and Cà Mau stir-fried with lemongrass and ginger then finished with fresh coconut milk…"
  },
  "oc-mo-xao-bo-toi": {
@@ -3259,40 +3259,40 @@
   "description": "Cipangopaludina lecithoides — freshwater apple snails whose operculum-sealed shell creates a PRESSURE COOKER effect during stir-frying: the trapped steam…"
  },
  "oc-mo-xao-me": {
-  "title": "Ốc Mỡ Xào Me (Periwinkle Snails Stir-Fried with Tamarind) Recipe",
+  "title": "Ốc Mỡ Xào Me Recipe",
   "description": "Small periwinkle snails stir-fried at high heat with a tamarind sauce of palm sugar and fish sauce until the sweet-sour glaze coats every shell and pools…"
  },
  "oc-nhay-nuong-than": {
-  "title": "Ốc Nhảy Nướng Than Phú Yên (Phú Yên Grilled Jumping Snails) Recipe",
+  "title": "Ốc Nhảy Nướng Than Phú Yên Recipe",
   "description": "The jumping snails of Phú Yên's rocky coast — named for the way they leap using their sharp operculum when disturbed — grilled directly on hardwood…"
  },
  "oc-nui-ninh-binh": {
-  "title": "Ốc Núi Ninh Bình (Limestone-Mountain Snails — The Karst's Tiny Herbivores) Recipe",
+  "title": "Ốc Núi Ninh Bình (Limestone-Mountain Snails) Recipe",
   "description": "Small, spiral-shelled land snails — gathered by hand from the limestone cliffs and crevices of the Tràng An karst, where they feed on the same…"
  },
  "oc-ong-nuong-tieu-xanh": {
-  "title": "Grilled Razor Clams with Green Pepper (Ốc Ống Nướng Tiêu Xanh) Recipe",
+  "title": "Grilled Razor Clams with Green Pepper Recipe",
   "description": "Ốc Ống Nướng Tiêu Xanh — Live razor clams grilled in the shell with fresh green peppercorns, butter, and lemongrass.",
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "oc-vu-hap-sa": {
-  "title": "Ốc Vú Hấp Sả Phú Yên (Phú Yên Top Snails Steamed with Lemongrass) Recipe",
+  "title": "Ốc Vú Hấp Sả Phú Yên Recipe",
   "description": "The conical top snails of Phú Yên's offshore islands — named for their shape — steamed over lemongrass and beer until the flesh inside is firm and…"
  },
  "oc-vu-nang-nuong-tieu": {
-  "title": "Ốc Vú Nàng Nướng Tiêu Xanh (Grilled Nipple Snails with Fresh Green Peppercorns) Recipe",
+  "title": "Ốc Vú Nàng Nướng Tiêu Xanh Recipe",
   "description": "A limpet-like marine snail found on the rocks of Phú Quốc's southern coast, grilled in its own conical shell over charcoal with a knob of butter, a…"
  },
  "oc-xao-hai-phong": {
-  "title": "Ốc Xào Hải Phòng (Hải Phòng Stir-Fried Sea Snails — The Harbour City's Night-Market Shells) Recipe",
+  "title": "Ốc Xào Hải Phòng (Hải Phòng Stir-Fried Sea Snails) Recipe",
   "description": "Sea snails — ốc móng tay (razor clams), ốc hương (babylonia), ốc mỡ (moon snails) — wok-fired at extreme heat with lemongrass, chili, Thai basil, and a…"
  },
  "pa-pinh-top": {
-  "title": "Pa Pỉnh Tộp (Folded Grilled Carp Stuffed with Herbs — Điện Biên) Recipe",
+  "title": "Pa Pỉnh Tộp (Folded Grilled Carp Stuffed with Herbs) Recipe",
   "description": "A whole freshwater carp — split along the back, butterflied flat, stuffed with a paste of lemongrass, galangal, mắc khén, ginger and dill, then folded…"
  },
  "pate-gan": {
-  "title": "Pâté Gan (Vietnamese Liver Pâté — The Bánh Mì's Secret Layer) Recipe",
+  "title": "Pâté Gan (Vietnamese Liver Pâté) Recipe",
   "description": "Pork liver — blended smooth with pork fat, garlic, shallot, five-spice powder and fish sauce — packed into a loaf tin lined with pork fat-back, steamed in…"
  },
  "pha-lau": {
@@ -3314,7 +3314,7 @@
   "description": "A 7-hour bone broth descended from French pot-au-feu and Chinese star anise, where collagen hydrolysis kinetics, charred-aromatic pyrolysis, and…"
  },
  "pho-chua-ha-giang": {
-  "title": "Phở Chua Hà Giang (Sour Mixed Phở — Hà Giang's Cold Noodle Salad) Recipe",
+  "title": "Phở Chua Hà Giang (Sour Mixed Phở) Recipe",
   "description": "Phở noodles — the same flat rice noodle Hà Nội's phở bò swims in — but here served COLD, DRY, TOSSED (not in broth), with roast duck, char siu pork, fried…"
  },
  "pho-chua-lang-son": {
@@ -3322,7 +3322,7 @@
   "description": "Room-temperature rice noodles tossed in a sour-sweet-savory dressing with roast pork, liver pâté, duck egg, and peanuts — a Tày-Nùng border dish that…"
  },
  "pho-cuon-bac-ninh": {
-  "title": "Phở Cuốn (Fresh Phở Sheets Rolled Around Stir-Fried Beef and Herbs) Recipe",
+  "title": "Phở Cuốn Recipe",
   "description": "The same rice-flour sheet that becomes phở noodles when cut into strips, here left whole and used as a wrapper — rolled around flash-seared beef, lettuce…"
  },
  "pho-duoi-bo": {
@@ -3340,7 +3340,7 @@
   "image": "/images/recipes/pho-xao-bo.jpg"
  },
  "pho-xao-thit-heo": {
-  "title": "Stir-fried Rice Noodles with Pork (Banh Pho Xao Thit Heo) Recipe",
+  "title": "Stir-fried Rice Noodles with Pork Recipe",
   "description": "Soft rice noodles stir-fried with pork, garlic, and soy-based sauce — smoky, savory, and comforting."
  },
  "phu-yen-chives-noodle-soup": {
@@ -3349,11 +3349,11 @@
   "image": "/images/recipes/banh-canh-he.jpg"
  },
  "ragu-viet-nam": {
-  "title": "Ragu Việt Nam (Vietnamese Ragout — Coconut Curry Stew with Baguette) Recipe",
+  "title": "Ragu Việt Nam (Vietnamese Ragout) Recipe",
   "description": "Chicken or beef — browned, then simmered in coconut milk with curry powder, potatoes, carrots and lemongrass until the sauce turns golden-orange, thick…"
  },
  "ram-banh-muot": {
-  "title": "Ram Bánh Mướt (Crisp Spring Rolls Wrapped in Steamed Rice Sheets) Recipe",
+  "title": "Ram Bánh Mướt Recipe",
   "description": "A shattering hot fried roll, still spitting oil, laid into a cold silk-soft steamed rice sheet and wrapped — crunch inside softness, hot inside cool. The…"
  },
  "ram-bap-quang-binh": {
@@ -3361,11 +3361,11 @@
   "description": "Quảng Bình Cabbage Spring Rolls — The Vegetable That Won the Filling War"
  },
  "ram-cuon-cai": {
-  "title": "Ram Cuốn Cải (Huế Crispy Spring Rolls Wrapped in Mustard Greens) Recipe",
+  "title": "Ram Cuốn Cải Recipe",
   "description": "Tiny, finger-length spring rolls of pork, shrimp, glass noodle and wood ear — fried to a shattering, golden, bubble-crusted crispness in rice paper — then…"
  },
  "ran-ho-dat-nau-chao": {
-  "title": "Rắn Hổ Đất Nấu Cháo Đậu Xanh (Cobra Congee with Mung Bean) Recipe",
+  "title": "Rắn Hổ Đất Nấu Cháo Đậu Xanh Recipe",
   "description": "Rice-field cobra — skinned, deboned, the flesh simmered until it falls into soft, white, surprisingly clean-tasting shreds — cooked into a thick mung-bean…"
  },
  "rau-ma-dau-xanh-nuoc-dua": {
@@ -3373,7 +3373,7 @@
   "description": "Refreshing Vietnamese herbal drink made with pennywort, mung beans, and coconut milk."
  },
  "rau-muong-xao-toi": {
-  "title": "Stir-Fried Water Spinach with Garlic (Rau Muống Xào Tỏi) Recipe",
+  "title": "Stir-Fried Water Spinach with Garlic Recipe",
   "description": "Rau Muống Xào Tỏi — water spinach flashed in a screaming wok with smashed garlic and a splash of fish sauce. Three ingredients, ten minutes, national icon.",
   "image": "/images/recipes/rau-muong-xao-toi.jpg"
  },
@@ -3382,7 +3382,7 @@
   "description": "Freshwater moss — the dark-green, silky, mineral-rich filamentous algae that grows on river stones in Hà Giang's fast-flowing mountain streams — cleaned…"
  },
  "rong-bien-xao-toi-ot": {
-  "title": "Rong Biển Xào Tỏi Ớt (Seaweed Stir-Fried with Garlic and Chili) Recipe",
+  "title": "Rong Biển Xào Tỏi Ớt Recipe",
   "description": "Fresh or rehydrated seaweed stir-fried at high heat with garlic, chili, and fish sauce until the seaweed glistens and the garlic caramelizes onto its…"
  },
  "ruoc-tom-nghe-an": {
@@ -3400,7 +3400,7 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "ruou-can-tay-nguyen": {
-  "title": "Rượu Cần Tây Nguyên (Bamboo-Straw Rice Wine of the Central Highlands) Recipe",
+  "title": "Rượu Cần Tây Nguyên Recipe",
   "description": "Glutinous rice — steamed, mixed with a forest-yeast starter, packed into a ceramic jar and fermented for weeks — then drunk communally through long bamboo…"
  },
  "ruou-ghe-jrai": {
@@ -3409,11 +3409,11 @@
   "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"
  },
  "ruou-kim-son": {
-  "title": "Rượu Kim Sơn (Kim Sơn Rice Wine — The Coastal District's Salt-Air Spirit) Recipe",
+  "title": "Rượu Kim Sơn (Kim Sơn Rice Wine) Recipe",
   "description": "Glutinous rice — steamed, inoculated with men thuốc bắc (a medicinal-herb yeast starter unique to Kim Sơn), fermented for 7-10 days, and distilled over a…"
  },
  "ruou-lang-van": {
-  "title": "Rượu Làng Vân (Village Rice Wine — Vĩnh Phúc's Legendary Distillate) Recipe",
+  "title": "Rượu Làng Vân (Village Rice Wine) Recipe",
   "description": "Sticky rice inoculated with men lá (wild-yeast starter from forest leaves), fermented 7-10 days, pot-distilled to a clear 40-45% ABV spirit carrying the…"
  },
  "ruou-mang-cau-tay-ninh": {
@@ -3421,7 +3421,7 @@
   "description": "Ripe soursop from the orchards at the foot of Núi Bà Đen, layered with sugar in a glass jar and left to ferment on its own wild yeasts for three weeks…"
  },
  "ruou-ngo-ha-giang": {
-  "title": "Rượu Ngô Hà Giang (Highland Corn Wine — The Karst Plateau's Distillate) Recipe",
+  "title": "Rượu Ngô Hà Giang (Highland Corn Wine) Recipe",
   "description": "Corn — the Đồng Văn karst's only grain — steamed, mixed with men lá (wild-forest yeast starter), fermented for 7-10 days, and distilled over a wood fire…"
  },
  "ruou-sim-phu-quoc": {
@@ -3429,7 +3429,7 @@
   "description": "The purple-black berries of the wild sim tree — Rhodomyrtus tomentosa, the rose myrtle that blankets Phú Quốc's hillsides — macerated in rice wine with…"
  },
  "sa-sung-rang-muoi": {
-  "title": "Sá Sùng Rang Muối (Quảng Ninh Salt-Roasted Peanut Worm) Recipe",
+  "title": "Sá Sùng Rang Muối Recipe",
   "description": "Sipunculid crossed-helical collagen at magic angle 54.7° creates biphasic stiffening→softening transition with ideal crispy-chewy window at 65-70°C…"
  },
  "sam-bo-luong": {
@@ -3457,7 +3457,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "so-huyet-nuong-mo-hanh": {
-  "title": "Grilled Blood Clams with Spring Onion Oil (Sò Huyết Nướng Mỡ Hành) Recipe",
+  "title": "Grilled Blood Clams with Spring Onion Oil Recipe",
   "description": "Live blood cockles placed directly on charcoal until the shells open and the briny, iron-rich flesh inside is barely cooked — finished with a spoonful of…"
  },
  "steamed-pork-quail-egg-buns": {
@@ -3491,17 +3491,17 @@
   "image": "/images/recipes/suon-nuong-sa.jpg"
  },
  "suon-rim-trung-cut": {
-  "title": "Braised Pork Ribs with Quail Eggs (Suon Rim Trung Cut) Recipe",
+  "title": "Braised Pork Ribs with Quail Eggs Recipe",
   "description": "Tender pork ribs braised in a savory-sweet caramel sauce with soft quail eggs — rich, glossy, and comforting.",
   "image": "/images/recipes/suon-rim-trung-cut.jpg"
  },
  "suon-sot-chua-ngot": {
-  "title": "Sườn Sốt Chua Ngọt (Vietnamese Sweet and Sour Pork Ribs) Recipe",
+  "title": "Sườn Sốt Chua Ngọt Recipe",
   "description": "Pork spare ribs fried until golden then tossed in a Vietnamese sweet and sour sauce of pineapple, tomato, rice vinegar, and fish sauce — lighter and…",
   "image": "/images/recipes/suon-sot-chua-ngot.jpg"
  },
  "suong-sa-hat-luu": {
-  "title": "Sương Sa Hạt Lựu (Grass Jelly & Tapioca Pearl Dessert) Recipe",
+  "title": "Sương Sa Hạt Lựu Recipe",
   "description": "Mesona chinensis alkaline-ionized polysaccharide gel meets tapioca starch granule-to-gem phase transition (30-50× swelling) — water chestnut cores with…"
  },
  "sup-ga-nam": {
@@ -3526,7 +3526,7 @@
   "description": "Thinly sliced goat meat cured in fresh lime juice and fish sauce until the surface firms and turns from raw pink to pale — tossed with Vietnamese…"
  },
  "tep-rang-la-chanh": {
-  "title": "Tép Rang Lá Chanh (Crispy Fried Paddy Shrimp with Kaffir Lime Leaf) Recipe",
+  "title": "Tép Rang Lá Chanh Recipe",
   "description": "Tiny freshwater shrimp — thumbnail-sized, translucent, caught by the scoopful from the paddy's irrigation canals — tossed in a hot wok with sliced kaffir…"
  },
  "thang-co": {
@@ -3534,11 +3534,11 @@
   "description": "Every organ of the horse simmered in one cauldron with twelve highland spices — a Hmong communal feast where nothing is wasted, the pot never empties, and…"
  },
  "thang-co-ha-giang": {
-  "title": "Thắng Cố (H’Mông Organ Hotpot — Hà Giang’s Market-Day Cauldron) Recipe",
+  "title": "Thắng Cố (H’Mông Organ Hotpot) Recipe",
   "description": "A massive cauldron — set on a wood fire at the highland market’s centre — filled with horse meat, horse organs (heart, liver, lung, intestine, stomach)…"
  },
  "thit-bo-xao-bap-cai-ca-rot": {
-  "title": "Beef Stir-fry with Cabbage and Carrots (Bo Xao Bap Cai Ca Rot) Recipe",
+  "title": "Beef Stir-fry with Cabbage and Carrots Recipe",
   "description": "Quick, colorful stir-fry with tender beef, crunchy cabbage, and sweet carrots — simple Vietnamese home cooking.",
   "image": "/images/recipes/thit-bo-xao-bap-cai-ca-rot.jpg"
  },
@@ -3547,11 +3547,11 @@
   "description": "Thịt chiên nước mắm — vàng giòn, bóng mượt, mặn ngọt đậm đà."
  },
  "thit-de-ninh-binh": {
-  "title": "Thịt Dê Núi Đá Ninh Bình (Stone-Mountain Goat — Five Preparations from One Animal) Recipe",
+  "title": "Thịt Dê Núi Đá Ninh Bình (Stone-Mountain Goat) Recipe",
   "description": "One goat from the Tràng An karst — served FIVE WAYS on the same table: dê tái chanh (lime-cured raw), dê nướng than (charcoal-grilled), dê hấp (steamed…"
  },
  "thit-heo-ngam-mam-nhi": {
-  "title": "Thịt Heo Ngâm Mắm Nhĩ (Pork Belly Cured in Premium Fish Sauce) Recipe",
+  "title": "Thịt Heo Ngâm Mắm Nhĩ Recipe",
   "description": "Thin slices of pork belly cured for 3 days in mắm nhĩ — the first-press premium fish sauce of Phú Yên and Bình Định — with garlic, chili, and sugar until…"
  },
  "thit-hun-khoi-xo-dang": {
@@ -3570,11 +3570,11 @@
   "image": "/images/recipes/thit-kho-tau.jpg"
  },
  "thit-kho-tram-den": {
-  "title": "Thịt Kho Trám Đen (Pork Belly Braised with Black Canarium Olives) Recipe",
+  "title": "Thịt Kho Trám Đen Recipe",
   "description": "Pork belly — cubed, caramelised, simmered low — braised with trám đen, the black olive-like fruit of the Canarium tramdenum tree that grows in the…"
  },
  "thit-lon-cap-nach": {
-  "title": "Thịt Lợn Cắp Nách (Armpit Pig — The Black Pig of Bắc Hà Market) Recipe",
+  "title": "Thịt Lợn Cắp Nách (Armpit Pig) Recipe",
   "description": "The highland's smallest pig — a black-skinned, bristle-coated, free-range miniature breed so small the farmer carries it to market under one arm (cắp nách…"
  },
  "thit-lon-gia-cay": {
@@ -3607,11 +3607,11 @@
   "image": "/images/recipes/thit-rim-tom.jpg"
  },
  "thit-trau-gac-bep": {
-  "title": "Thịt Trâu Gác Bếp (Smoke-Dried Buffalo Meat — The Highland's Kitchen-Fire Jerky) Recipe",
+  "title": "Thịt Trâu Gác Bếp (Smoke-Dried Buffalo Meat) Recipe",
   "description": "Water buffalo meat — marinated in salt, mắc khén (Sichuan pepper), ginger and chili — hung from the bamboo rack above the H'Mông kitchen's open hearth and…"
  },
  "thit-trau-say-son-la": {
-  "title": "Thịt Trâu Sấy Gác Bếp Kiểu Sơn La (Sơn La Black Thai Smoke-Dried Buffalo) Recipe",
+  "title": "Thịt Trâu Sấy Gác Bếp Kiểu Sơn La Recipe",
   "description": "The Black Thai's version of the highland's smoked buffalo — sliced thinner, marinated wetter, hung closer to the fire, and finished in half the time of…"
  },
  "tiet-canh": {
@@ -3619,7 +3619,7 @@
   "description": "Fresh duck blood, mixed with fish sauce to prevent coagulation, poured over cooked duck offal and topped with crushed peanuts, herbs and mint — and…"
  },
  "tieu-phu-quoc": {
-  "title": "Tiêu Phú Quốc (Phú Quốc Peppercorn — Green, Red and Black, Three Ways) Recipe",
+  "title": "Tiêu Phú Quốc (Phú Quốc Peppercorn) Recipe",
   "description": "The same berry from the same vine, harvested at three different stages of ripeness and processed three different ways to produce three different spices…"
  },
  "toi-ly-son-ngam-mam": {
@@ -3628,7 +3628,7 @@
   "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"
  },
  "tom-cang-xanh-nuong-muoi-ot": {
-  "title": "Tôm Càng Xanh Nướng Muối Ớt (Mekong Giant Freshwater Prawn Grilled with Chili Salt) Recipe",
+  "title": "Tôm Càng Xanh Nướng Muối Ớt Recipe",
   "description": "The giant freshwater prawns of the Mekong Delta — longer than a hand, with claws the size of a finger — split, coated in chili-salt paste, and grilled…"
  },
  "tom-chien-bot": {
@@ -3636,11 +3636,11 @@
   "description": "Whole shrimp in a light, shatteringly crisp batter of rice flour, tapioca starch and cold sparkling water — fried once at 170°C to cook the shrimp…"
  },
  "tom-dam-vac": {
-  "title": "Tôm Đầm Vạc Hấp Sả (Lemongrass-Steamed Lagoon Shrimp — Vĩnh Yên) Recipe",
+  "title": "Tôm Đầm Vạc Hấp Sả (Lemongrass-Steamed Lagoon Shrimp) Recipe",
   "description": "Freshwater shrimp from Đầm Vạc — the 250-hectare lagoon in the centre of Vĩnh Yên city — steamed on a bed of bruised lemongrass until the shells turn…"
  },
  "tom-dat-kho-to": {
-  "title": "Tôm Đất Kho Tộ (Mekong Field Shrimp Braised in Clay Pot) Recipe",
+  "title": "Tôm Đất Kho Tộ Recipe",
   "description": "Small freshwater field shrimp braised in a clay pot with young coconut water, palm sugar, fish sauce, and garlic until the sauce reduces to a dark…"
  },
  "tom-hap-bia": {
@@ -3654,15 +3654,15 @@
   "image": "/images/recipes/tom-hap-nuoc-dua.jpg"
  },
  "tom-hum-nuong-bo-toi": {
-  "title": "Tôm Hùm Nướng Bơ Tỏi (Phú Yên Grilled Lobster with Garlic Butter) Recipe",
+  "title": "Tôm Hùm Nướng Bơ Tỏi Recipe",
   "description": "Live spiny lobster from the waters off Hòn Yến island, halved and grilled over charcoal with a compound butter of garlic, lemongrass, and kaffir lime leaf…"
  },
  "tom-hum-nuong-pho-mai": {
-  "title": "Tôm Hùm Nướng Phô Mai (Lobster Grilled with Cheese and Garlic Butter) Recipe",
+  "title": "Tôm Hùm Nướng Phô Mai Recipe",
   "description": "A whole spiny lobster — split lengthwise, the exposed flesh topped with garlic butter, a blanket of grated mozzarella and a crack of black pepper…"
  },
  "tom-huu-song-dam": {
-  "title": "Tôm Hữu Sông Đầm — Freshwater Prawns Braised in Clay Pot Recipe",
+  "title": "Tôm Hữu Sông Đầm Recipe",
   "description": "A dish built on the THERMAL ASYMMETRY of clay: clay pots conduct heat 25-50× SLOWER than metal (thermal conductivity 0.5-1.0 W/m·K vs cast iron's 50…"
  },
  "tom-kho-cu-kieu": {
@@ -3670,7 +3670,7 @@
   "description": "Dried shrimp and pickled Chinese shallots (củ kiệu) cured together in a sweet-sour-savory brine until the shrimp soften and the kiệu turns translucent…"
  },
  "tom-nuong-muoi-ot": {
-  "title": "Tôm Nướng Muối Ớt (Charcoal-Grilled Shrimp with Chili Salt) Recipe",
+  "title": "Tôm Nướng Muối Ớt Recipe",
   "description": "Large whole shrimp coated in a paste of salt, chili, lemongrass, and garlic then grilled over charcoal until the shells char and the seasoning caramelizes…",
   "image": "/images/recipes/tom-nuong-muoi-ot.jpg"
  },
@@ -3699,11 +3699,11 @@
   "image": "/images/recipes/tom-sot-me.jpg"
  },
  "tom-su-nuong-muoi-ot-song-cau": {
-  "title": "Tôm Sú Nướng Muối Ớt Sông Cầu (Sông Cầu Black Tiger Prawns Grilled with Chili Salt) Recipe",
+  "title": "Tôm Sú Nướng Muối Ớt Sông Cầu Recipe",
   "description": "Large black tiger prawns from the Sông Cầu lagoon coated in a chili-salt paste and grilled over hardwood charcoal until the shells char and the paste…"
  },
  "tom-tich-hap-sa": {
-  "title": "Tôm Tích Hấp Sả (Steamed Mantis Shrimp with Lemongrass) Recipe",
+  "title": "Tôm Tích Hấp Sả Recipe",
   "description": "Live mantis shrimp steamed over a fragrant bath of lemongrass, ginger, and beer until the shells turn from grey-green to brilliant orange and the sweet…"
  },
  "tra-chanh-gia-tay": {
@@ -3760,7 +3760,7 @@
   "description": "Eggs beaten with fresh garlic chives and a small amount of fish sauce, fried in a generous amount of oil over high heat until the edges blister and crisp…"
  },
  "trung-chien-mam-nhi-la-e": {
-  "title": "Trứng Chiên Mắm Nhĩ Lá É Phú Yên (Phú Yên Fried Egg with Litsea Fish Sauce) Recipe",
+  "title": "Trứng Chiên Mắm Nhĩ Lá É Phú Yên Recipe",
   "description": "Eggs beaten with mắm nhĩ and fried in generous oil until the edges blister into crispy lacework — served not with plain nước chấm but with a mắm nhĩ sauce…"
  },
  "trung-chien-thit": {
@@ -3769,16 +3769,16 @@
   "image": "/images/recipes/trung-chien-thit.jpg"
  },
  "trung-cuon-muc-tuoi-phu-yen": {
-  "title": "Trứng Cuộn Mực Tươi Phú Yên (Phú Yên Fresh Squid Egg Roll) Recipe",
+  "title": "Trứng Cuộn Mực Tươi Phú Yên Recipe",
   "description": "A thin egg sheet rolled around a filling of fresh squid stir-fried with lemongrass, chili, and mắm nhĩ — the Phú Yên egg roll where the squid filling is…"
  },
  "trung-cut-sot-chua-ngot": {
-  "title": "Trứng Cút Sốt Chua Ngọt (Quail Eggs in Sweet and Sour Sauce) Recipe",
+  "title": "Trứng Cút Sốt Chua Ngọt Recipe",
   "description": "Hard-boiled quail eggs fried until golden then tossed in a Vietnamese sweet and sour sauce of tomato, pineapple, and fish sauce — a dish that manages to…",
   "image": "/images/recipes/trung-cut-sot-chua-ngot.jpg"
  },
  "trung-ga-chung-cach-thuy": {
-  "title": "Trứng Gà Chưng Cách Thủy (Vietnamese Double-Boiled Steamed Egg) Recipe",
+  "title": "Trứng Gà Chưng Cách Thủy Recipe",
   "description": "Eggs — beaten with a measured amount of warm water, fish sauce and a whisper of scallion — steamed in a bowl over gently simmering water until the mixture…"
  },
  "trung-hap-thit-bam": {
@@ -3786,11 +3786,11 @@
   "description": "Eggs beaten with minced pork, wood ear mushrooms, glass noodles, and spring onion then steamed until silky and just set — the northern Vietnamese family…"
  },
  "trung-hap-tom-song-cau": {
-  "title": "Trứng Hấp Tôm Sông Cầu Phú Yên (Phú Yên Steamed Egg Custard with Sông Cầu Shrimp) Recipe",
+  "title": "Trứng Hấp Tôm Sông Cầu Phú Yên Recipe",
   "description": "Eggs beaten with mắm nhĩ, light stock, and microplane-grated ginger poured over fresh Sông Cầu shrimp in a ceramic bowl and steamed at gentle heat until…"
  },
  "trung-kho-ca-thu-mot-nang": {
-  "title": "Trứng Kho Cá Thu Một Nắng Phú Yên (Braised Eggs with One-Sun Dried Mackerel) Recipe",
+  "title": "Trứng Kho Cá Thu Một Nắng Phú Yên Recipe",
   "description": "Hard-boiled eggs and pieces of one-sun dried Spanish mackerel braised together in dark caramel, mắm nhĩ, galangal, and lemongrass until both absorb the…"
  },
  "trung-lon": {
@@ -3803,7 +3803,7 @@
   "description": "Duck eggs submerged in a saturated salt brine for 30 days until the whites become firm and intensely salty and the yolks transform into dense, oily…"
  },
  "trung-vit-lon-nuong-than": {
-  "title": "Trứng Vịt Lộn Nướng Than Phú Yên (Charcoal-Grilled Balut with Lá É Salt) Recipe",
+  "title": "Trứng Vịt Lộn Nướng Than Phú Yên Recipe",
   "description": "Balut — fertilized duck eggs at 16-18 days — grilled directly on hardwood charcoal until the shell chars and the contents inside cook from the conducted…"
  },
  "tung-lo-mo": {
@@ -3812,7 +3812,7 @@
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
  "tuong-ban": {
-  "title": "Tương Bần (Fermented Soybean Paste of the Red River Delta) Recipe",
+  "title": "Tương Bần Recipe",
   "description": "Soybeans boiled, inoculated with wild mould on rice straw, fermented in the sun for three months in stoneware jars until they collapse into a thick…"
  },
  "tuong-nam-dan": {
@@ -3820,7 +3820,7 @@
   "description": "Fermented Soybean & Rice Paste — The Dual-Substrate Koji Proteolysis Engine"
  },
  "va-tron-hue": {
-  "title": "Vả Trộn (Huế Fig Salad with Shrimp and Pork on Sesame Crackers) Recipe",
+  "title": "Vả Trộn Recipe",
   "description": "The pale green figs that grow in every Huế garden, boiled until their astringency surrenders, squeezed dry and crushed by hand, then tossed warm with…"
  },
  "vegetarian-pho": {
@@ -3837,7 +3837,7 @@
   "description": "A dialogue between Italian tradition and Saigon street coffee — mascarpone meets cà phê sữa đá."
  },
  "vit-bau-minh-huong-om-mang-chua": {
-  "title": "Vịt Bầu Minh Hương Om Măng Chua (Stream Duck Braised with Fermented Sour Bamboo) Recipe",
+  "title": "Vịt Bầu Minh Hương Om Măng Chua Recipe",
   "description": "The barrel-chested duck of the Minh Hương streams — firm, fragrant, famously un-greasy — browned in its own fat and braised with lacto-fermented bamboo…"
  },
  "vit-hap-chao": {
@@ -3850,7 +3850,7 @@
   "description": "Duck pieces caramelized in dark sugar then braised with a generous amount of old ginger, galangal, and fish sauce until the sauce reduces to a thick…"
  },
  "vit-nuong-muoi-ot-phu-yen": {
-  "title": "Vịt Nướng Muối Ớt Phú Yên (Phú Yên Duck Grilled with Chili Salt) Recipe",
+  "title": "Vịt Nướng Muối Ớt Phú Yên Recipe",
   "description": "Duck Marylands coated in a four-stalk lemongrass and chili-salt paste then grilled over charcoal until the skin renders crispy and the paste caramelizes…"
  },
  "vit-om-sen-thanh-hoa": {
@@ -3911,19 +3911,19 @@
   "image": "/images/recipes/xoi-man.jpg"
  },
  "xoi-man-sua-dau-nanh": {
-  "title": "Xôi Mặn + Sữa Đậu Nành Nóng (Savoury Sticky Rice with Hot Soy Milk) Recipe",
+  "title": "Xôi Mặn + Sữa Đậu Nành Nóng Recipe",
   "description": "A fist of glutinous rice — steamed with turmeric, topped with a fried egg, a scoop of pork floss, a drizzle of scallion oil and a spoonful of fried…"
  },
  "xoi-ngu-sac": {
-  "title": "Xôi Ngũ Sắc (Five-Colour Sticky Rice of the Northwestern Highlands) Recipe",
+  "title": "Xôi Ngũ Sắc Recipe",
   "description": "Glutinous rice dyed five colours — red, yellow, green, purple and white — using forest-plant extracts, steamed in separate batches and moulded into a…"
  },
  "xoi-ngu-sac-ha-giang": {
-  "title": "Xôi Ngũ Sắc Hà Giang (Five-Colour Sticky Rice — The Cosmos on a Plate) Recipe",
+  "title": "Xôi Ngũ Sắc Hà Giang (Five-Colour Sticky Rice) Recipe",
   "description": "Glutinous rice — soaked in FIVE plant-derived dyes (red from gấc fruit, yellow from turmeric, purple from lá cẩm, green from lá dứa, and the natural WHITE…"
  },
  "xoi-phong-soc-trang": {
-  "title": "Xôi Phồng Sóc Trăng (Puffed Fried Sticky Rice — Khmer Festival Disc) Recipe",
+  "title": "Xôi Phồng Sóc Trăng (Puffed Fried Sticky Rice) Recipe",
   "description": "Cooked sticky rice — pressed into flat discs, dried overnight, then deep-fried in hot oil until each disc INFLATES like a balloon, puffing from a flat…"
  },
  "xoi-tram": {
@@ -3940,7 +3940,7 @@
   "description": "Sweet coconut sticky rice with ripe mango — Thailand and Vietnam meet in a bowl."
  },
  "xuc-xich-toi": {
-  "title": "Xúc Xích Tỏi (Vietnamese Garlic Sausage — Saucisson à l'Ail Meets the Wok) Recipe",
+  "title": "Xúc Xích Tỏi (Vietnamese Garlic Sausage) Recipe",
   "description": "Pork — coarsely ground, mixed with a staggering amount of garlic, seasoned with fish sauce and white pepper instead of the French sel rose and…"
  }
 }

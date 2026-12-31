@@ -1,12 +1,15 @@
 import type { Metadata } from 'next';
 import SEO from '@/data/recipe-seo.generated.json';
+import OVERRIDES from '@/data/canonical-overrides.json';
+
+const CANONICAL = OVERRIDES as Record<string, string>;
 
 type Entry = { title: string; description: string; image?: string };
 
 /** Per-recipe <title>, description, canonical and social image. Data: scripts/gen-recipe-seo.mjs */
 export function recipeMetadata(slug: string): Metadata {
     const r = (SEO as Record<string, Entry>)[slug];
-    const url = `/recipes/${slug}`;
+    const url = `/recipes/${CANONICAL[slug] && slug !== '_note' ? CANONICAL[slug] : slug}`;
     if (!r) return { alternates: { canonical: url } };
 
     const images = r.image ? [{ url: r.image, alt: r.title }] : undefined;

@@ -2,6 +2,10 @@ import { MetadataRoute } from 'next'
 import fs from 'fs'
 import path from 'path'
 import { CATEGORY_MAP } from './categories/_data/categoryMap'
+import OVERRIDES from '@/data/canonical-overrides.json'
+
+// URLs whose canonical points elsewhere are left out (a sitemap should list canonical URLs only)
+const NOT_CANONICAL = new Set([...Object.keys(OVERRIDES), 'bun-bo-hue', 'goi-cuon'])
 
 const BASE_URL = 'https://flavor-nest-vietnam.vercel.app'
 
@@ -21,16 +25,15 @@ function pagesIn(section: string): string[] {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const now = new Date()
+    // no lastModified: a build date on every URL is not a real change date and Google ignores it
     const entry = (url: string, priority: number, changeFrequency: 'weekly' | 'monthly' | 'yearly' = 'monthly') => ({
         url: `${BASE_URL}${url}`,
-        lastModified: now,
         changeFrequency,
         priority,
     })
 
     const listingPages = ['desserts', 'drinks', 'north', 'central', 'south', 'street-food', 'breakfast', 'main-dishes']
-    const recipeFolders = pagesIn('recipes')
+    const recipeFolders = pagesIn('recipes').filter(s => !NOT_CANONICAL.has(s))
 
     return [
         // Main pages

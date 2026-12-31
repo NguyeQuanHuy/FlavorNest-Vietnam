@@ -41,6 +41,7 @@ const seo = {}
 const missingHero = []
 // facets for the /recipes filters: total minutes and "supermarket-friendly"
 const facets = {}
+const usedTitles = new Set()
 const HARD = /(mắm tôm|mam tom|shrimp paste|rau răm|vietnamese coriander|lá lốt|la lot|betel|blood|huyết|frog|ếch|tripe|offal|intestine|snail|jellyfish|sứa|lá dứa|galangal|riềng|mắc khén|mac khen|mắc mật|canarium|gấc|gac fruit|banana lea|lá chuối|lá dong|dong lea|sugarcane|blood cockle|sò huyết|fermented fish|mắm cá|bitter melon|khổ qua|lotus|duck egg embryo|balut|fish mint|diếp cá)/i
 const minutes = t => {
     const s = String(t || '').toLowerCase()
@@ -70,6 +71,18 @@ for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
         const head = subtitle.split(/\s[—–-]\s/)[0].trim()
         if (head && head !== subtitle && hasVi(head) && head.length <= 40) title = `${title} (${head})`
     }
+    // Google shows ~60 characters: shorten long titles, keeping the Vietnamese name and a short English hint
+    const fullTitle = title
+    if (title.length > 53) {
+        const m = title.match(/^(.*?)\s*\((.*)\)\s*$/) || title.match(/^(.*?)\s+[—–]\s+(.*)$/)
+        if (m) {
+            const head = m[1].trim(), hint = m[2].split(/\s+[—–-]\s+|[,;:]/)[0].trim()
+            const withHint = `${head} (${hint})`
+            title = withHint.length <= 53 ? withHint : head
+        }
+    }
+    if (title !== fullTitle && usedTitles.has(title)) title = fullTitle // never make two pages share a title
+    usedTitles.add(title)
     if (!/recipe/i.test(title)) title += ' Recipe'
 
     const sd = shortDesc[slug] ?? ''

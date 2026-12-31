@@ -23,7 +23,8 @@ export async function generateMetadata(
     if (!config) return {}
 
     return {
-        title: `${config.title} Recipes — FlavorNest Vietnam`,
+        title: `${config.title} Recipes`,
+        alternates: { canonical: `/categories/${slug}` },
         description: config.description,
         openGraph: {
             title: `${config.title} (${config.subtitle}) Recipes`,

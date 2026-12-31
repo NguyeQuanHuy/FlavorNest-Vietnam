@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState, useMemo, useCallback, useEffect } from "react";
+import { useState, useMemo, useCallback, useEffect, Suspense } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Search, X, Star, Clock, ChevronLeft, ChevronRight, ChevronDown, RotateCcw, MapPin, SlidersHorizontal, Check } from "lucide-react";
@@ -116,14 +116,20 @@ function FilterChip({ on, onClick, children }: { on: boolean; onClick: () => voi
     );
 }
 
+function SearchSync({ onChange }: { onChange: (q: string) => void }) {
+    const q = useSearchParams().get("search") ?? "";
+    useEffect(() => { onChange(q); }, [q, onChange]);
+    return null;
+}
+
 export default function RecipesClient({ withImage, sharpImage = [], recipeCount, content }: { withImage: string[]; sharpImage?: string[]; recipeCount: number; content: ContentItem[] }) {
     const hasImg = useMemo(() => new Set(withImage), [withImage]);
     const sharp = useMemo(() => new Set(sharpImage), [sharpImage]);
     // 0 = crisp photo, 1 = small photo, 2 = no photo yet
     const tier = useCallback((slug: string) => (sharp.has(slug) ? 0 : hasImg.has(slug) ? 1 : 2), [sharp, hasImg]);
-    const searchParams = useSearchParams();
     const router = useRouter();
-    const urlSearch = searchParams.get("search") ?? "";
+    // read ?search= in a tiny child (below) so the rest of the page is prerendered as HTML
+    const [urlSearch, setUrlSearch] = useState("");
     const [activeCategory, setActiveCategory] = useState("All");
     const [activeRegion, setActiveRegion] = useState("All Regions");
     const [localQuery, setLocalQuery] = useState(urlSearch);
@@ -253,6 +259,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
 
     return (
         <main className="min-h-screen" style={{ background: '#FBF8F4', fontFamily: "'DM Sans', system-ui, sans-serif" }}>
+            <Suspense fallback={null}><SearchSync onChange={setUrlSearch} /></Suspense>
 
             {/* ═══ HERO + SEARCH ═══ */}
             <header className="px-5 pb-6 pt-[84px] sm:px-6 sm:pb-10 sm:pt-36" style={{ background: '#F5EDE3' }}>

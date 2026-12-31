@@ -1,0 +1,14 @@
+{
+ "_note": "Recipe URLs whose page duplicates another page. They keep working, point their canonical to the original and stay out of the sitemap until rewritten (see docs/audit.md).",
+ "ga-nuong-mat-ong": "canh-rau-ngot-thit-bam",
+ "ga-nuong-muoi-ot": "canh-rau-ngot-thit-bam",
+ "che-dau-xanh": "banh-flan",
+ "xoai-lac-dua-nuoc-cot-dua": "banh-flan",
+ "nuoc-ep-dua-hau": "nuoc-mia",
+ "nuoc-la-dua": "nuoc-mia",
+ "nuoc-mat-ong-chanh": "nuoc-sam",
+ "mam-ruoc-quang-binh": "mam-nem-da-nang",
+ "che-bap-quang-ngai": "che-bap-da-nang",
+ "com-tam-saigon": "com-tam",
+ "sweet-mango-sticky-rice": "mango-sticky-rice"
+}
