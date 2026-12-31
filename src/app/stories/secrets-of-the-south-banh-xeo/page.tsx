@@ -59,7 +59,7 @@ export default function SecretsOfTheSouthBanhXeoPage() {
                 >
                     <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
                         <motion.div
-                            initial={{ opacity: 0, y: 30 }}
+                            initial={{ opacity: 1, y: 30 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ delay: 0.4, duration: 1 }}
                         >

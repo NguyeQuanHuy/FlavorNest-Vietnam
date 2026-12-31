@@ -87,7 +87,7 @@ export default function AboutClient({ stats }: { stats: SiteStats }) {
                 <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(20,11,5,0.92) 0%, rgba(20,11,5,0.45) 45%, rgba(20,11,5,0.15) 100%)' }} />
 
                 <div className="relative mx-auto w-full max-w-[1100px] px-5 pb-16 pt-40 sm:px-6 sm:pb-24">
-                    <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2, ease: EASE }}>
+                    <motion.div initial={{ opacity: 1, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2, ease: EASE }}>
                         <div className="mb-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-[11px] font-bold uppercase backdrop-blur-md" style={{ background: 'rgba(255,255,255,0.12)', border: '1px solid rgba(255,255,255,0.2)', color: '#FCD9A5', letterSpacing: '0.16em' }}>
                             <MapPin size={13} /> Phú Yên → Thüringen
                         </div>

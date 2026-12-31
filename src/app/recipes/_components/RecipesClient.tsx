@@ -453,7 +453,8 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
                     )}
                 </div>
 
-                <AnimatePresence mode="wait">
+                {/* initial={false}: the first grid is visible in the server HTML (good LCP); later filter changes still animate */}
+                <AnimatePresence mode="wait" initial={false}>
                     <motion.div
                         key={`${activeCategory}-${activeRegion}-${localQuery}-${sortBy}-${page}`}
                         initial={{ opacity: 0, y: 8 }}
@@ -462,7 +463,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
                         transition={{ duration: 0.22 }}
                         className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 md:grid-cols-3 lg:grid-cols-4 lg:gap-y-10"
                     >
-                        {pageItems.map(recipe => {
+                        {pageItems.map((recipe, idx) => {
                             const isStory = recipe.slug.startsWith('stories/');
                             const photo = hasImg.has(recipe.slug);
                             return (
@@ -481,7 +482,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
                                 >
                                     <div className="relative aspect-square overflow-hidden rounded-2xl sm:aspect-[4/3]" style={{ background: '#EFE7DC' }}>
                                         {photo ? (
-                                            <Image src={recipe.image} alt={recipe.title} fill sizes="(max-width:768px) 50vw, (max-width:1024px) 33vw, 290px" quality={80} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]" />
+                                            <Image src={recipe.image} alt={recipe.title} fill priority={idx < 4} sizes="(max-width:768px) 50vw, (max-width:1024px) 33vw, 290px" quality={80} className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]" />
                                         ) : (
                                             <NoPhoto title={recipe.title} subtitle={recipe.subtitle} />
                                         )}

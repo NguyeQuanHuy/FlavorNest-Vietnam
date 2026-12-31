@@ -163,7 +163,7 @@ export default function IngredientFinderHero() {
       <div className="relative mx-auto w-full max-w-3xl px-5 pb-14 pt-[92px] sm:px-6 sm:pb-20 sm:pt-36">
 
         {/* ── Headline ── */}
-        <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }} className="text-center">
+        <motion.div initial={{ opacity: 1, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }} className="text-center">
           <HeroMapEmblem />
           <p className="mb-3 text-[11px] font-bold uppercase sm:mb-4" style={{ color: '#F59E0B', letterSpacing: '0.2em' }}>
             Authentic · Easy to shop
@@ -177,7 +177,7 @@ export default function IngredientFinderHero() {
         </motion.div>
 
         {/* ── Mode: find by dish or by what is in the fridge ── */}
-        <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.05, ease: EASE }} className="mt-7 flex justify-center">
+        <motion.div initial={{ opacity: 1, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.05, ease: EASE }} className="mt-7 flex justify-center">
           <div role="tablist" aria-label="How do you want to find a recipe?" className="inline-flex rounded-full p-1" style={{ background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.12)' }}>
             {([['dish', 'Search a dish'], ['fridge', "What's in my fridge"]] as const).map(([k, l]) => {
               const on = mode === k;
@@ -201,7 +201,7 @@ export default function IngredientFinderHero() {
         {mode === 'dish' && (<>
         {/* ── Search ── */}
         <motion.form
-          initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1, ease: EASE }}
+          initial={{ opacity: 1, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1, ease: EASE }}
           onSubmit={e => { e.preventDefault(); search(query); }}
           role="search"
           className="relative mx-auto mt-5 max-w-xl"
@@ -223,7 +223,7 @@ export default function IngredientFinderHero() {
         </motion.form>
 
         {/* Popular */}
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="-mx-5 mt-4 flex items-center gap-2 overflow-x-auto px-5 text-[13px] [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:px-0 [&::-webkit-scrollbar]:hidden">
+        <motion.div initial={false} animate={{ opacity: 1 }} transition={{ delay: 0.25 }} className="-mx-5 mt-4 flex items-center gap-2 overflow-x-auto px-5 text-[13px] [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:px-0 [&::-webkit-scrollbar]:hidden">
           <span className="flex-shrink-0" style={{ color: 'rgba(245,237,227,0.5)' }}>Popular:</span>
           {POPULAR.map(p => (
             <button
@@ -238,7 +238,7 @@ export default function IngredientFinderHero() {
         </motion.div>
 
         {/* ── Eating out? → menu scanner (secondary, quiet) ── */}
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.35 }} className="mt-5 flex justify-center">
+        <motion.div initial={false} animate={{ opacity: 1 }} transition={{ delay: 0.35 }} className="mt-5 flex justify-center">
           <Link
             href="/menu-decoder?scan=1"
             className="group inline-flex items-center gap-1.5 text-[13px] font-medium transition-colors hover:text-[#F59E0B]"
@@ -253,7 +253,7 @@ export default function IngredientFinderHero() {
         {mode === 'fridge' && (<>
         {/* ── Ingredient finder card ── */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.2, ease: EASE }}
+          initial={{ opacity: 1, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.2, ease: EASE }}
           className="mt-5 rounded-[28px] p-4 sm:mt-6 sm:p-6"
           style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)', backdropFilter: 'blur(18px)', WebkitBackdropFilter: 'blur(18px)' }}
         >

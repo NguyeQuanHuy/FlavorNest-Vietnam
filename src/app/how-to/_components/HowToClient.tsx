@@ -224,7 +224,7 @@ export default function HowToClient() {
 
             {/* ═══ HERO ═══ */}
             <header className="mx-auto max-w-[960px] px-5 pb-12 pt-14 sm:px-8 sm:pb-16 sm:pt-20">
-                <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }}>
+                <motion.div initial={{ opacity: 1, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }}>
                     <p className="text-[11px] font-semibold uppercase tracking-[0.28em]" style={{ color: ACCENT }}>
                         The Technique Library
                     </p>

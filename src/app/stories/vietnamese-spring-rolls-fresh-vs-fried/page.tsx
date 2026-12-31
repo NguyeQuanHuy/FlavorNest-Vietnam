@@ -70,7 +70,7 @@ export default function VietnameseSpringRollsStoryPage() {
 
                     <div style={{ maxWidth: 1200, margin: '0 auto', padding: '120px 24px 80px', position: 'relative', width: '100%' }}>
                         <motion.nav
-                            initial={{ opacity: 0, y: 12 }}
+                            initial={{ opacity: 1, y: 12 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                             style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, marginBottom: 28 }}
@@ -85,7 +85,7 @@ export default function VietnameseSpringRollsStoryPage() {
                         </motion.nav>
 
                         <motion.div
-                            initial={{ opacity: 0, y: 16 }}
+                            initial={{ opacity: 1, y: 16 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.7, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
                             style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 22 }}
@@ -95,7 +95,7 @@ export default function VietnameseSpringRollsStoryPage() {
                         </motion.div>
 
                         <motion.h1
-                            initial={{ opacity: 0, y: 24 }}
+                            initial={{ opacity: 1, y: 24 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.85, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
                             style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(48px, 8vw, 104px)', fontWeight: 700, color: 'white', margin: '0 0 32px', lineHeight: 0.95, letterSpacing: '-0.02em' }}

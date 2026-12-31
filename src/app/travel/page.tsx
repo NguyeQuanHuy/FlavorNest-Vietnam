@@ -293,7 +293,7 @@ export default function TravelPage() {
                 <Image src="/images/travel/travel-hero.jpg" alt="Boats on the river in Hội An at sunset" fill priority sizes="100vw" className="object-cover" style={{ objectPosition: 'center 60%' }} />
                 <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(20,11,5,0.92) 0%, rgba(20,11,5,0.5) 50%, rgba(20,11,5,0.2) 100%)' }} />
                 <div className="relative mx-auto w-full max-w-[1200px] px-5 pb-12 pt-32 sm:px-6 sm:pb-20">
-                    <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: EASE }}>
+                    <motion.div initial={{ opacity: 1, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: EASE }}>
                         <div className="mb-4 flex items-center gap-2">
                             <span className="h-px w-8" style={{ background: '#F59E0B' }} />
                             <span className="text-[11px] font-bold uppercase" style={{ color: '#F59E0B', letterSpacing: '0.18em' }}>Food travel guide</span>
