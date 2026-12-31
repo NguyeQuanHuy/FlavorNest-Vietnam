@@ -181,7 +181,8 @@ const schema = {
         '@context': 'https://schema.org',
         '@type': 'Recipe',
         name: recipe.title,
-        alternateName: recipe.subtitle,
+        // alternateName only when the subtitle is a dish name, not a sentence
+        ...(recipe.subtitle && recipe.subtitle.length <= 60 && !/[.!?]$/.test(recipe.subtitle) ? { alternateName: recipe.subtitle } : {}),
         description: (recipe.intro.split('\n\n')[0] || recipe.subtitle).slice(0, 500),
         ...(heroFailed || !recipe.heroImage ? {} : { image: [recipe.heroImage.startsWith('http') ? recipe.heroImage : `${SITE_URL}${recipe.heroImage}`] }),
         ...(isoDuration(recipe.totalTime) ? { totalTime: isoDuration(recipe.totalTime) } : {}),
