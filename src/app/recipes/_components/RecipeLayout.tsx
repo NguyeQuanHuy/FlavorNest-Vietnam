@@ -6,6 +6,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import RelatedRecipes from './RelatedRecipes';
 import ShareButtons from '@/components/ShareButtons';
 import CookingSteps from './CookingSteps';
+import GermanyShopping, { AddToShoppingList } from './GermanyShopping';
+import HowToLinks from './HowToLinks';
 import { SITE_URL } from '@/lib/constants';
 import { usePathname } from 'next/navigation';
 import MISSING_HERO from '@/data/recipes-missing-hero.generated.json';
@@ -415,6 +417,10 @@ const schema = {
                 </div>
             </div>
             {/* Where to buy in Germany / easy swaps (optional per recipe) */}
+            {/* automatic German names / shops when the page has no hand-written swaps */}
+            {!(recipe.swaps && recipe.swaps.length > 0) && (
+                <GermanyShopping names={recipe.ingredientSections.flatMap(sec => sec.items.map(it => it.name))} />
+            )}
             {recipe.swaps && recipe.swaps.length > 0 && (
                 <section aria-labelledby="fn-swaps-heading" style={{ maxWidth: '860px', margin: '-16px auto 40px', padding: '0 24px' }}>
                     <motion.div
@@ -597,6 +603,9 @@ const schema = {
                         </div>
                     </div>
 
+                    <AddToShoppingList title={recipe.title} slug={slug}
+                        lines={recipe.ingredientSections.flatMap(sec => sec.items.map(it => ({ qty: `${formatAmount(it.amount)}${it.unit ? ' ' + it.unit : ''}`.trim(), name: it.name })))} />
+
                     {/* Ingredient sections */}
                     {recipe.ingredientSections.map((section, si) => (
                         <div key={si} style={{ marginBottom: '20px' }}>
@@ -709,6 +718,10 @@ const schema = {
         }
       `}</style>
             {/* Related Recipes */}
+            <HowToLinks text={[
+                ...recipe.ingredientSections.flatMap(sec => sec.items.map(it => `${it.name} ${it.note ?? ''}`)),
+                ...recipe.steps.map(st => `${st.title} ${st.description ?? ''} ${st.tip ?? ''}`),
+            ].join(' | ')} />
             <RelatedRecipes currentSlug={slug} category={recipe.category} />
 
             {/* Comments Section */}
