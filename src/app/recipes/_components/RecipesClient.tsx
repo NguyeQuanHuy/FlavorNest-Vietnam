@@ -11,8 +11,10 @@ import IngredientPeek, { LongPress, type PeekRecipe } from "./IngredientPeek";
 
 export type ContentItem = {
     slug: string; title: string; subtitle: string; image: string; region: string;
-    difficulty: 'Easy' | 'Medium' | 'Hard'; time: string; rating: string; description: string;
+    difficulty: 'Easy' | 'Medium' | 'Hard'; time: string; rating: string;
     tags: string[]; category: string;
+    /** title, subtitle, tags, description start, category and region, lower-case without accents (built on the server) */
+    search: string;
     /** total time in minutes, null when unknown */
     minutes: number | null;
     /** everything from a German supermarket (or the page lists swaps) */
@@ -217,10 +219,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
             const catMatch = matchCat(activeCategory);
             const regionMatch = activeRegion === "All Regions" || r.region === activeRegion;
 
-            const searchable = normalize([
-                r.title, r.subtitle, r.description,
-                ...r.tags, r.category, r.region,
-            ].join(" "));
+            const searchable = r.search;
 
             const searchMatch = words.length === 0 || words.every(w => searchable.includes(w));
 

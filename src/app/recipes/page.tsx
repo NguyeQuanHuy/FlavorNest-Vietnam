@@ -46,6 +46,8 @@ function storyPages(): string[] {
     return STORIES.filter(s => fs.existsSync(path.join(process.cwd(), 'src/app/stories', s.slug, 'page.tsx'))).map(s => `stories/${s.slug}`)
 }
 
+const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\s+/g, ' ').trim()
+
 // Card data is built here on the server, so the full recipe files never ship to the browser.
 function contentItems(): ContentItem[] {
     const facets = FACETS as Record<string, { min: number | null; easy: boolean }>
@@ -53,8 +55,9 @@ function contentItems(): ContentItem[] {
     const recipeSlugs = new Set(recipes.map(r => r.slug))
     const items: ContentItem[] = recipes.map(r => ({
         slug: r.slug, title: r.title, subtitle: r.subtitle, image: r.image, region: r.region,
-        difficulty: r.difficulty, time: r.time, rating: r.rating, description: r.description,
-        tags: r.tags, category: r.category,
+        difficulty: r.difficulty, time: r.time, rating: '',
+        tags: r.tags.slice(0, 4), category: r.category,
+        search: norm([r.title, r.subtitle, ...r.tags, (r.description || '').slice(0, 160), r.category, r.region].join(' ')),
         minutes: toMinutes(r.time) ?? facets[r.slug]?.min ?? null,
         easyShop: facets[r.slug]?.easy ?? false,
     }))
@@ -63,8 +66,9 @@ function contentItems(): ContentItem[] {
         if (recipeSlugs.has(s.slug) || !pages.has(`stories/${s.slug}`)) continue
         items.push({
             slug: `stories/${s.slug}`, title: s.title, subtitle: s.subtitle, image: s.image, region: 'All',
-            difficulty: 'Easy', time: s.readTime, rating: '', description: s.excerpt,
-            tags: [s.tag, s.category, s.title, s.subtitle], category: 'Stories', minutes: null, easyShop: false,
+            difficulty: 'Easy', time: s.readTime, rating: '',
+            tags: [s.tag, s.category], category: 'Stories', minutes: null, easyShop: false,
+            search: norm([s.title, s.subtitle, s.tag, s.category, s.excerpt.slice(0, 160)].join(' ')),
         })
     }
     return items
