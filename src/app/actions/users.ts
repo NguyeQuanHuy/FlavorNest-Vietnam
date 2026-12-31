@@ -3,7 +3,6 @@
 //  FlavorNest Vietnam — Server Actions cho User
 //  - registerUserAction: tạo tài khoản mới (Credentials)
 //  - getAllUsersAction: lấy danh sách user (admin/dashboard)
-//  - getUserByEmail: helper cho auth.ts
 // ─────────────────────────────────────────────────────────────
 
 'use server'
@@ -13,6 +12,7 @@ import bcrypt from 'bcryptjs'
 import { registerSchema } from '@/lib/validations/auth'
 import { auth } from '@/auth'
 import { isAdmin } from '@/lib/admin'
+import { allow } from '@/lib/rate-limit'
 
 // ── Register: tạo user mới với email + password ──────────────
 export async function registerUserAction(formData: {
@@ -33,6 +33,9 @@ export async function registerUserAction(formData: {
     }
 
     const { name, email, password } = parsed.data
+    if (!allow(`register:${email.toLowerCase()}`, 5, 60 * 60_000)) {
+        return { ok: false, error: 'RATE_LIMITED' as const }
+    }
 
     // 2. Check email tồn tại chưa
     const existing = await prisma.user.findUnique({
@@ -60,12 +63,8 @@ export async function registerUserAction(formData: {
     }
 }
 
-// ── Helper: tìm user theo email (dùng trong auth.ts) ─────────
-export async function getUserByEmail(email: string) {
-    return prisma.user.findUnique({
-        where: { email: email.toLowerCase() },
-    })
-}
+// (getUserByEmail removed: an exported server action is a public endpoint, and it returned the
+//  whole user row including the password hash. It was not used anywhere.)
 
 // ── List all users (admin only) ──────────────────────────────
 export async function getAllUsersAction() {

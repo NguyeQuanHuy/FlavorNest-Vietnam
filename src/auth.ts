@@ -42,6 +42,9 @@ export const authConfig: NextAuthConfig = {
                 if (!parsed.success) return null
 
                 const { email, password } = parsed.data
+                // at most 10 password attempts per email per 15 minutes (per server instance)
+                const { allow } = await import('@/lib/rate-limit')
+                if (!allow(`login:${email.toLowerCase()}`)) return null
 
                 // Lazy import để tránh edge runtime issues với bcryptjs
                 const { prisma } = await import('@/lib/prisma')

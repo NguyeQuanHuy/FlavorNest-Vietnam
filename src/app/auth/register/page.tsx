@@ -30,6 +30,8 @@ export default function RegisterPage() {
             setLoading(false)
             if (result.error === 'EMAIL_TAKEN') {
                 setError('This email is already registered. Try signing in.')
+            } else if (result.error === 'RATE_LIMITED') {
+                setError('Too many attempts. Please wait an hour and try again.')
             } else if (result.error === 'VALIDATION_ERROR') {
                 const issues = result.issues
                 const firstError =
