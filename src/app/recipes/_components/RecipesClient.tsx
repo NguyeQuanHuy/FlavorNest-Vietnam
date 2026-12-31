@@ -11,14 +11,13 @@ import IngredientPeek, { LongPress, type PeekRecipe } from "./IngredientPeek";
 
 export type ContentItem = {
     slug: string; title: string; subtitle: string; image: string; region: string;
-    difficulty: 'Easy' | 'Medium' | 'Hard'; time: string; rating: string;
-    tags: string[]; category: string;
-    /** title, subtitle, tags, description start, category and region, lower-case without accents (built on the server) */
-    search: string;
+    difficulty: 'Easy' | 'Medium' | 'Hard'; time: string; tags: string[]; category: string;
     /** total time in minutes, null when unknown */
     minutes: number | null;
     /** everything from a German supermarket (or the page lists swaps) */
     easyShop: boolean;
+    /** 0 = crisp photo, 1 = small photo, 2 = no photo yet */
+    tier: 0 | 1 | 2;
 };
 
 const CATEGORIES = ["All", "Soup", "Noodles", "Rice", "Street Food", "Rolls"];
@@ -124,11 +123,14 @@ function SearchSync({ onChange }: { onChange: (q: string) => void }) {
     return null;
 }
 
-export default function RecipesClient({ withImage, sharpImage = [], recipeCount, content }: { withImage: string[]; sharpImage?: string[]; recipeCount: number; content: ContentItem[] }) {
-    const hasImg = useMemo(() => new Set(withImage), [withImage]);
-    const sharp = useMemo(() => new Set(sharpImage), [sharpImage]);
-    // 0 = crisp photo, 1 = small photo, 2 = no photo yet
-    const tier = useCallback((slug: string) => (sharp.has(slug) ? 0 : hasImg.has(slug) ? 1 : 2), [sharp, hasImg]);
+export default function RecipesClient({ recipeCount, initial, total }: { recipeCount: number; initial: ContentItem[]; total: number }) {
+    const [content, setContent] = useState<ContentItem[]>(initial);
+    useEffect(() => {
+        let alive = true;
+        fetch('/api/recipe-index').then(r => r.json()).then((all: ContentItem[]) => { if (alive && Array.isArray(all)) setContent(all); }).catch(() => { /* keep the first cards */ });
+        return () => { alive = false; };
+    }, []);
+    const loaded = content.length >= total;
     const router = useRouter();
     // read ?search= in a tiny child (below) so the rest of the page is prerendered as HTML
     const [urlSearch, setUrlSearch] = useState("");
@@ -219,20 +221,20 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
             const catMatch = matchCat(activeCategory);
             const regionMatch = activeRegion === "All Regions" || r.region === activeRegion;
 
-            const searchable = r.search;
+            const searchable = normalize([r.title, r.subtitle, ...r.tags, r.category, r.region].join(" "));
 
             const searchMatch = words.length === 0 || words.every(w => searchable.includes(w));
 
             return catMatch && regionMatch && searchMatch;
         }).sort((a, b) => {
             // recipes with a real photo first, so the grid never opens on blank tiles
-            const ia = tier(a.slug), ib = tier(b.slug);
+            const ia = a.tier, ib = b.tier;
             if (ia !== ib) return ia - ib;
             if (sortBy === 'az') return a.title.localeCompare(b.title);
             if (sortBy === 'quickest') return (a.minutes ?? 1e9) - (b.minutes ?? 1e9);
             return 0; // keep the curated catalogue order
         });
-    }, [activeCategory, activeRegion, localQuery, sortBy, tier, content, maxTime, difficulty, easyShop]);
+    }, [activeCategory, activeRegion, localQuery, sortBy, content, maxTime, difficulty, easyShop]);
     useEffect(() => { setPage(1); setShown(PER_PAGE); }, [activeCategory, activeRegion, localQuery, sortBy, maxTime, difficulty, easyShop]);
 
     const clearSearch = () => { setLocalQuery(""); router.replace("/recipes"); };
@@ -442,7 +444,7 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
                 </div>
                 <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
                     <p className="text-[14px]" style={{ color: 'rgba(75,46,26,0.6)' }} aria-live="polite">
-                        <strong style={{ color: '#2D1A0E' }}>{filtered.length}</strong> {filtered.length === 1 ? 'recipe' : 'recipes'}
+                        <strong style={{ color: '#2D1A0E' }}>{loaded || filtersOn ? filtered.length : total}</strong> {(loaded || filtersOn ? filtered.length : total) === 1 ? 'recipe' : 'recipes'}
                         {filtered.length > PER_PAGE && !isMobile && <> · page {page} of {totalPages}</>}
                     </p>
                     {filtersOn && (
@@ -464,14 +466,14 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
                     >
                         {pageItems.map((recipe, idx) => {
                             const isStory = recipe.slug.startsWith('stories/');
-                            const photo = hasImg.has(recipe.slug);
+                            const photo = recipe.tier < 2;
                             return (
                                 <LongPress
                                     key={recipe.slug}
                                     onLongPress={() => {
                                         if (isStory) return;
                                         dismissHint();
-                                        setPeek({ slug: recipe.slug, title: recipe.title, subtitle: recipe.subtitle, image: recipe.image, time: recipe.time, rating: recipe.rating, hasPhoto: photo });
+                                        setPeek({ slug: recipe.slug, title: recipe.title, subtitle: recipe.subtitle, image: recipe.image, time: recipe.time, rating: '', hasPhoto: photo });
                                     }}
                                 >
                                 <Link
