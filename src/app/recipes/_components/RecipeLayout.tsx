@@ -186,14 +186,16 @@ const schema = {
         ...(heroFailed || !recipe.heroImage ? {} : { image: [recipe.heroImage.startsWith('http') ? recipe.heroImage : `${SITE_URL}${recipe.heroImage}`] }),
         ...(isoDuration(recipe.totalTime) ? { totalTime: isoDuration(recipe.totalTime) } : {}),
         recipeCuisine: 'Vietnamese',
-        recipeCategory: recipe.category,
+        recipeCategory: recipe.category.charAt(0) + recipe.category.slice(1).toLowerCase(),
+        url: `${SITE_URL}/recipes/${slug}`,
+        mainEntityOfPage: `${SITE_URL}/recipes/${slug}`,
         recipeYield: `${recipe.baseServings} servings`,
         author: { '@type': 'Person', name: 'Quan Huy Nguyen', url: `${SITE_URL}/about` },
         publisher: { '@type': 'Organization', name: 'FlavorNest Vietnam', url: SITE_URL },
         recipeIngredient: recipe.ingredientSections.flatMap(s =>
-            s.items.map(i => `${i.amount || ''} ${i.unit ?? ''} ${i.name}`.trim())
+            s.items.map(i => `${i.amount || ''} ${i.unit ?? ''} ${i.name}`.replace(/\s+/g, ' ').trim())
         ),
-        recipeInstructions: recipe.steps.map((step, i) => ({
+        recipeInstructions: recipe.steps.filter(step => step.description).map((step, i) => ({
             '@type': 'HowToStep',
             position: i + 1,
             name: step.title,
