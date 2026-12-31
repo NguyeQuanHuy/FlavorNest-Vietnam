@@ -11,6 +11,7 @@ import { NORTHERN_RECIPES } from './recipes-northern'
 import { SOUTHERN_RECIPES } from './recipes-southern'
 import { CENTRAL_RECIPES } from './recipes-central'
 import { DRINKS_RECIPES } from './recipes-drinks'
+import { SUPERMARKET_RECIPES } from './recipes-supermarket'
 import { getDetailedAsLegacy, RECIPES_DETAILED } from './recipes-detailed'
 import { RECIPES as CATALOGUE } from './recipes'
 
@@ -60,6 +61,7 @@ export function getAllRecipes(): UnifiedRecipe[] {
     ...SOUTHERN_RECIPES,
     ...CENTRAL_RECIPES,
     ...DRINKS_RECIPES,
+    ...SUPERMARKET_RECIPES,
   ].filter(r => !detailedSlugs.has(r.slug)) as UnifiedRecipe[]
 
   // Dedup trong category recipes (same slug khác file)

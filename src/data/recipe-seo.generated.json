@@ -344,6 +344,11 @@
   "title": "Bánh Mì Heo Quay Tuy Hòa Recipe",
   "description": "A Vietnamese baguette filled with slices of crispy pork belly, pork liver pâté, butter, pickled daikon and carrot, fresh cucumber, cilantro, spring onion…"
  },
+ "banh-mi-op-la": {
+  "title": "Bánh Mì Ốp La (Vietnamese Fried Egg Breakfast) Recipe",
+  "description": "Crispy fried eggs with soy sauce, pepper and a warm baguette for dipping. Saigon’s favourite breakfast, made with an Aufback-Baguette.",
+  "image": "/images/recipes/banh-mi-op-la.jpg"
+ },
  "banh-mi-sai-gon": {
   "title": "Bánh Mì Sài Gòn (The Saigon Baguette Sandwich) Recipe",
   "description": "A Vietnamese baguette — shorter, thinner, airier and crustier than its French ancestor, made with rice flour blended into the wheat — split lengthwise and…",
@@ -778,6 +783,10 @@
   "title": "Bò Tùng Xẻo (Vinegar-Dipped Beef with Wild Herbs) Recipe",
   "description": "Paper-thin slices of raw beef dropped for five seconds into a pot of simmering vinegar-coconut water, pulled out still pink at the centre, and rolled in…"
  },
+ "bo-xao-bong-cai": {
+  "title": "Bò Xào Bông Cải (Beef and Broccoli Stir-Fry) Recipe",
+  "description": "Tender beef and crisp broccoli in a glossy garlic and oyster sauce, the Vietnamese way. A fast dinner with rice."
+ },
  "bo-xao-la-giang": {
   "title": "Bò Xào Lá Giang Recipe",
   "description": "Thinly sliced beef stir-fried at high heat with lá giang — the wild sour leaf of the central Vietnamese forest — until the natural acidity of the leaf…"
@@ -1051,6 +1060,10 @@
   "description": "Cá Hấp Gừng Hành Kiểu Hoa — Whole fish steamed with ginger and spring onion, finished with hot oil and aged soy sauce — the purest expression of…",
   "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1600&q=85"
  },
+ "ca-hoi-kho-tieu": {
+  "title": "Cá Hồi Kho Tiêu (Peppery Caramel-Braised Salmon) Recipe",
+  "description": "Salmon from any German supermarket, braised Vietnamese-style in caramel, fish sauce and lots of black pepper. Rice on the side, done in 30 minutes."
+ },
  "ca-keo-kho-rau-ram": {
   "title": "Cá Kèo Kho Rau Răm Recipe",
   "description": "The same thumbnail-length mud gobies the lẩu cá kèo dropped live into a sour hotpot — here braised dark and slow in a caramel-fish-sauce kho with black…"
@@ -1194,6 +1207,10 @@
   "title": "Cá Rô Vuông Kim Sơn (Climbing Perch) Recipe",
   "description": "Cá rô đồng — the climbing perch, a small, bony, resilient freshwater fish that thrives in the shallow paddies and ditches of Kim Sơn's coastal-reclamation…"
  },
+ "ca-sot-ca-chua": {
+  "title": "Cá Sốt Cà Chua (White Fish in Tomato Sauce) Recipe",
+  "description": "Pan-fried white fish in a tangy tomato and spring-onion sauce. Made with frozen fillets from any German supermarket."
+ },
  "ca-suoi-nuong-sapa": {
   "title": "Cá Suối Nướng (Charcoal-Grilled Stream Fish — Sapa) Recipe",
   "description": "Tiny mountain stream fish — trout-like, palm-sized, cold-water-fed — threaded whole on bamboo skewers, salted, and grilled over charcoal at the edge of…"
@@ -1249,6 +1266,10 @@
   "title": "Cá Trê Nướng Muối Ớt Recipe",
   "description": "Whole catfish scored and coated in a lemongrass-chili-salt paste then grilled slowly over charcoal until the skin renders and crisps — the fat dripping…"
  },
+ "cai-thia-xao-toi": {
+  "title": "Cải Thìa Xào Tỏi (Garlic Pak Choi Stir-Fry) Recipe",
+  "description": "Pak choi stir-fried fast with lots of garlic and a little oyster sauce. The green dish on almost every Vietnamese table, in 10 minutes."
+ },
  "canh-atiso-ga-da-lat": {
   "title": "Đà Lạt Artichoke and Chicken Soup Recipe",
   "description": "Canh Atiso Gà Đà Lạt — Fresh artichoke simmered with free-range chicken in a clear broth — the highland city's most celebrated tonic soup, sweet from the…",
@@ -1295,6 +1316,10 @@
   "title": "Sour Mustard Greens Soup with Pork Ribs Recipe",
   "description": "Tangy fermented mustard greens soup with tender pork ribs — a classic Vietnamese comfort dish.",
   "image": "/images/recipes/canh-cai-chua-suon.jpg"
+ },
+ "canh-cai-thao-thit-bam": {
+  "title": "Canh Cải Thảo Thịt Băm (Napa Cabbage and Pork Soup) Recipe",
+  "description": "A light, clear Vietnamese soup of napa cabbage and minced pork, ready in 20 minutes. The everyday soup next to rice and a braised dish."
  },
  "canh-cai-xanh-nau-tom": {
   "title": "Mustard Green and Shrimp Soup (Canh Cải Xanh Nấu Tôm) Recipe",
@@ -1850,6 +1875,10 @@
   "description": "Wok-tossed fried rice with seafood, egg, and aromatic garlic — smoky, fluffy, and full of umami.",
   "image": "/images/recipes/com-chien-hai-san.jpg"
  },
+ "com-chien-trung": {
+  "title": "Cơm Chiên Trứng (Vietnamese Egg Fried Rice) Recipe",
+  "description": "Day-old rice, eggs, garlic and spring onions, fried hot and seasoned with fish sauce. The best way to use leftover rice."
+ },
  "com-dep-khmer": {
   "title": "Cốm Dẹp Khmer Recipe",
   "description": "Young green sticky rice, still milky in the grain, roasted in sand until it puffs, then pounded flat in a tall wooden mortar to the rhythm of four women…"
@@ -2009,6 +2038,10 @@
   "title": "Tofu in Tomato Sauce (Đậu Hũ Sốt Cà) Recipe",
   "description": "Đậu Hũ Sốt Cà — golden-fried tofu simmered in a sweet-savoury tomato and spring onion sauce.",
   "image": "/images/recipes/dau-hu-sot-ca.jpg"
+ },
+ "dau-hu-sot-ca-chua": {
+  "title": "Đậu Hũ Sốt Cà Chua (Tofu in Tomato Sauce) Recipe",
+  "description": "Golden fried tofu in a quick, savoury tomato sauce with spring onions. A Vietnamese family classic made with supermarket tofu and tomatoes."
  },
  "dau-phu-chien-mam-toi": {
   "title": "Crispy Tofu with Garlic Fish Sauce Recipe",
@@ -2861,6 +2894,10 @@
   "title": "Quảng Ngãi Turmeric Noodles Recipe",
   "description": "Mì Quảng Ngãi — The provincial version of mì Quảng with pork ribs, shrimp, and a richer broth than Đà Nẵng — eaten with roasted peanuts and sesame rice…",
   "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1600&q=85"
+ },
+ "mi-xao-bo": {
+  "title": "Mì Xào Bò (Stir-Fried Egg Noodles with Beef) Recipe",
+  "description": "Egg noodles, tender beef and crisp vegetables tossed in a hot pan with oyster sauce. A 25-minute dinner from the supermarket."
  },
  "mien-ga": {
   "title": "Glass Noodle Chicken Soup Recipe",
@@ -3767,6 +3804,10 @@
   "title": "Vietnamese Pork Omelet (Trung Chien Thit) Recipe",
   "description": "Fluffy eggs mixed with savory minced pork — simple, hearty, and perfect with steamed rice.",
   "image": "/images/recipes/trung-chien-thit.jpg"
+ },
+ "trung-chien-thit-bam": {
+  "title": "Trứng Chiên Thịt Băm (Minced Pork Omelette) Recipe",
+  "description": "A thick Vietnamese omelette with minced pork, shallots and fish sauce. Eaten with rice and nước chấm, ready in 15 minutes."
  },
  "trung-cuon-muc-tuoi-phu-yen": {
   "title": "Trứng Cuộn Mực Tươi Phú Yên Recipe",
