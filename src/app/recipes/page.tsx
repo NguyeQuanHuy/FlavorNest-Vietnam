@@ -14,6 +14,9 @@ import { isSharp } from '@/lib/image-quality'
 import { getAllRecipes } from '@/data/index'
 import { STORIES } from '@/data/stories-data'
 import { getSiteStats } from '@/lib/site-stats'
+import FACETS from '@/data/recipe-facets.generated.json'
+import { toMinutes } from '@/lib/minutes'
+import type { ContentItem } from './_components/RecipesClient'
 
 export const metadata: Metadata = {
     title: 'Vietnamese Recipes — Phở, Bánh Mì, Bún & More',
@@ -43,12 +46,36 @@ function storyPages(): string[] {
     return STORIES.filter(s => fs.existsSync(path.join(process.cwd(), 'src/app/stories', s.slug, 'page.tsx'))).map(s => `stories/${s.slug}`)
 }
 
+// Card data is built here on the server, so the full recipe files never ship to the browser.
+function contentItems(): ContentItem[] {
+    const facets = FACETS as Record<string, { min: number | null; easy: boolean }>
+    const recipes = getAllRecipes()
+    const recipeSlugs = new Set(recipes.map(r => r.slug))
+    const items: ContentItem[] = recipes.map(r => ({
+        slug: r.slug, title: r.title, subtitle: r.subtitle, image: r.image, region: r.region,
+        difficulty: r.difficulty, time: r.time, rating: r.rating, description: r.description,
+        tags: r.tags, category: r.category,
+        minutes: toMinutes(r.time) ?? facets[r.slug]?.min ?? null,
+        easyShop: facets[r.slug]?.easy ?? false,
+    }))
+    const pages = new Set(storyPages())
+    for (const s of STORIES) {
+        if (recipeSlugs.has(s.slug) || !pages.has(`stories/${s.slug}`)) continue
+        items.push({
+            slug: `stories/${s.slug}`, title: s.title, subtitle: s.subtitle, image: s.image, region: 'All',
+            difficulty: 'Easy', time: s.readTime, rating: '', description: s.excerpt,
+            tags: [s.tag, s.category, s.title, s.subtitle], category: 'Stories', minutes: null, easyShop: false,
+        })
+    }
+    return items
+}
+
 export default function RecipesPage() {
     const withImage = slugsWithImage()
     const sharpImage = slugsWithSharpImage()
     return (
         <Suspense fallback={<div className="min-h-screen" style={{ background: '#FBF8F4' }} />}>
-            <RecipesClient withImage={withImage} sharpImage={sharpImage} recipeCount={getSiteStats().recipes} storyPages={storyPages()} />
+            <RecipesClient withImage={withImage} sharpImage={sharpImage} recipeCount={getSiteStats().recipes} content={contentItems()} />
         </Suspense>
     )
 }

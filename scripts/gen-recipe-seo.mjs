@@ -39,6 +39,19 @@ try {
 
 const seo = {}
 const missingHero = []
+// facets for the /recipes filters: total minutes and "supermarket-friendly"
+const facets = {}
+const HARD = /(mắm tôm|mam tom|shrimp paste|rau răm|vietnamese coriander|lá lốt|la lot|betel|blood|huyết|frog|ếch|tripe|offal|intestine|snail|jellyfish|sứa|lá dứa|galangal|riềng|mắc khén|mac khen|mắc mật|canarium|gấc|gac fruit|banana lea|lá chuối|lá dong|dong lea|sugarcane|blood cockle|sò huyết|fermented fish|mắm cá|bitter melon|khổ qua|lotus|duck egg embryo|balut|fish mint|diếp cá)/i
+const minutes = t => {
+    const s = String(t || '').toLowerCase()
+    let m = 0
+    for (const [, n, u] of s.matchAll(/(\d+(?:[.,]\d+)?)\s*(days?|d\b|hours?|hrs?|h\b|minutes?|mins?|m\b)/g)) {
+        const v = parseFloat(n.replace(',', '.'))
+        m += /^d/.test(u) ? v * 1440 : /^h/.test(u) ? v * 60 : v
+    }
+    if (/overnight/.test(s)) m += 480
+    return Math.round(m) || null
+}
 let created = 0
 for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
     if (slug.startsWith('[') || slug.startsWith('_') || LISTING.has(slug)) continue
@@ -67,6 +80,8 @@ for (const slug of fs.readdirSync(RECIPES_DIR).sort()) {
     const imageOk = image && (/^https?:/.test(image) || fs.existsSync(path.join(ROOT, 'public', image)))
     if (image && !imageOk) missingHero.push(slug)
     seo[slug] = { title, description, ...(imageOk ? { image } : {}) }
+    const names = [...src.matchAll(/\bname:\s*['"`]([^'"`]+)['"`]/g)].map(m => m[1]).join(' | ')
+    facets[slug] = { min: minutes(pick(src, 'totalTime')), easy: /\bswaps\s*:/.test(src) || !HARD.test(names) }
 
     const layoutPath = path.join(dir, 'layout.tsx')
     if (!fs.existsSync(layoutPath)) {
@@ -82,4 +97,5 @@ fs.writeFileSync(OUT, JSON.stringify(seo, null, 1) + '\n')
 // slugs that have a real page → recipes.ts hides cards of recipes without one
 fs.writeFileSync(path.join(ROOT, 'src/data/recipe-pages.generated.json'), JSON.stringify(Object.keys(seo)) + '\n')
 fs.writeFileSync(path.join(ROOT, 'src/data/recipes-missing-hero.generated.json'), JSON.stringify(missingHero) + '\n')
+fs.writeFileSync(path.join(ROOT, 'src/data/recipe-facets.generated.json'), JSON.stringify(facets) + '\n')
 console.log(`[recipe-seo] ${Object.keys(seo).length} recipes → ${path.relative(ROOT, OUT)} · ${created} layout(s) created · ${missingHero.length} without hero photo`)

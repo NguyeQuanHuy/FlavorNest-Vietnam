@@ -7,38 +7,24 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Search, X, Star, Clock, ChevronLeft, ChevronRight, ChevronDown, RotateCcw, MapPin, SlidersHorizontal, Check } from "lucide-react";
 import { useFavorites } from "@/hooks/useFavorites";
-import { STORIES } from '@/data/stories-data'
-import { getAllRecipes } from "@/data/index"
 import IngredientPeek, { LongPress, type PeekRecipe } from "./IngredientPeek";
 
-const RECIPES = getAllRecipes();
-
-// A story card only makes sense if the story has its own page. Entries whose slug
-// is a recipe would duplicate the recipe card, so drop those too.
-const RECIPE_SLUGS = new Set(RECIPES.map(r => r.slug));
-const STORY_CARDS = STORIES.filter(s => !RECIPE_SLUGS.has(s.slug)).map(s => ({
-    slug: `stories/${s.slug}`,
-    title: s.title,
-    subtitle: s.subtitle,
-    image: s.image,
-    region: 'All',
-    difficulty: 'Easy' as const,
-    time: s.readTime,
-    rating: '5.0',
-    reviews: 0,
-    description: s.excerpt,
-    tags: [s.tag, s.category, s.title, s.subtitle],
-    category: 'Stories',
-}));
-
-const ALL_CONTENT = [...RECIPES, ...STORY_CARDS];
+export type ContentItem = {
+    slug: string; title: string; subtitle: string; image: string; region: string;
+    difficulty: 'Easy' | 'Medium' | 'Hard'; time: string; rating: string; description: string;
+    tags: string[]; category: string;
+    /** total time in minutes, null when unknown */
+    minutes: number | null;
+    /** everything from a German supermarket (or the page lists swaps) */
+    easyShop: boolean;
+};
 
 const CATEGORIES = ["All", "Soup", "Noodles", "Rice", "Street Food", "Rolls"];
 const REGIONS = ["All Regions", "Northern", "Central", "Southern"];
 const DIFF_COLOR: Record<string, string> = { Easy: "#10b981", Medium: "#f59e0b", Hard: "#ef4444" };
 const LS_KEY = "fn_favorites";
 
-function HeartButton({ slug, recipe }: { slug: string; recipe: typeof RECIPES[0] }) {
+function HeartButton({ slug, recipe }: { slug: string; recipe: ContentItem }) {
     const { toggle, isFavorite, mounted } = useFavorites();
     const liked = mounted && isFavorite(slug);
     const [burst, setBurst] = useState(false);
@@ -120,7 +106,17 @@ function NoPhoto({ title, subtitle }: { title: string; subtitle: string }) {
     );
 }
 
-export default function RecipesClient({ withImage, sharpImage = [], recipeCount, storyPages }: { withImage: string[]; sharpImage?: string[]; recipeCount: number; storyPages?: string[] }) {
+function FilterChip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+    return (
+        <button type="button" onClick={onClick} aria-pressed={on}
+            className="shrink-0 whitespace-nowrap rounded-full px-3.5 text-[13px] font-semibold transition-colors"
+            style={{ minHeight: 40, border: on ? '1.5px solid #B45309' : '1px solid rgba(75,46,26,0.2)', background: on ? '#FEF3E2' : '#fff', color: '#2D1A0E' }}>
+            {children}
+        </button>
+    );
+}
+
+export default function RecipesClient({ withImage, sharpImage = [], recipeCount, content }: { withImage: string[]; sharpImage?: string[]; recipeCount: number; content: ContentItem[] }) {
     const hasImg = useMemo(() => new Set(withImage), [withImage]);
     const sharp = useMemo(() => new Set(sharpImage), [sharpImage]);
     // 0 = crisp photo, 1 = small photo, 2 = no photo yet
@@ -132,6 +128,9 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
     const [activeRegion, setActiveRegion] = useState("All Regions");
     const [localQuery, setLocalQuery] = useState(urlSearch);
     const [sortBy, setSortBy] = useState<'popular' | 'az' | 'quickest'>('popular');
+    const [maxTime, setMaxTime] = useState<0 | 30 | 60>(0);           // 0 = any
+    const [difficulty, setDifficulty] = useState<'Any' | 'Easy' | 'Medium' | 'Hard'>('Any');
+    const [easyShop, setEasyShop] = useState(false);                  // supermarket-friendly only
     const [page, setPage] = useState(1);
     const [isMobile, setIsMobile] = useState(false);
     const [shown, setShown] = useState(PER_PAGE);      // mobile: "show more" instead of pages
@@ -171,9 +170,10 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
         const q = normalize(localQuery.trim());
         const words = q.split(/\s+/).filter(Boolean);
 
-        const pages = storyPages ? new Set(storyPages) : null;
-        return ALL_CONTENT.filter((r) => {
-            if (pages && r.category === 'Stories' && !pages.has(r.slug)) return false;
+        return content.filter((r) => {
+            if (maxTime && (r.minutes == null || r.minutes > maxTime)) return false;
+            if (difficulty !== 'Any' && (r.category === 'Stories' || r.difficulty !== difficulty)) return false;
+            if (easyShop && !r.easyShop) return false;
             const titleLower = (r.title + " " + r.subtitle).toLowerCase();
             const tagsLower = r.tags.map((t) => t.toLowerCase());
 
@@ -224,15 +224,15 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
             const ia = tier(a.slug), ib = tier(b.slug);
             if (ia !== ib) return ia - ib;
             if (sortBy === 'az') return a.title.localeCompare(b.title);
-            if (sortBy === 'quickest') return parseInt(a.time) - parseInt(b.time);
+            if (sortBy === 'quickest') return (a.minutes ?? 1e9) - (b.minutes ?? 1e9);
             return 0; // keep the curated catalogue order
         });
-    }, [activeCategory, activeRegion, localQuery, sortBy, tier, storyPages]);
-    useEffect(() => { setPage(1); setShown(PER_PAGE); }, [activeCategory, activeRegion, localQuery, sortBy]);
+    }, [activeCategory, activeRegion, localQuery, sortBy, tier, content, maxTime, difficulty, easyShop]);
+    useEffect(() => { setPage(1); setShown(PER_PAGE); }, [activeCategory, activeRegion, localQuery, sortBy, maxTime, difficulty, easyShop]);
 
     const clearSearch = () => { setLocalQuery(""); router.replace("/recipes"); };
-    const resetAll = () => { clearSearch(); setActiveCategory("All"); setActiveRegion("All Regions"); setSortBy('popular'); };
-    const filtersOn = activeCategory !== "All" || activeRegion !== "All Regions" || !!localQuery;
+    const resetAll = () => { clearSearch(); setActiveCategory("All"); setActiveRegion("All Regions"); setSortBy('popular'); setMaxTime(0); setDifficulty('Any'); setEasyShop(false); };
+    const filtersOn = activeCategory !== "All" || activeRegion !== "All Regions" || !!localQuery || !!maxTime || difficulty !== 'Any' || easyShop;
 
     const totalPages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     const pageItems = isMobile ? filtered.slice(0, shown) : filtered.slice((page - 1) * PER_PAGE, page * PER_PAGE);
@@ -422,6 +422,18 @@ export default function RecipesClient({ withImage, sharpImage = [], recipeCount,
             {/* ═══ GRID ═══ */}
 
             <section id="recipes-grid" className="mx-auto max-w-[1200px] scroll-mt-40 px-5 pb-24 pt-8 sm:px-6">
+                {/* Quick filters: time, difficulty, supermarket-friendly */}
+                <div className="-mx-5 mb-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0" role="group" aria-label="Quick filters">
+                    {([[0, 'Any time'], [30, '≤ 30 min'], [60, '≤ 1 hour']] as const).map(([v, label]) => (
+                        <FilterChip key={label} on={maxTime === v} onClick={() => setMaxTime(v)}>{label}</FilterChip>
+                    ))}
+                    <span aria-hidden className="mx-1 w-px shrink-0 self-stretch" style={{ background: 'rgba(75,46,26,0.15)' }} />
+                    {(['Any', 'Easy', 'Medium', 'Hard'] as const).map(d => (
+                        <FilterChip key={d} on={difficulty === d} onClick={() => setDifficulty(d)}>{d === 'Any' ? 'Any level' : d}</FilterChip>
+                    ))}
+                    <span aria-hidden className="mx-1 w-px shrink-0 self-stretch" style={{ background: 'rgba(75,46,26,0.15)' }} />
+                    <FilterChip on={easyShop} onClick={() => setEasyShop(v => !v)}>🛒 Supermarket-friendly</FilterChip>
+                </div>
                 <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
                     <p className="text-[14px]" style={{ color: 'rgba(75,46,26,0.6)' }} aria-live="polite">
                         <strong style={{ color: '#2D1A0E' }}>{filtered.length}</strong> {filtered.length === 1 ? 'recipe' : 'recipes'}

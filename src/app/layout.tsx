@@ -36,8 +36,7 @@ import SiteTranslate from "@/components/SiteTranslate";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
+  // no maximumScale / userScalable: people must be able to pinch-zoom (WCAG 1.4.4)
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#F5EDE3" },
     { media: "(prefers-color-scheme: dark)", color: "#1C1009" },
@@ -78,7 +77,6 @@ export const metadata: Metadata = {
   verification: {
     google: 'uWW4XXIzgki21f1o-KFkiDqE1z_DU7Io--zpuPBBV5g',
   },
-  themeColor: '#1C1009',
 };
 
 export default function RootLayout({
@@ -92,7 +90,7 @@ export default function RootLayout({
       className="h-full antialiased"
     >
       <head>
-        <link rel="preload" as="image" href="/hero-bg.jpg" fetchPriority="high" /><link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
       </head>
       <body
         className="min-h-full flex flex-col font-body"
