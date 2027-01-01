@@ -442,5 +442,9 @@
  "/stories/pho-rezept": {
   "title": "Pho Rezept: Vietnamesische Nudelsuppe wie in Hanoi (Phở Bò)",
   "description": "Pho bo wie in Hanoi: klare Rinderbrühe mit Sternanis und gerösteter Zwiebel, Reisbandnudeln, hauchdünnes Rindfleisch. Mit Supermarkt-Zutaten und Schnellkochtopf-Variante."
+ },
+ "/stories/fruehlingsrollen-rezept": {
+  "title": "Vietnamesische Frühlingsrollen Rezept: knusprig mit Reispapier",
+  "description": "Knusprige vietnamesische Frühlingsrollen (Chả giò) mit Hack, Garnelen und Glasnudeln in Reispapier, zweimal frittiert. Mit Supermarkt-Zutaten, Einfrier-Tipp und Nước-chấm-Dip."
  }
 }

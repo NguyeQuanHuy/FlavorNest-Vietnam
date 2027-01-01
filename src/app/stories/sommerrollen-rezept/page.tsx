@@ -72,7 +72,7 @@ const r: DeRezeptData = {
         { t: 'Bún Bò Nam Bộ Rezept (Reisnudelsalat mit Rindfleisch)', h: '/stories/bun-bo-nam-bo-rezept' },
         { t: 'Vietnamesisches Neujahr 2027: Datum und Kochplan', h: '/stories/vietnamesisches-neujahr-2027' },
         { t: 'Nước chấm, the dipping sauce (English)', h: '/stories/nuoc-cham-guide' },
-        { t: 'Crispy fried spring rolls (English)', h: '/recipes/cha-gio' },
+        { t: 'Knusprige Frühlingsrollen (Chả giò) Rezept', h: '/stories/fruehlingsrollen-rezept' },
     ],
 };
 

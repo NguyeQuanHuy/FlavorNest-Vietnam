@@ -128,8 +128,8 @@ const PLAN = [
         "body": "Chả giò kurz vor dem Essen frittieren, xôi gấc für den Altar dämpfen, den Früchteteller anrichten. Um 18:00 Uhr deutscher Zeit ist in Vietnam Mitternacht: Zeit, zu Hause anzurufen.",
         "links": [
             [
-                "Chả giò",
-                "/recipes/cha-gio"
+                "Chả giò (Rezept auf Deutsch)",
+                "/stories/fruehlingsrollen-rezept"
             ],
             [
                 "Xôi gấc",
@@ -205,8 +205,8 @@ const MORE_DISHES = [
     ],
     [
         "Nem Rán",
-        "Frühlingsrollen aus dem Norden",
-        "/recipes/nem-ran"
+        "Frühlingsrollen – Rezept auf Deutsch",
+        "/stories/fruehlingsrollen-rezept"
     ],
     [
         "Canh Khổ Qua",
