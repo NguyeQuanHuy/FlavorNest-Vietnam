@@ -110,10 +110,11 @@ const r: DeRezeptData = {
     ],
     more: [
         { t: 'Sommerrollen Rezept mit Erdnusssauce', h: '/stories/sommerrollen-rezept' },
+        { t: 'Banh Mi Rezept mit Zitronengras-Schwein', h: '/stories/banh-mi-rezept' },
         { t: 'Vietnamesisches Neujahr 2027: Datum und Kochplan', h: '/stories/vietnamesisches-neujahr-2027' },
         { t: 'Pho Rezept wie in Hanoi', h: '/stories/pho-rezept' },
         { t: 'Vietnamesische Zutaten kaufen in Deutschland', h: '/stories/vietnamesische-zutaten-kaufen' },
-        { t: 'Nước chấm: ratio and 4 styles (English)', h: '/stories/nuoc-cham-guide' },
+        { t: 'Nuoc Cham Rezept (Dip-Sauce)', h: '/stories/nuoc-cham-rezept' },
     ],
 };
 

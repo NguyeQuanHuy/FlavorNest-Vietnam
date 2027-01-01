@@ -1,6 +1,14 @@
 import { pageMetadata } from '@/lib/page-seo';
 
-export const metadata = pageMetadata('/stories/nuoc-cham-guide');
+const base = pageMetadata('/stories/nuoc-cham-guide');
+
+export const metadata = {
+    ...base,
+    alternates: {
+        ...(base.alternates ?? {}),
+        languages: { en: '/stories/nuoc-cham-guide', de: '/stories/nuoc-cham-rezept' },
+    },
+};
 
 export default function Layout({ children }: { children: React.ReactNode }) {
     return children;

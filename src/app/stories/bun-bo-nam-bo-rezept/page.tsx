@@ -83,7 +83,7 @@ const r: DeRezeptData = {
         { t: 'Vietnamesische Sommerrollen Rezept', h: '/stories/sommerrollen-rezept' },
         { t: 'Vietnamesische Zutaten kaufen in Deutschland', h: '/stories/vietnamesische-zutaten-kaufen' },
         { t: 'The five Vietnamese dishes on every German menu (English)', h: '/stories/vietnamese-dishes-german-menus' },
-        { t: 'Nước chấm, the dipping sauce (English)', h: '/stories/nuoc-cham-guide' },
+        { t: 'Nuoc Cham Rezept (Dip-Sauce)', h: '/stories/nuoc-cham-rezept' },
     ],
 };
 

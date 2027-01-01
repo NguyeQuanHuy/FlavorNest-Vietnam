@@ -446,5 +446,13 @@
  "/stories/fruehlingsrollen-rezept": {
   "title": "Vietnamesische Frühlingsrollen Rezept: knusprig mit Reispapier",
   "description": "Knusprige vietnamesische Frühlingsrollen (Chả giò) mit Hack, Garnelen und Glasnudeln in Reispapier, zweimal frittiert. Mit Supermarkt-Zutaten, Einfrier-Tipp und Nước-chấm-Dip."
+ },
+ "/stories/banh-mi-rezept": {
+  "title": "Banh Mi Rezept: Vietnamesisches Baguette mit Zitronengras-Schwein",
+  "description": "Bánh mì wie in Saigon: Aufback-Baguette, karamellisiertes Zitronengras-Schwein, Pastete, eingelegter Rettich und Karotte, Koriander und ein paar Tropfen Maggi. Mit Supermarkt-Zutaten."
+ },
+ "/stories/nuoc-cham-rezept": {
+  "title": "Nuoc Cham Rezept: Vietnamesische Dip-Sauce in 10 Minuten",
+  "description": "Nước chấm, die vietnamesische Sauce zu Frühlingsrollen und Bún: Fischsauce, Limette, Zucker, Knoblauch und Chili im richtigen Verhältnis. Mit Tipps zum Einkaufen und veganer Variante."
  }
 }
