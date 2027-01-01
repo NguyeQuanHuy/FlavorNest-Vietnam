@@ -318,7 +318,7 @@ export default function VietnamesischeZutatenKaufenPage() {
                 <P>
                     Etwas gar nicht zu finden? Unsere <A href="/ingredients">Ersatz-Liste</A> zeigt Alternativen, und der{' '}
                     <A href="/how-to/vietnamese-pantry">Vorratsguide</A> erklärt, wofür jede Grundzutat da ist (beide auf Englisch).
-                    {' '}Zum Ausprobieren auf Deutsch: <A href="/stories/sommerrollen-rezept">Sommerrollen</A> und <A href="/stories/bun-bo-nam-bo-rezept">Bún bò Nam Bộ</A>.
+                    {' '}Zum Ausprobieren auf Deutsch: <A href="/stories/pho-rezept">Pho</A>, <A href="/stories/sommerrollen-rezept">Sommerrollen</A> und <A href="/stories/bun-bo-nam-bo-rezept">Bún bò Nam Bộ</A>.
                 </P>
 
                 <H2 id="words">Wörter für den Einkauf</H2>

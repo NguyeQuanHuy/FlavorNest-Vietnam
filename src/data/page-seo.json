@@ -438,5 +438,9 @@
  "/travel": {
   "title": "Vietnam Food Travel: Eat Your Way Through Vietnam",
   "description": "2,000 km of coastline, three food cultures and the best street food in the world — city by city."
+ },
+ "/stories/pho-rezept": {
+  "title": "Pho Rezept: Vietnamesische Nudelsuppe wie in Hanoi (Phở Bò)",
+  "description": "Pho bo wie in Hanoi: klare Rinderbrühe mit Sternanis und gerösteter Zwiebel, Reisbandnudeln, hauchdünnes Rindfleisch. Mit Supermarkt-Zutaten und Schnellkochtopf-Variante."
  }
 }

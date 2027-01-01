@@ -40,6 +40,7 @@ export const metadata: Metadata = {
     },
     alternates: {
         canonical: 'https://flavor-nest-vietnam.vercel.app/recipes/pho-bo',
+        languages: { en: '/recipes/pho-bo', de: '/stories/pho-rezept' },
     },
 };
 
