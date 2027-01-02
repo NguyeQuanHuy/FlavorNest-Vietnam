@@ -110,5 +110,13 @@ fs.writeFileSync(OUT, JSON.stringify(seo, null, 1) + '\n')
 // slugs that have a real page → recipes.ts hides cards of recipes without one
 fs.writeFileSync(path.join(ROOT, 'src/data/recipe-pages.generated.json'), JSON.stringify(Object.keys(seo)) + '\n')
 fs.writeFileSync(path.join(ROOT, 'src/data/recipes-missing-hero.generated.json'), JSON.stringify(missingHero) + '\n')
+// cards in recipes.ts whose own image file is missing → never suggested under "You May Also Love"
+const cardData = fs.readFileSync(path.join(ROOT, 'src/data/recipes.ts'), 'utf8')
+const noCardPhoto = new Set()
+for (const block of cardData.split(/(?=\bslug:\s*['"`])/).slice(1)) {
+    const slug = pick(block, 'slug'), image = pick(block, 'image')
+    if (slug && (!image || (image.startsWith('/') && !fs.existsSync(path.join(ROOT, 'public', image))))) noCardPhoto.add(slug)
+}
+fs.writeFileSync(path.join(ROOT, 'src/data/recipes-missing-card-photo.generated.json'), JSON.stringify([...noCardPhoto].sort()) + '\n')
 fs.writeFileSync(path.join(ROOT, 'src/data/recipe-facets.generated.json'), JSON.stringify(facets) + '\n')
 console.log(`[recipe-seo] ${Object.keys(seo).length} recipes → ${path.relative(ROOT, OUT)} · ${created} layout(s) created · ${missingHero.length} without hero photo`)

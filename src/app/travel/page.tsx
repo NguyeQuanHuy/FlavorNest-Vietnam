@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
 import Image from 'next/image';
 import VietnamMap from './VietnamMap';
 import ForeignerGuide from './ForeignerGuide';
+import CityCard from './CityCard';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, CalendarDays, Sparkles, BedDouble, MapPin, AlertTriangle, Map as MapIcon, ChevronDown, Clock, UtensilsCrossed, Banknote, Users, Leaf, Snowflake, Sunrise } from 'lucide-react';
+import { CalendarDays, Map as MapIcon, ChevronDown, Clock, UtensilsCrossed, Banknote, Users, Leaf, Snowflake, Sunrise } from 'lucide-react';
 
 // ── Data ────────────────────────────────────────────────────────────────────
 
@@ -26,7 +26,7 @@ const REGIONS = [
             {
                 name: 'Hanoi',
                 nameVi: 'Hà Nội',
-                type: 'Capital',
+                type: 'Capital city',
                 desc: 'The thousand-year capital where French colonial architecture meets ancient lakes and the world\'s most serious phở culture. Eat in the Old Quarter at 6am — the city is at its best before the heat arrives.',
                 highlight: 'Hoan Kiem Lake at dawn, Bún Chả Hương Liên (where Obama ate), the 36 Streets',
                 bestDish: 'Phở Bò',
@@ -42,8 +42,8 @@ const REGIONS = [
                 type: 'Mountain Town',
                 desc: 'Rice terraces cascading down the Hoàng Liên Son mountains, ethnic minority villages, and a coolness that feels miraculous after the lowland heat. The food here — thắng cố, black pork (heo đen), smoked buffalo — is entirely different from any Vietnamese city.',
                 highlight: 'Fansipan sunrise, Mường Hoa Valley rice terraces, Bản Cát Cát village',
-                bestDish: 'Thịt trâu khô (dried buffalo)',
-                bestDishSlug: 'recipes',
+                bestDish: 'Trâu gác bếp (smoked buffalo jerky)',
+                bestDishSlug: 'trau-gac-bep',
                 stay: 'Sapa town or a homestay in the valley',
                 bestTime: 'Sep – Nov (post-harvest golden terraces), Mar – May',
                 avoid: 'Jan – Feb (cold fog, limited visibility)',
@@ -55,8 +55,8 @@ const REGIONS = [
                 type: 'UNESCO Site',
                 desc: '1,969 limestone islands rising from emerald water — one of the most dramatic seascapes in the world. The best food here is the freshest seafood you have ever eaten, grilled on a boat. The worst food is the tourist trap restaurants on the shore.',
                 highlight: 'Overnight cruise between the karsts, kayaking through caves, sunrise over the water',
-                bestDish: 'Grilled squid with lemongrass',
-                bestDishSlug: 'recipes',
+                bestDish: 'Chả mực Hạ Long (pounded squid cake)',
+                bestDishSlug: 'cha-muc-ha-long',
                 stay: 'Overnight cruise boat — the only way to experience it correctly',
                 bestTime: 'Apr – Jun, Sep – Nov',
                 avoid: 'Dec – Feb (cold, misty), Jul – Aug (crowded)',
@@ -67,9 +67,9 @@ const REGIONS = [
                 nameVi: 'Ninh Bình',
                 type: 'Ancient Capital',
                 desc: 'Limestone karsts rising from rice paddies — inland Hạ Long Bay, as it is called. The ancient capital of Hoa Lư. Tràng An, a UNESCO site of temples and grottoes reached by rowboat. And the dish the province is known for: dê núi (mountain goat) prepared a dozen ways.',
-                highlight: 'Tràng An rowboat grottoes, Mùa Hè Bích Động pagoda, Hoa Lư citadel',
-                bestDish: 'Dê núi (mountain goat), cơm cháy (scorched rice)',
-                bestDishSlug: 'recipes',
+                highlight: 'Tràng An rowboat grottoes, Bích Động pagoda, Hoa Lư citadel',
+                bestDish: 'Cơm cháy (scorched rice crisps)',
+                bestDishSlug: 'com-chay-ninh-binh',
                 stay: '1-2 nights — better as a day trip from Hanoi',
                 bestTime: 'Apr – Jun, Sep – Nov',
                 avoid: 'Heavy rain months (Jul – Aug)',
@@ -135,7 +135,7 @@ const REGIONS = [
                 desc: 'The province that inspired this blog — the Yellow Flower on Green Grass coast, as it is known. The most beautiful coastline in central Vietnam, almost entirely undiscovered by international tourists. Cù Mông lagoon, Vũng Rô bay, Mũi Điện cape (Vietnam\'s easternmost point). And bánh canh hẹ — the noodle soup with garlic chives that defines this province.',
                 highlight: 'Gành Đá Đĩa basalt columns, Vũng Rô bay, Đại Lãnh beach, Yellow Flower Grass fields in Oct',
                 bestDish: 'Bánh Canh Hẹ Phú Yên',
-                bestDishSlug: 'phu-yen-cuisine',
+                bestDishSlug: 'phu-yen-chives-noodle-soup',
                 stay: 'Tuy Hòa city or Đại Lãnh beach',
                 bestTime: 'Jan – Aug',
                 avoid: 'Sep – Dec (heavy rain and occasional flooding)',
@@ -148,7 +148,7 @@ const REGIONS = [
                 desc: 'Bình Định province\'s coastal capital — where the Cham towers stand in rice fields and the seafood is extraordinary. Bún chả cá (fish cake noodle soup), bánh hỏi thịt heo, nem nướng. The city is unhurried and uncommercial in a way that the more famous central coast destinations have long ceased to be.',
                 highlight: 'Kỳ Co beach, Eo Gió cliff, Quy Hòa beach, Tháp Đôi Cham towers',
                 bestDish: 'Bún chả cá Quy Nhơn',
-                bestDishSlug: 'recipes',
+                bestDishSlug: 'bun-cha-ca-quy-nhon',
                 stay: 'Downtown near the waterfront',
                 bestTime: 'Jan – Aug',
                 avoid: 'Sep – Dec (typhoon season)',
@@ -188,7 +188,7 @@ const REGIONS = [
                 desc: 'Nine tributaries of the Mekong river fanning across the southernmost tip of Vietnam. Floating markets, rice paddies, tropical fruit orchards, freshwater fish in every form. Cá lóc (snakehead fish) grilled over rice straw. Bánh xèo Mekong-style with coconut milk. The food of the delta is unlike anything cooked in the cities.',
                 highlight: 'Cái Răng floating market (pre-dawn), Bến Tre coconut plantations, Trà Vinh Khmer temples, Cần Thơ riverside',
                 bestDish: 'Canh Chua Cá (Mekong sour fish soup)',
-                bestDishSlug: 'recipes',
+                bestDishSlug: 'canh-chua-ca-loc',
                 stay: 'Cần Thơ as base; day trips to floating markets',
                 bestTime: 'Nov – Apr',
                 avoid: 'Aug – Oct (flooding season — some areas inaccessible)',
@@ -201,7 +201,7 @@ const REGIONS = [
                 desc: 'Vietnam\'s largest island and the origin of the world\'s finest fish sauce. White sand, clear water, pepper plantations, and the fish sauce factories that produce the 40°N and 50°N varieties that professionals use worldwide. Bún quậy (Phú Quốc noodle soup), freshly grilled scallops with spring onion oil.',
                 highlight: 'Sao Beach, Bãi Dài beach, Dương Đông night market, fish sauce factory tours',
                 bestDish: 'Bún quậy Phú Quốc',
-                bestDishSlug: 'recipes',
+                bestDishSlug: 'bun-quay-phu-quoc',
                 stay: 'Long Beach area or Bãi Dài for seclusion',
                 bestTime: 'Nov – Apr (dry season)',
                 avoid: 'Jun – Sep (monsoon — rough seas, limited beach access)',
@@ -214,7 +214,7 @@ const REGIONS = [
                 desc: 'The City of Eternal Spring — Vietnam\'s highland escape at 1,500m elevation. French colonial villas, flower markets, pine forests, and a cool climate that allows the growing of vegetables and fruits found nowhere else in tropical Vietnam. The origin of bánh tráng nướng (Vietnamese rice paper pizza). Strawberries, artichokes, and the best coffee country in Asia.',
                 highlight: 'Xuan Huong Lake, Valley of Love, Trúc Lâm Zen monastery, Đà Lạt flower festival',
                 bestDish: 'Bánh Tráng Nướng (Grilled Rice Paper)',
-                bestDishSlug: 'recipes',
+                bestDishSlug: 'banh-trang-nuong-da-lat',
                 stay: 'Central area near Xuan Huong Lake',
                 bestTime: 'Nov – Apr (dry, cool)',
                 avoid: 'May – Oct (rainy season — but still beautiful)',
@@ -227,7 +227,7 @@ const REGIONS = [
                 desc: 'Saigon\'s weekend escape — two hours by ferry or highway. The Bà Rịa coast, a Christ statue on the hill, and some of the best seafood in southern Vietnam at prices that have not yet been inflated by tourism. Bánh khọt (mini coconut rice pancakes) — the dish that defines this city.',
                 highlight: 'Front Beach, Back Beach, Lighthouse Hill, Long Hải nearby',
                 bestDish: 'Bánh Khọt (Mini Rice Pancakes)',
-                bestDishSlug: 'recipes',
+                bestDishSlug: 'banh-khot',
                 stay: 'Front Beach for convenience',
                 bestTime: 'Nov – Apr',
                 avoid: 'May – Oct (rough seas, jellyfish)',
@@ -347,7 +347,7 @@ export default function TravelPage() {
                                     <Image src={REGION_COVERS[r.id]} alt="" fill sizes="(max-width:640px) 80vw, 380px" className="object-cover transition-transform duration-700 group-hover:scale-[1.05]" />
                                     <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(20,11,5,0.88) 0%, rgba(20,11,5,0.2) 55%, transparent 80%)' }} />
                                     <div className="absolute inset-x-0 bottom-0 p-5">
-                                        <p className="text-[12px] italic" style={{ ...serif, color: 'rgba(245,237,227,0.75)' }}>{r.nameVi}</p>
+                                        <p className="fn-not-in-vi notranslate text-[14px] italic" translate="no" lang="vi" style={{ ...serif, color: 'rgba(245,237,227,0.85)' }}>{r.nameVi}</p>
                                         <h3 className="text-[24px] font-bold leading-tight text-white" style={serif}>{r.name}</h3>
                                         <p className="mt-1 line-clamp-2 text-[13px] leading-snug" style={{ color: 'rgba(245,237,227,0.75)' }}>{r.tagline}</p>
                                     </div>
@@ -393,21 +393,22 @@ export default function TravelPage() {
                     {/* Content */}
                     <AnimatePresence mode="wait">
                         <motion.div key={region.id} className="min-w-0" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.35, ease: EASE }}>
-                            <div className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase" style={{ color: region.color, letterSpacing: '0.12em' }}>
-                                <span className="h-1.5 w-1.5 rounded-full" style={{ background: region.color }} /> {region.nameVi}
-                            </div>
-                            <h2 className="font-bold leading-[1.08]" style={{ ...serif, fontSize: 'clamp(2rem, 4.4vw, 3rem)', color: '#2D1A0E' }}>{region.name}</h2>
-                            <p className="mt-3 max-w-2xl text-[16px] leading-relaxed" style={{ color: 'rgba(75,46,26,0.65)' }}>{region.tagline}</p>
+                            <h2 className="font-bold leading-[1.15]" style={{ ...serif, fontSize: 'clamp(2rem, 4.4vw, 3rem)', color: '#2D1A0E' }}>
+                                <span className="fn-not-in-vi">{region.name}</span>{' '}
+                                <span className="fn-not-in-vi notranslate text-[0.5em] font-medium italic" translate="no" lang="vi" style={{ color: region.color }}>{region.nameVi}</span>
+                                <span className="fn-only-in-vi notranslate" translate="no" lang="vi">{region.nameVi}</span>
+                            </h2>
+                            <p className="mt-3 max-w-2xl text-[17px] leading-relaxed" style={{ color: 'rgba(75,46,26,0.8)' }}>{region.tagline}</p>
 
                             {/* quick facts */}
                             <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
                                 <div className="flex items-start gap-3 rounded-2xl bg-white p-4" style={{ border: '1px solid rgba(75,46,26,0.08)' }}>
                                     <CalendarDays size={19} color="#D97706" className="mt-0.5 flex-shrink-0" />
-                                    <div><p className="text-[11px] font-bold uppercase" style={{ color: 'rgba(75,46,26,0.5)', letterSpacing: '0.08em' }}>Best season</p><p className="text-[15px] font-semibold" style={{ color: '#2D1A0E' }}>{region.season}</p></div>
+                                    <div><p className="text-[13px] font-semibold" style={{ color: 'rgba(75,46,26,0.72)' }}>Best season</p><p className="text-[16px] font-semibold" style={{ color: '#2D1A0E' }}>{region.season}</p></div>
                                 </div>
                                 <div className="flex items-start gap-3 rounded-2xl bg-white p-4" style={{ border: '1px solid rgba(75,46,26,0.08)' }}>
                                     <UtensilsCrossed size={19} color="#D97706" className="mt-0.5 flex-shrink-0" />
-                                    <div><p className="text-[11px] font-bold uppercase" style={{ color: 'rgba(75,46,26,0.5)', letterSpacing: '0.08em' }}>Must eat</p><p className="text-[15px] font-semibold" style={{ color: '#2D1A0E' }}>{region.mustEat}</p></div>
+                                    <div><p className="text-[13px] font-semibold" style={{ color: 'rgba(75,46,26,0.72)' }}>Signature dishes</p><p className="notranslate text-[16px] font-semibold" translate="no" style={{ color: '#2D1A0E' }}>{region.mustEat}</p></div>
                                 </div>
                             </div>
 
@@ -420,7 +421,7 @@ export default function TravelPage() {
                                             key={name ?? 'all'}
                                             aria-pressed={on}
                                             onClick={() => setActiveCity(name)}
-                                            className="relative flex-shrink-0 rounded-full px-4 py-2 text-[13.5px] font-medium transition-colors"
+                                            className="relative min-h-[44px] flex-shrink-0 rounded-full px-4 text-[14px] font-medium transition-colors"
                                             style={{ color: on ? '#fff' : '#4B2E1A' }}
                                         >
                                             {on && <motion.span layoutId="travel-city-chip" className="absolute inset-0 rounded-full" style={{ background: '#2D1A0E' }} transition={{ type: 'spring', stiffness: 420, damping: 36 }} />}
@@ -432,55 +433,8 @@ export default function TravelPage() {
                             </div>
 
                             {/* city cards */}
-                            <div className="mt-6 space-y-4">
-                                {cities.map((city, i) => (
-                                    <motion.article
-                                        key={city.name}
-                                        initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(i, 5) * 0.05, duration: 0.3 }}
-                                        className="overflow-hidden rounded-3xl bg-white"
-                                        style={{ border: '1px solid rgba(75,46,26,0.08)' }}
-                                    >
-                                        <div className="p-5 sm:p-7">
-                                            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                                                <h3 className="text-[26px] font-bold leading-tight" style={{ ...serif, color: '#2D1A0E' }}>{city.name}</h3>
-                                                <span className="text-[15px] italic" style={{ ...serif, color: 'rgba(75,46,26,0.5)' }}>{city.nameVi}</span>
-                                                <span className="ml-auto rounded-full px-2.5 py-1 text-[11px] font-semibold" style={{ background: `${region.color}14`, color: region.color }}>{city.type}</span>
-                                            </div>
-                                            <p className="mt-3 text-[15px] leading-[1.75]" style={{ color: 'rgba(45,26,14,0.78)' }}>{city.desc}</p>
-
-                                            <dl className="mt-5 grid gap-4 sm:grid-cols-2">
-                                                {[
-                                                    { Icon: CalendarDays, label: 'Best time', value: city.bestTime },
-                                                    { Icon: Sparkles, label: 'Highlights', value: city.highlight },
-                                                    { Icon: BedDouble, label: 'Where to stay', value: city.stay },
-                                                    { Icon: MapPin, label: 'Food streets', value: city.foodStreet },
-                                                ].map(({ Icon, label, value }) => (
-                                                    <div key={label} className="flex gap-3">
-                                                        <Icon size={17} className="mt-0.5 flex-shrink-0" color="#B45309" aria-hidden />
-                                                        <div>
-                                                            <dt className="text-[11px] font-bold uppercase" style={{ color: 'rgba(75,46,26,0.5)', letterSpacing: '0.08em' }}>{label}</dt>
-                                                            <dd className="text-[14px] leading-relaxed" style={{ color: '#2D1A0E' }}>{value}</dd>
-                                                        </div>
-                                                    </div>
-                                                ))}
-                                            </dl>
-
-                                            {city.avoid && (
-                                                <p className="mt-4 flex items-start gap-2 rounded-xl px-3.5 py-2.5 text-[13px] leading-snug" style={{ background: '#FEF3C7', color: '#92400E' }}>
-                                                    <AlertTriangle size={15} className="mt-0.5 flex-shrink-0" /> <span><strong>Avoid:</strong> {city.avoid}</span>
-                                                </p>
-                                            )}
-                                        </div>
-                                        <Link
-                                            href={city.bestDishSlug === 'recipes' ? '/recipes' : `/recipes/${city.bestDishSlug}`}
-                                            className="group flex items-center justify-between border-t px-5 py-4 text-[14px] font-semibold transition-colors hover:bg-[#FBF8F4] sm:px-7"
-                                            style={{ borderColor: 'rgba(75,46,26,0.07)', color: '#2D1A0E', textDecoration: 'none' }}
-                                        >
-                                            <span className="flex items-center gap-2"><UtensilsCrossed size={16} color="#D97706" /> Cook the local dish: {city.bestDish}</span>
-                                            <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
-                                        </Link>
-                                    </motion.article>
-                                ))}
+                            <div className="mt-6 space-y-6">
+                                {cities.map((city, i) => <CityCard key={city.name} city={city} color={region.color} index={i} />)}
                             </div>
                         </motion.div>
                     </AnimatePresence>
@@ -491,7 +445,7 @@ export default function TravelPage() {
             <section className="border-t px-5 py-16 sm:px-6 sm:py-20" style={{ borderColor: 'rgba(75,46,26,0.08)' }}>
                 <div className="mx-auto max-w-[1200px]">
                     <h2 className="font-bold leading-tight" style={{ ...serif, fontSize: 'clamp(1.7rem, 3.6vw, 2.4rem)', color: '#2D1A0E' }}>Suggested food routes</h2>
-                    <p className="mt-2 text-[15px]" style={{ color: 'rgba(75,46,26,0.6)' }}>Itineraries built around eating, not sightseeing.</p>
+                    <p className="mt-2 text-[15px]" style={{ color: 'rgba(75,46,26,0.75)' }}>Itineraries built around eating, not sightseeing.</p>
                     <div className="-mx-5 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4 [&::-webkit-scrollbar]:hidden">
                         {FOOD_ROUTES.map((route, i) => {
                             const stops = route.cities.split('→').map(s => s.trim());
@@ -514,7 +468,7 @@ export default function TravelPage() {
                                             </li>
                                         ))}
                                     </ol>
-                                    <p className="mt-auto text-[13.5px] leading-relaxed" style={{ color: 'rgba(75,46,26,0.6)' }}>{route.desc}</p>
+                                    <p className="mt-auto text-[14px] leading-relaxed" style={{ color: 'rgba(75,46,26,0.75)' }}>{route.desc}</p>
                                 </motion.div>
                             );
                         })}

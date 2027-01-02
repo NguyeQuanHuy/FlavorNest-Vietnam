@@ -10,12 +10,12 @@
 
 import { useId, useMemo, useState } from 'react';
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform, useReducedMotion } from 'framer-motion';
-import { PROVINCES, CITY_POINTS, ISLANDS, MAP_W, MAP_H, type MapRegion, type ProvinceShape } from '@/data/vietnam-provinces';
+import { PROVINCES, CITY_POINTS, MAP_W, MAP_H, type MapRegion, type ProvinceShape } from '@/data/vietnam-provinces';
 
-const REGION: Record<MapRegion, { label: string; color: string; base: string; active: string; hover: string; side: string }> = {
-    north: { label: 'North', color: '#1E40AF', base: '#E3EAF8', active: '#C5D5F4', hover: '#3B6FE0', side: '#A9BCE3' },
-    central: { label: 'Central', color: '#B45309', base: '#F6E9D8', active: '#EFD3AC', hover: '#E0892B', side: '#DDB98F' },
-    south: { label: 'South', color: '#166534', base: '#E0EFE4', active: '#BFE0C8', hover: '#2F9E5B', side: '#A3CDB0' },
+const REGION: Record<MapRegion, { label: string; labelVi: string; color: string; base: string; active: string; hover: string; side: string }> = {
+    north: { label: 'North', labelVi: 'Bắc', color: '#1E40AF', base: '#E3EAF8', active: '#C5D5F4', hover: '#3B6FE0', side: '#A9BCE3' },
+    central: { label: 'Central', labelVi: 'Trung', color: '#B45309', base: '#F6E9D8', active: '#EFD3AC', hover: '#E0892B', side: '#DDB98F' },
+    south: { label: 'South', labelVi: 'Nam', color: '#166534', base: '#E0EFE4', active: '#BFE0C8', hover: '#2F9E5B', side: '#A3CDB0' },
 };
 
 interface CityInfo {
@@ -37,6 +37,36 @@ interface Props {
 }
 
 const CARD_W = 228;
+
+// The islands of Hoàng Sa and Trường Sa are part of the Đà Nẵng and Khánh Hòa shapes, but Trường Sa
+// reaches far past the map frame. Draw both in their own insets so every island is visible.
+const SEA_X = 520;
+const LAND: Record<string, string> = {};
+const ISLES: Record<string, string> = {};
+for (const p of PROVINCES) {
+    const parts = p.d.split(/(?=M)/);
+    const isIsle = (s: string) => Number(s.match(/-?\d+(?:\.\d+)?/)?.[0] ?? 0) > SEA_X;
+    LAND[p.code] = parts.filter(s => !isIsle(s)).join(' ');
+    ISLES[p.code] = parts.filter(isIsle).join(' ');
+}
+const INSETS = [
+    { code: '21', name: 'Hoàng Sa', province: 'Đà Nẵng', x: 546, y: 396, w: 142, h: 160, scale: 1, ox: 594, oy: 421 },
+    { code: '23', name: 'Trường Sa', province: 'Khánh Hòa', x: 504, y: 786, w: 184, h: 182, scale: 0.35, ox: 536, oy: 767 },
+];
+
+// Where each city's name sits next to its pin, so neighbours do not cover each other
+const LABEL_POS: Record<string, string> = {
+    left: 'right-full mr-0 top-1/2 -translate-y-1/2',
+    right: 'left-full ml-0 top-1/2 -translate-y-1/2',
+    rightUp: 'left-full ml-0 bottom-1/2',
+    rightDown: 'left-full ml-0 top-1/2',
+    above: 'bottom-full left-1/2 -translate-x-1/2',
+    below: 'top-full left-1/2 -translate-x-1/2',
+};
+const CITY_LABEL: Record<string, keyof typeof LABEL_POS> = {
+    Hanoi: 'left', 'Huế': 'left', 'Đà Nẵng': 'rightUp', 'Hội An': 'rightDown',
+    'Ho Chi Minh City': 'above', 'Mekong Delta': 'below', 'Phú Quốc': 'above',
+};
 const pct = (v: number, total: number) => `${(v / total) * 100}%`;
 const fmtPop = (n: number) => (n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1e3)}k`);
 
@@ -65,7 +95,7 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
     // one merged outline per region → a cheap extruded "side" (3 paths per layer instead of 34)
     const regionOutlines = useMemo(() => {
         const out: Record<MapRegion, string> = { north: '', central: '', south: '' };
-        for (const p of PROVINCES) out[p.region] += p.d + ' ';
+        for (const p of PROVINCES) out[p.region] += LAND[p.code] + ' ';
         return out;
     }, []);
     const SLAB = [8, 7, 6, 5, 4, 3, 2, 1];
@@ -104,8 +134,8 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
             {/* ── Header + legend ── */}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-x-3 gap-y-2">
                 <div>
-                    <p className="text-[11px] font-bold uppercase" style={{ color: '#D97706', letterSpacing: '0.14em' }}>34 provinces &amp; cities</p>
-                    <p className="text-[12px]" style={{ color: 'rgba(75,46,26,0.5)' }}>New map since 1 July 2025</p>
+                    <p className="text-[18px] font-bold leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: '#2D1A0E' }}>34 provinces &amp; cities</p>
+                    <p className="mt-0.5 text-[13px]" style={{ color: 'rgba(75,46,26,0.7)' }}>New map since 1 July 2025</p>
                 </div>
                 <div className="flex gap-1" role="group" aria-label="Regions">
                     {(Object.keys(REGION) as MapRegion[]).map(id => {
@@ -113,10 +143,12 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                         return (
                             <button
                                 key={id} type="button" onClick={() => onRegionClick(id)} aria-pressed={on}
-                                className="flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11.5px] font-semibold transition-colors"
-                                style={{ background: on ? REGION[id].active : 'transparent', color: on ? REGION[id].color : 'rgba(75,46,26,0.6)' }}
+                                className="flex min-h-[36px] items-center gap-1.5 rounded-full px-3 text-[13px] font-semibold transition-colors"
+                                style={{ background: on ? REGION[id].active : 'transparent', color: on ? REGION[id].color : 'rgba(75,46,26,0.75)' }}
                             >
-                                <span className="h-2 w-2 rounded-full" style={{ background: REGION[id].color }} /> {REGION[id].label}
+                                <span className="h-2 w-2 rounded-full" style={{ background: REGION[id].color }} />
+                                <span className="fn-not-in-vi">{REGION[id].label}</span>
+                                <span className="fn-only-in-vi notranslate" translate="no" lang="vi">{REGION[id].labelVi}</span>
                             </button>
                         );
                     })}
@@ -164,7 +196,7 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                         {PROVINCES.map(p => (
                             <path
                                 key={p.code}
-                                d={p.d}
+                                d={LAND[p.code]}
                                 fill={fillOf(p)}
                                 stroke="#fff"
                                 strokeWidth={1.1}
@@ -190,10 +222,10 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                         >
                             {/* its own raised side */}
                             {[0, 1, 2, 3, 4, 5].map(k => (
-                                <path key={k} d={shown.d} fill={REGION[shown.region].color} transform={`translate(0 ${-9 + k * 1.6})`} />
+                                <path key={k} d={LAND[shown.code]} fill={REGION[shown.region].color} transform={`translate(0 ${-9 + k * 1.6})`} />
                             ))}
                             <path
-                                d={shown.d}
+                                d={LAND[shown.code]}
                                 transform="translate(0 -10)"
                                 fill={REGION[shown.region].hover}
                                 stroke="#fff"
@@ -205,15 +237,31 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                         </motion.g>
                     )}
 
-                    {/* archipelagos */}
-                    {ISLANDS.map(i => (
-                        <g key={i.name} pointerEvents="none">
-                            <circle cx={i.x} cy={i.y} r={16} fill="none" stroke="rgba(75,46,26,0.28)" strokeWidth={1} strokeDasharray="2 3" vectorEffect="non-scaling-stroke" />
-                            <text x={i.x} y={i.y + 30} textAnchor="middle" fontSize={13} fontStyle="italic" fill="rgba(75,46,26,0.5)">
-                                {i.name.replace('Quần đảo ', '')}
-                            </text>
-                        </g>
-                    ))}
+                    {/* archipelagos: each in its own inset */}
+                    {INSETS.map(i => {
+                        const p = PROVINCES.find(x => x.code === i.code);
+                        if (!p) return null;
+                        const r = REGION[p.region];
+                        const on = shown?.code === i.code;
+                        return (
+                            <g
+                                key={i.code}
+                                className="notranslate" style={{ cursor: 'pointer' }}
+                                onMouseEnter={() => setHovered(p.code)}
+                                onClick={() => pickProvince(p)}
+                            >
+                                <title>{`Quần đảo ${i.name} (${i.province})`}</title>
+                                <rect x={i.x} y={i.y} width={i.w} height={i.h} rx={14} fill="#F1F6FB" stroke={on ? r.color : '#C3D3E4'} strokeWidth={on ? 1.8 : 1} vectorEffect="non-scaling-stroke" />
+                                <path
+                                    d={ISLES[i.code]}
+                                    transform={`translate(${i.x + (i.w - (i.code === '21' ? 78 : 468 * i.scale)) / 2 - i.ox * i.scale} ${i.y + 14 - i.oy * i.scale}) scale(${i.scale})`}
+                                    fill={r.color} stroke={r.color} strokeWidth={2} strokeLinejoin="round" vectorEffect="non-scaling-stroke"
+                                />
+                                <text x={i.x + i.w / 2} y={i.y + i.h - 35} textAnchor="middle" fontSize={26} fontWeight={700} fill="#2D1A0E">{i.name}</text>
+                                <text x={i.x + i.w / 2} y={i.y + i.h - 12} textAnchor="middle" fontSize={21} fill="rgba(75,46,26,0.85)">{i.province}</text>
+                            </g>
+                        );
+                    })}
                 </svg>
 
                 {/* ── City pins (HTML so they stay crisp, focusable buttons) ── */}
@@ -252,10 +300,12 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                                     boxShadow: '0 1px 5px rgba(0,0,0,0.3)',
                                 }}
                             />
-                            {(isActive || isHover) && (
+                            {(isActive || isHover || activeRegion === region) && (
                                 <span
-                                    className="pointer-events-none absolute left-full top-1/2 ml-0.5 -translate-y-1/2 whitespace-nowrap rounded-full px-2 py-0.5 text-[10.5px] font-bold text-white"
-                                    style={{ background: color, boxShadow: '0 2px 8px rgba(0,0,0,0.2)' }}
+                                    className={`pointer-events-none absolute whitespace-nowrap rounded-full px-2 py-0.5 text-[12px] font-bold leading-tight ${LABEL_POS[CITY_LABEL[city.name] ?? 'right']} ${city.name === city.nameVi ? 'notranslate' : ''}`}
+                                    style={isActive || isHover
+                                        ? { background: color, color: '#fff', boxShadow: '0 2px 8px rgba(0,0,0,0.2)' }
+                                        : { background: 'rgba(255,255,255,0.9)', color }}
                                 >
                                     {city.name}
                                 </span>
@@ -293,18 +343,20 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
                             <div className="flex items-center gap-1.5">
                                 <span className="h-2 w-2 rounded-full" style={{ background: REGION[shown.region].color }} />
                                 <span className="text-[10.5px] font-bold uppercase" style={{ color: REGION[shown.region].color, letterSpacing: '0.08em' }}>
-                                    {shown.city ? 'City' : 'Province'} · {REGION[shown.region].label}
+                                    {shown.city ? 'City' : 'Province'} ·{' '}
+                                    <span className="fn-not-in-vi">{REGION[shown.region].label}</span>
+                                    <span className="fn-only-in-vi notranslate" translate="no" lang="vi">{REGION[shown.region].labelVi}</span>
                                 </span>
                                 {pinned === shown.code && (
                                     <button type="button" onClick={() => setPinned(null)} aria-label="Close" className="ml-auto -mr-1 -mt-1 px-1 text-[13px] leading-none" style={{ color: 'rgba(75,46,26,0.4)' }}>✕</button>
                                 )}
                             </div>
-                            <p className="mt-1 text-[18px] font-bold leading-tight" style={{ fontFamily: "'Playfair Display', serif", color: '#2D1A0E' }}>
+                            <p className="notranslate mt-1 text-[18px] font-bold leading-tight" translate="no" style={{ fontFamily: "'Playfair Display', serif", color: '#2D1A0E' }}>
                                 {shown.name}
                             </p>
                             <p className="mt-1 text-[12px] leading-snug" style={{ color: 'rgba(75,46,26,0.65)' }}>
                                 {shown.merged.length
-                                    ? <>Merged from <strong style={{ color: '#4B2E1A' }}>{shown.merged.join(' + ')}</strong></>
+                                    ? <>Merged from <strong className="notranslate" translate="no" style={{ color: '#4B2E1A' }}>{shown.merged.join(' + ')}</strong></>
                                     : 'Unchanged in the 2025 reform'}
                             </p>
                             <div className="mt-2.5 grid grid-cols-3 gap-1 border-t pt-2.5 text-center" style={{ borderColor: 'rgba(75,46,26,0.08)' }}>
@@ -342,7 +394,7 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
             </motion.div>
             </div>
 
-            <p className="mt-2 text-center text-[11px]" style={{ color: 'rgba(75,46,26,0.42)' }}>
+            <p className="mt-3 text-center text-[12px]" style={{ color: 'rgba(75,46,26,0.65)' }}>
                 Hover or tap a province · Boundaries:{' '}
                 <a href="https://github.com/nguyenduy1133/Free-GIS-Data" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Free-GIS-Data</a>
             </p>
@@ -386,6 +438,9 @@ export default function VietnamMap({ cities, activeCity, activeRegion, onCityCli
             </AnimatePresence>
 
             <style>{`
+                .fn-only-in-vi { display: none }
+                html[lang="vi"] .fn-only-in-vi { display: inline }
+                html[lang="vi"] .fn-not-in-vi { display: none }
                 @keyframes vnPulse { 0% { transform: scale(1); opacity: .3 } 100% { transform: scale(2.6); opacity: 0 } }
                 @media (prefers-reduced-motion: reduce) { [style*="vnPulse"] { animation: none !important } }
             `}</style>

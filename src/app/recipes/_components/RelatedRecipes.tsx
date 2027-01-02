@@ -3,7 +3,12 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { recipes } from '@/data/recipes';
+import { recipes as allRecipes } from '@/data/recipes';
+import missingPhoto from '@/data/recipes-missing-card-photo.generated.json';
+
+// Only suggest recipes that have a photo (list refreshed by scripts/gen-recipe-seo.mjs on every build)
+const NO_PHOTO = new Set<string>(missingPhoto);
+const recipes = allRecipes.filter(r => !NO_PHOTO.has(r.slug));
 
 interface RelatedRecipesProps {
     currentSlug: string;
