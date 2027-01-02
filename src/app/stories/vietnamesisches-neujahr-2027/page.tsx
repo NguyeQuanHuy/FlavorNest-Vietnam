@@ -212,6 +212,11 @@ const MORE_DISHES = [
         "Canh Khổ Qua",
         "Gefüllte Bittermelonen-Suppe",
         "/recipes/canh-kho-qua-nhoi-thit"
+    ],
+    [
+        "Miến Xào",
+        "Gebratene Glasnudeln mit Schwein",
+        "/recipes/mien-xao"
     ]
 ];
 

@@ -50,6 +50,7 @@ const MORE_DISHES = [
     ['Dưa Hành', 'Pickled shallots', '/recipes/dua-hanh'],
     ['Nem Rán', 'Northern fried rolls', '/recipes/nem-ran'],
     ['Canh Khổ Qua', 'Stuffed bitter melon soup', '/recipes/canh-kho-qua-nhoi-thit'],
+    ['Miến Xào', 'Stir-fried glass noodles', '/recipes/mien-xao'],
 ];
 
 const CUSTOMS = [

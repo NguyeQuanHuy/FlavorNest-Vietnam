@@ -19,6 +19,7 @@ Hero: 1 photo from above or 45°, daylight, 1600 px or more. Save as `public/ima
 | Trứng chiên thịt băm | `trung-chien-thit-bam.jpg` | omelette cut in wedges |
 | Bò xào bông cải | `bo-xao-bong-cai.jpg` | stir-fry with rice |
 | Bún bò Nam Bộ | `bun-bo-nam-bo.jpg` | bowl before mixing |
+| Miến xào | `mien-xao.jpg` | glossy noodles on a platter from above, coriander on top |
 
 ## Existing recipes without a hero photo
 About 480 recipe pages show the "Photo coming soon" card. The current list is generated at every build:
